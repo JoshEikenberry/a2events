@@ -1,405 +1,6 @@
 {
-  "count": 350,
+  "count": 333,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-independence-lake-gravel-ride-ann-arbor-bicycle-touring-society-9a66b386b3791ffb",
-          "title": "“Independence Lake Gravel Ride”: Ann Arbor Bicycle Touring Society",
-          "date": "2026-11-23",
-          "time": "10:00 AM",
-          "url": "https://annarborobserver.com/event/independence-lake-gravel-ride-ann-arbor-bicycle-touring-society-8/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-duplicate-bridge-ann-arbor-senior-center-afbeed91f646ac0e",
-          "title": "Duplicate Bridge: Ann Arbor Senior Center",
-          "date": "2026-11-23",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-senior-center-22/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-washtenaw-literacy-digital-skills-ann-arbor-district-library-9fe9cf466edfa6d5",
-          "title": "“Washtenaw Literacy Digital Skills”: Ann Arbor District Library",
-          "date": "2026-11-23",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/washtenaw-literacy-digital-skills-ann-arbor-district-library/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-11-23-recycling-a-week-31d5ba9703607798",
-          "title": "Recycling \"A\" Week",
-          "date": "2026-11-23",
-          "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4339&month=11&year=2026&day=23&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-michigan-marching-band-practice-2d6f952f82db025c",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-11-23",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-drop-in-knitting-spun-59851f340f8884b7",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-24/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-famous-men-literati-book-club-5d743bb572795f59",
-          "title": "“Famous Men”: Literati Book Club",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/famous-men-literati-book-club/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-group-runs-ann-arbor-running-company-73b2f4e7f2aa04d1",
-          "title": "Group Runs: Ann Arbor Running Company",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-making-modern-homes-in-mid-century-ann-arbor-ann-arbor-district-library-2d2acd149ea1bd33",
-          "title": "“Making Modern Homes in Mid-Century Ann Arbor”: Ann Arbor District Library",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/making-modern-homes-in-mid-century-ann-arbor-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-open-mic-dzanc-house-5792ab5fbb1c2eea",
-          "title": "Open Mic: Dzanc House",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-dzanc-house-5/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-sewing-lab-ann-arbor-district-library-c71f380847516519",
-          "title": "Sewing Lab: Ann Arbor District Library",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/sewing-lab-ann-arbor-district-library-7/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-a-beautiful-mind-fathom-entertainment-99d56def2d5fc21a",
-          "title": "“A Beautiful Mind”: Fathom Entertainment",
-          "date": "2026-11-23",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/a-beautiful-mind-fathom-entertainment/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-emerging-writers-workshop-do-you-have-what-it-takes-to-be-a-writer-ann-arbor-district-library-4aaa14dbaffb77bb",
-          "title": "“Emerging Writers Workshop: Do You Have What It Takes to Be a Writer?”: Ann Arbor District Library",
-          "date": "2026-11-23",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/emerging-writers-workshop-do-you-have-what-it-takes-to-be-a-writer-ann-arbor-district-library/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-acappellapalooza-ann-arbor-public-schools-ae57890cb1aaa852",
-          "title": "“Acappellapalooza”: Ann Arbor Public Schools",
-          "date": "2026-11-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/acappellapalooza-ann-arbor-public-schools/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-doctor-who-the-satan-pit-fathom-entertainment-d752a83d6480d187",
-          "title": "“Doctor Who: The Satan Pit”: Fathom Entertainment",
-          "date": "2026-11-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/doctor-who-the-satan-pit-fathom-entertainment/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-small-jazz-ensembles-u-m-music-school-74f09c1ca80e5090",
-          "title": "Small Jazz Ensembles: U-M Music School",
-          "date": "2026-11-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/small-jazz-ensembles-u-m-music-school/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-scandinavian-music-jam-faae46671e5ca1cd",
-          "title": "Scandinavian Music Jam",
-          "date": "2026-11-23",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/scandinavian-music-jam-7/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-tartan-and-thistle-scottish-country-dancers-f72d5b76a40c065b",
-          "title": "Tartan and Thistle Scottish Country Dancers",
-          "date": "2026-11-23",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/tartan-and-thistle-scottish-country-dancers-12/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-comedy-show-the-blind-pig-611888af35edac9c",
-          "title": "Comedy Show: The Blind Pig",
-          "date": "2026-11-23",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/comedy-show-the-blind-pig-11/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-for-all-u-m-concert-band-cd88209092ad232f",
-          "title": "“For All”: U-M Concert Band",
-          "date": "2026-11-23",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/for-all-u-m-concert-band/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-23-weekly-rehearsal-washtenaw-womens-community-chorus-9d576105206987d5",
-          "title": "Weekly Rehearsal: Washtenaw Women’s Community Chorus",
-          "date": "2026-11-23",
-          "time": "9:30 AM",
-          "url": "https://annarborobserver.com/event/weekly-rehearsal-washtenaw-womens-community-chorus-3/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -998,11 +599,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-11-26-trash-yard-waste-and-recycling-pickup-one-day-behind-10c52fd81d27f766",
+          "id": "ypsilanti-2026-11-26-trash-yard-waste-and-recycling-pickup-one-day-behind-765e7856ced29b18",
           "title": "Trash, Yard Waste and Recycling pickup one day behind",
           "date": "2026-11-26",
           "time": "",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4315&month=11&year=2026&day=23&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4315&month=11&year=2026&day=24&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2480,11 +2081,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-11-30-recycling-b-week-32c296bfc92fde96",
+          "id": "ypsilanti-2026-11-30-recycling-b-week-c3c402b1cd074743",
           "title": "Recycling \"B\" Week",
           "date": "2026-11-30",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=23&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=24&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -3734,6 +3335,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-06-treasures-of-transformation-exploring-our-inner-riches-interplay-ddb3c56baa3f36da",
+          "title": "Treasures of Transformation! Exploring our Inner Riches: InterPlay",
+          "date": "2026-12-06",
+          "time": "2:30 PM",
+          "url": "https://annarborobserver.com/event/treasures-of-transformation-exploring-our-inner-riches-interplay/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "eventbrite-2026-12-07-harnessing-the-power-of-talking-out-loud-workshop-in-ann-arbor-7a990fffdd30521f",
           "title": "Harnessing the Power of Talking Out Loud Workshop in Ann Arbor",
           "date": "2026-12-07",
@@ -3924,6 +3544,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-09-december-behind-the-scenes-tour-of-the-bentley-library-de0ecb722bec6cac",
+          "title": "December Behind-the-Scenes Tour of the Bentley Library",
+          "date": "2026-12-09",
+          "time": "5:30 PM",
+          "url": "https://annarborobserver.com/event/december-behind-the-scenes-tour-of-the-bentley-library/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-09-planet-fitness-toy-drive-8089c754e6e7e644",
           "title": "Planet Fitness Toy Drive",
           "date": "2026-12-09",
@@ -4063,6 +3702,25 @@
           "time": "19:30",
           "url": "https://www.eventbrite.com/e/katie-geddes-and-friends-featuring-matt-watroba-and-reggie-harris-tickets-2001256447908",
           "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-11-breakfast-with-santa-polar-express-stay-package-2d2ac81b358a27b3",
+          "title": "Breakfast with Santa & Polar Express Stay Package",
+          "date": "2026-12-11",
+          "time": "4:00 PM",
+          "url": "https://annarborobserver.com/event/breakfast-with-santa-polar-express-stay-package/",
+          "source": "observer",
           "also_listed_at": []
         }
       ]
@@ -4328,6 +3986,25 @@
           "date": "2026-12-13",
           "time": "11:00 AM",
           "url": "https://annarborobserver.com/event/sunday-artisan-market-12/2026-12-13/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-13-santas-reindeer-barn-8c6485574eea6e8c",
+          "title": "Santa’s Reindeer Barn",
+          "date": "2026-12-13",
+          "time": "12:00 PM",
+          "url": "https://annarborobserver.com/event/santas-reindeer-barn/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4741,6 +4418,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-18-teen-glow-party-b60545649c08684e",
+          "title": "Teen Glow Party",
+          "date": "2026-12-18",
+          "time": "6:30 PM",
+          "url": "https://annarborobserver.com/event/teen-glow-party/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-18-irving-berlins-holiday-inn-the-encore-musical-theatre-company-01a8fbca4e6b8280",
           "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
           "date": "2026-12-18",
@@ -5094,6 +4790,25 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-24-michigan-marching-band-practice-fc6ea8778136de01",
+          "title": "Michigan Marching Band Practice",
+          "date": "2026-12-24",
+          "time": "4:45 PM",
+          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-24/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "2000 S. Industrial Hwy",
       "address": "2000 S. Industrial Hwy",
       "location_city": "",
@@ -5259,26 +4974,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 56,
+      "count": 54,
       "events": [
-        {
-          "id": "eventbrite-2026-11-23-black-friday-hot-deals-55b4aa0c3e27f2cf",
-          "title": "Black Friday Hot Deals",
-          "date": "2026-11-23",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/black-friday-hot-deals-tickets-2004654059255",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-11-23-literati-book-club-8d06f18d75045176",
-          "title": "Literati Book Club",
-          "date": "2026-11-23",
-          "time": "18:30",
-          "url": "https://www.eventbrite.com/e/literati-book-club-tickets-1977159893465",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-24-tabe-at-mwse-washtenaw-890f9724ea0ea54e",
           "title": "TABE at MWSE-Washtenaw",
@@ -6291,7 +5988,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 7,
+      "count": 8,
       "events": [
         {
           "id": "eastern_michigan-2026-11-25-day-before-thanksgiving-no-classes-university-closed-91a632ee99722548",
@@ -6357,6 +6054,15 @@
           "url": "https://today.emich.edu/calendar/16559",
           "source": "eastern_michigan",
           "also_listed_at": []
+        },
+        {
+          "id": "eastern_michigan-2026-12-24-university-closed-winter-holiday-f7b1be2a418bd830",
+          "title": "University Closed: Winter Holiday",
+          "date": "2026-12-24",
+          "time": "12:00 am",
+          "url": "https://today.emich.edu/calendar/17166",
+          "source": "eastern_michigan",
+          "also_listed_at": []
         }
       ]
     },
@@ -6403,25 +6109,6 @@
           "time": "19:00",
           "url": "https://www.eventbrite.com/e/the-sky-holiday-mixer-jewelry-swap-tickets-2001406930004",
           "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "City Hall",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-11-23-human-relations-commission-meeting-b32696a24338bfe9",
-          "title": "Human Relations Commission Meeting",
-          "date": "2026-11-23",
-          "time": "6:00 PM - 9:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4862&month=11&year=2026&day=23&calType=0",
-          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -6717,12 +6404,31 @@
       ]
     },
     {
+      "venue": "Dexter High School Center for the Performing Arts",
+      "address": "2200 North Parker Road, Dexter, M, United States",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2026-12-10-dexter-hs-mill-creek-orchestra-bake-sale-9718d5d5da78d44d",
+          "title": "Dexter HS + Mill Creek Orchestra Bake Sale",
+          "date": "2026-12-10",
+          "time": "18:00",
+          "url": "https://thesuntimesnews.com/event/dexter-hs-mill-creek-orchestra-bake-sale/2026-12-10/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Earle",
       "address": "121 W. Washington, Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 22,
       "events": [
         {
           "id": "observer-2026-11-24-jake-reichbart-9b2dd005f383c80c",
@@ -6912,23 +6618,13 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-23/",
           "source": "observer",
           "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "El Limon",
-      "address": "2709 Plymouth",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
+        },
         {
-          "id": "observer-2026-11-23-tim-berla-82a2a5c4da88f858",
-          "title": "Tim Berla.",
-          "date": "2026-11-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/tim-berla/",
+          "id": "observer-2026-12-24-jake-reichbart-524ce05bdbe9a10e",
+          "title": "Jake Reichbart.",
+          "date": "2026-12-24",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-24/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -6971,20 +6667,20 @@
       "count": 2,
       "events": [
         {
-          "id": "ypsilanti-2026-11-28-ypsi-artisans-market-70ec8c9ddaec79d1",
+          "id": "ypsilanti-2026-11-28-ypsi-artisans-market-5c19a54853718515",
           "title": "Ypsi Artisans Market",
           "date": "2026-11-28",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4778&month=11&year=2026&day=23&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4778&month=11&year=2026&day=24&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-11-29-ypsi-artisans-market-769ad27ad3e9a894",
+          "id": "ypsilanti-2026-11-29-ypsi-artisans-market-1ba1414f10df42c6",
           "title": "Ypsi Artisans Market",
           "date": "2026-11-29",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4779&month=11&year=2026&day=23&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4779&month=11&year=2026&day=24&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -7202,7 +6898,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 7,
       "events": [
         {
           "id": "sun_times_news-2026-12-03-dave-bennett-quartet-swing-pop-rock-d8887c16dce15be7",
@@ -7210,6 +6906,15 @@
           "date": "2026-12-03",
           "time": "19:30",
           "url": "https://thesuntimesnews.com/event/dave-bennett-quartet-swing-pop-rock/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-05-carols-croissants-a-morning-of-holiday-harmonies-tasty-delights-908432dd200252f1",
+          "title": "Carols & Croissants: A Morning of Holiday Harmonies & Tasty Delights",
+          "date": "2026-12-05",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/carols-croissants-a-morning-of-holiday-harmonies-tasty-delights/",
           "source": "sun_times_news",
           "also_listed_at": []
         },
@@ -7261,22 +6966,13 @@
       ]
     },
     {
-      "venue": "Larcom City Hall, 301 E Huron St, Basement Conference Room",
-      "address": "301 E Huron St, Basement Conference Room",
+      "venue": "Larcom City Hall, 301 E Huron St, Basement conference room",
+      "address": "301 E Huron St, Basement conference room",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-11-23-council-policy-agenda-committee-7f05528495d14140",
-          "title": "Council Policy Agenda Committee",
-          "date": "2026-11-23",
-          "time": "4:30 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431823",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-08-council-administration-committee-1af86631896c722a",
           "title": "Council Administration Committee",
@@ -7479,7 +7175,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "observer-2026-12-03-the-pherotones-5e8c55d53acaa120",
@@ -7505,6 +7201,15 @@
           "date": "2026-12-17",
           "time": "9:00 PM",
           "url": "https://annarborobserver.com/event/the-pherotones-10/2026-12-17/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2026-12-24-the-pherotones-8ad3e84444c9bc94",
+          "title": "The Pherotones.",
+          "date": "2026-12-24",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/the-pherotones-10/2026-12-24/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -7686,17 +7391,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "ark-2026-11-23-the-ark-annual-membership-meeting-e8397e292138ac3b",
-          "title": "The Ark Annual Membership Meeting",
-          "date": "2026-11-23",
-          "time": "6:30 PM",
-          "url": "https://theark.org/event/the-ark-annual-membership-meeting-261123/",
-          "source": "ark",
-          "also_listed_at": []
-        },
         {
           "id": "ark-2026-11-27-matt-watroba-7fe1205a76a9504d",
           "title": "Matt Watroba",
@@ -8104,25 +7800,6 @@
       ]
     },
     {
-      "venue": "Parkridge Community Center",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-11-23-beyond-the-bell-4e853090f0b16fa2",
-          "title": "Beyond the Bell",
-          "date": "2026-11-23",
-          "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4881&month=11&year=2026&day=23&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Pension Office, 532 S. Maple",
       "address": "532 S. Maple",
       "location_city": "",
@@ -8378,17 +8055,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "eventbrite-2026-11-23-cfc-aachm-evening-of-gratitude-9f4b829fc4803401",
-          "title": "CFC & AACHM Evening of Gratitude",
-          "date": "2026-11-23",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/cfc-aachm-evening-of-gratitude-tickets-2003999139372",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-28-daddy-daughter-cookie-decorating-class-23bab4fe31c3dda4",
           "title": "Daddy Daughter Cookie Decorating Class",
@@ -9047,17 +8715,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 16,
+      "count": 15,
       "events": [
-        {
-          "id": "observer-2026-11-23-paul-keller-orchestra-3bde4027b9ef9eba",
-          "title": "Paul Keller Orchestra.",
-          "date": "2026-11-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/paul-keller-orchestra/2026-11-23/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-24-easy-street-jazz-band-c3699be2a3002187",
           "title": "Easy Street Jazz Band.",
