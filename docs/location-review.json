@@ -1,348 +1,6 @@
 {
-  "count": 333,
+  "count": 313,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-investigate-labs-u-m-museum-of-natural-history-d8791ea8e61829cc",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-11-24",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-29/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-11-24-turkey-trot-tune-up-shakeout-run-d5b2c1be90077e44",
-          "title": "Turkey Trot Tune Up Shakeout Run",
-          "date": "2026-11-24",
-          "time": "17:00",
-          "url": "https://www.eventbrite.com/e/turkey-trot-tune-up-shakeout-run-tickets-2003071098577",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-duplicate-bridge-ann-arbor-city-club-f7242f3c3bfb82d8",
-          "title": "Duplicate Bridge: Ann Arbor City Club",
-          "date": "2026-11-24",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-city-club-30/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-game-night-sylvan-factory-87a8c70aa15f45f1",
-          "title": "Game Night: Sylvan Factory",
-          "date": "2026-11-24",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/game-night-sylvan-factory-15/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-collage-chill-dzanc-house-bfcf6ad9c7305528",
-          "title": "Collage & Chill: Dzanc House",
-          "date": "2026-11-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/collage-chill-dzanc-house-2/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-drop-in-knitting-spun-addea53f83fc4982",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-11-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-24/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-felted-eyeballs-ann-arbor-district-library-fb0e5b1710c29c55",
-          "title": "“Felted Eyeballs”: Ann Arbor District Library",
-          "date": "2026-11-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/felted-eyeballs-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-tour-de-dirt-ann-arbor-bicycle-touring-society-845724004f93d3df",
-          "title": "“Tour de Dirt”: Ann Arbor Bicycle Touring Society",
-          "date": "2026-11-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/tour-de-dirt-ann-arbor-bicycle-touring-society/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-how-to-handle-anything-four-improv-principles-for-navigating-lifes-curveballs-literati-bookstore-c7cea6c448c582ab",
-          "title": "“How to Handle Anything: Four Improv Principles for Navigating Life’s Curveballs”: Literati Bookstore",
-          "date": "2026-11-24",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/how-to-handle-anything-four-improv-principles-for-navigating-lifes-curveballs-literati-bookstore/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-dead-moose-on-isle-royale-off-trail-with-the-citizen-scientists-of-the-wolf-moose-project-michigan-botanical-society-b556044f659c6936",
-          "title": "“Dead Moose on Isle Royale: Off Trail with the Citizen Scientists of the Wolf-Moose Project”: Michigan Botanical Society",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/dead-moose-on-isle-royale-off-trail-with-the-citizen-scientists-of-the-wolf-moose-project-michigan-botanical-society/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-huron-valley-harmonizers-chapter-of-the-barbershop-harmony-society-05235f855b53fce6",
-          "title": "Huron Valley Harmonizers Chapter of the Barbershop Harmony Society",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/huron-valley-harmonizers-chapter-of-the-barbershop-harmony-society-9/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-return-to-reason-four-films-by-man-ray-michigan-theater-51369b88aa198fd4",
-          "title": "“Return to Reason: Four Films by Man Ray”: Michigan Theater",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/return-to-reason-four-films-by-man-ray/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-shape-note-singing-ypsi-8bd493e863c3b4c0",
-          "title": "Shape Note Singing Ypsi",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/shape-note-singing-ypsi-2/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-sound-silence-canterbury-house-981a4a069020abb9",
-          "title": "“Sound & Silence”: Canterbury House",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/sound-silence-canterbury-house/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-tree-town-uke-drop-in-ozs-music-environment-9278c7eea60340cf",
-          "title": "“Tree Town Uke Drop-in”: Oz’s Music Environment",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/tree-town-uke-drop-in-ozs-music-environment-5/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-tuesday-english-country-dance-ann-arbor-community-of-traditional-music-and-dance-5ada05d8b44164bd",
-          "title": "Tuesday English Country Dance: Ann Arbor Community of Traditional Music and Dance",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/tuesday-english-country-dance-ann-arbor-community-of-traditional-music-and-dance-11/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-long-story-short-hearsay-brewing-theater-0dea446e2e19ce93",
-          "title": "“Long Story Short”: Hear.Say Brewing + Theater",
-          "date": "2026-11-24",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/long-story-short-hear-say-brewing-theater-4/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-24-the-ann-arbor-tuesday-night-gmrs-radio-net-641996e703291d1b",
-          "title": "The Ann Arbor Tuesday Night GMRS Radio Net",
-          "date": "2026-11-24",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/the-ann-arbor-tuesday-night-gmrs-radio-net/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -599,11 +257,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-11-26-trash-yard-waste-and-recycling-pickup-one-day-behind-765e7856ced29b18",
+          "id": "ypsilanti-2026-11-26-trash-yard-waste-and-recycling-pickup-one-day-behind-994a7bca76dd74a8",
           "title": "Trash, Yard Waste and Recycling pickup one day behind",
           "date": "2026-11-26",
           "time": "",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4315&month=11&year=2026&day=24&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4315&month=11&year=2026&day=25&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2081,11 +1739,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-11-30-recycling-b-week-c3c402b1cd074743",
+          "id": "ypsilanti-2026-11-30-recycling-b-week-a6da808e4cee8b92",
           "title": "Recycling \"B\" Week",
           "date": "2026-11-30",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=24&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=25&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -4974,17 +4632,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 54,
+      "count": 53,
       "events": [
-        {
-          "id": "eventbrite-2026-11-24-tabe-at-mwse-washtenaw-890f9724ea0ea54e",
-          "title": "TABE at MWSE-Washtenaw",
-          "date": "2026-11-24",
-          "time": "10:00",
-          "url": "https://www.eventbrite.com/e/tabe-at-mwse-washtenaw-registration-2004427007136",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-25-ricewood-thanksgiving-brisket-2026-89b3686782f10cdf",
           "title": "Ricewood Thanksgiving Brisket 2026",
@@ -5683,17 +5332,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-24-making-movies-c21a92a53b9a4004",
-          "title": "Making Movies.",
-          "date": "2026-11-24",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/making-movies/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-matt-watroba-cc2756aac4006f3d",
           "title": "Matt Watroba.",
@@ -6091,17 +5731,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "eventbrite-2026-11-24-mavens-mocktails-the-sky-interviews-fall-2026-628a44857dc1003d",
-          "title": "Mavens & Mocktails - The Sky Interviews FALL 2026",
-          "date": "2026-11-24",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/mavens-mocktails-the-sky-interviews-fall-2026-tickets-1997624444488",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-10-the-sky-holiday-mixer-jewelry-swap-060fee245fb68697",
           "title": "The Sky Holiday Mixer & Jewelry Swap",
@@ -6428,17 +6059,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 21,
       "events": [
-        {
-          "id": "observer-2026-11-24-jake-reichbart-9b2dd005f383c80c",
-          "title": "Jake Reichbart.",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-25-jake-reichbart-a31117436c4a2846",
           "title": "Jake Reichbart.",
@@ -6667,20 +6289,20 @@
       "count": 2,
       "events": [
         {
-          "id": "ypsilanti-2026-11-28-ypsi-artisans-market-5c19a54853718515",
+          "id": "ypsilanti-2026-11-28-ypsi-artisans-market-49ac48a3fab4859f",
           "title": "Ypsi Artisans Market",
           "date": "2026-11-28",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4778&month=11&year=2026&day=24&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4778&month=11&year=2026&day=25&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-11-29-ypsi-artisans-market-1ba1414f10df42c6",
+          "id": "ypsilanti-2026-11-29-ypsi-artisans-market-56ec6661c96a28dc",
           "title": "Ypsi Artisans Market",
           "date": "2026-11-29",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4779&month=11&year=2026&day=24&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4779&month=11&year=2026&day=25&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -6874,25 +6496,6 @@
       ]
     },
     {
-      "venue": "Jolly Pumpkin Artisan Ales & Kitchen",
-      "address": "2319 Bishop Circle E, Dexter, M, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-11-24-washtenaw-meats-monthly-community-dinner-e304eb3ca2b3ac54",
-          "title": "Washtenaw Meats monthly community dinner",
-          "date": "2026-11-24",
-          "time": "18:00",
-          "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2026-11-24/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Kerrytown Concert House",
       "address": "415 N Fourth Ave, Ann Arbor, M, United States",
       "location_city": "",
@@ -7028,17 +6631,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 11,
+      "count": 10,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-11-24-independent-community-police-oversight-commission-e32c03f846ef3741",
-          "title": "Independent Community Police Oversight Commission",
-          "date": "2026-11-24",
-          "time": "6:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431764",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-01-city-planning-commission-fce93153a2e9ebe1",
           "title": "City Planning Commission",
@@ -7410,26 +7004,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 29,
+      "count": 39,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-24-la-bola-negra-34b8570aa4e34698",
-          "title": "La Bola Negra",
-          "date": "2026-11-24",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048125~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-24-return-to-reason-four-films-by-man-ray-24a74667c8dc67f3",
-          "title": "Return to Reason: Four Films by Man Ray",
-          "date": "2026-11-24",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1041259~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-11-25-warren-millers-days-off-bd04153afa6693a6",
           "title": "Warren Miller’s Days Off",
@@ -7449,11 +7025,29 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-11-27-once-upon-a-time-in-harlem-cbed9161ef2fa9cd",
+          "title": "Once Upon A Time In Harlem",
+          "date": "2026-11-27",
+          "time": "12:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049592~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-11-27-blue-friday-at-the-michigan-theater-f7bd1fa153991c23",
           "title": "Blue Friday at the Michigan Theater",
           "date": "2026-11-27",
           "time": "1:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1042056~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-la-bola-negra-3cfc670dcf999eca",
+          "title": "La Bola Negra",
+          "date": "2026-11-27",
+          "time": "3:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049597~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -7467,6 +7061,42 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-11-28-la-bola-negra-e1e51d37f13c5379",
+          "title": "La Bola Negra",
+          "date": "2026-11-28",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049598~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-once-upon-a-time-in-harlem-bb006217e99f99ed",
+          "title": "Once Upon A Time In Harlem",
+          "date": "2026-11-28",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049593~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-la-bola-negra-a9271ff966aa1e11",
+          "title": "La Bola Negra",
+          "date": "2026-11-28",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049599~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-once-upon-a-time-in-harlem-a1757c816ed864ea",
+          "title": "Once Upon A Time In Harlem",
+          "date": "2026-11-28",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049594~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-11-29-warner-bros-cartoon-shorts-d5a0ad723753809d",
           "title": "Warner Bros Cartoon Shorts",
           "date": "2026-11-29",
@@ -7476,11 +7106,65 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-11-29-once-upon-a-time-in-harlem-97c2732307090653",
+          "title": "Once Upon A Time In Harlem",
+          "date": "2026-11-29",
+          "time": "12:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049595~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-11-29-miracle-on-34th-street-0206678c50d37e76",
           "title": "Miracle on 34th Street",
           "date": "2026-11-29",
           "time": "1:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1043194~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-la-bola-negra-bfc3b63de9cc26a5",
+          "title": "La Bola Negra",
+          "date": "2026-11-29",
+          "time": "2:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049600~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-la-bola-negra-9f22960ae38283b7",
+          "title": "La Bola Negra",
+          "date": "2026-11-29",
+          "time": "5:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049601~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-once-upon-a-time-in-harlem-aa9c18db746f6ef1",
+          "title": "Once Upon A Time In Harlem",
+          "date": "2026-11-29",
+          "time": "5:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049596~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-01-la-bola-negra-ca741ab8a309a384",
+          "title": "La Bola Negra",
+          "date": "2026-12-01",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049602~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-01-stalker-604f68f47cccde2d",
+          "title": "Stalker",
+          "date": "2026-12-01",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049733~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -7883,15 +7567,6 @@
       "count": 10,
       "events": [
         {
-          "id": "riverside-2026-11-24-shape-note-singing-ypsilanti-6f027797704477c0",
-          "title": "Shape Note Singing | Ypsilanti",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://www.riversidearts.org/event/shape-note-singing-ypsilanti/2026-11-24/",
-          "source": "riverside",
-          "also_listed_at": []
-        },
-        {
           "id": "riverside-2026-11-27-riverside-swings-7a939c02298a22a4",
           "title": "Riverside Swings",
           "date": "2026-11-27",
@@ -7969,6 +7644,15 @@
           "date": "2026-12-22",
           "time": "7:00 PM",
           "url": "https://www.riversidearts.org/event/shape-note-singing-ypsilanti/2026-12-22/",
+          "source": "riverside",
+          "also_listed_at": []
+        },
+        {
+          "id": "riverside-2026-12-25-riverside-swings-59bbb3d580aa2c6a",
+          "title": "Riverside Swings",
+          "date": "2026-12-25",
+          "time": "8:00 PM",
+          "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2026-12-25/",
           "source": "riverside",
           "also_listed_at": []
         }
@@ -8160,44 +7844,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 12,
+      "count": 64,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-24-i-play-rocky-992fcf513afae32f",
-          "title": "I Play Rocky",
-          "date": "2026-11-24",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048154~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-24-you-can-see-everything-d3076de67b14218a",
-          "title": "You Can See Everything",
-          "date": "2026-11-24",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048180~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-24-wild-horse-nine-bb51f66cb44c814b",
-          "title": "Wild Horse Nine",
-          "date": "2026-11-24",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048168~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-24-club-kid-9f16d72fc0780393",
-          "title": "Club Kid",
-          "date": "2026-11-24",
-          "time": "7:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048140~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-11-25-i-play-rocky-ee627f693248e00c",
           "title": "I Play Rocky",
@@ -8267,6 +7915,510 @@
           "date": "2026-11-26",
           "time": "7:15pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048142~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-i-play-rocky-ae2284fe3f7ec726",
+          "title": "I Play Rocky",
+          "date": "2026-11-27",
+          "time": "3:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049641~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-wild-horse-nine-2f472cd50dbdd0b0",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-27",
+          "time": "3:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049681~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-paper-tiger-4019b869b4cba561",
+          "title": "Paper Tiger",
+          "date": "2026-11-27",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049608~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-club-kid-50946e34f00105e9",
+          "title": "Club Kid",
+          "date": "2026-11-27",
+          "time": "3:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049623~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-i-play-rocky-4959a5ff23213bef",
+          "title": "I Play Rocky",
+          "date": "2026-11-27",
+          "time": "6:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049642~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-wild-horse-nine-f59ea1ba69dbbd61",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-27",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049682~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-paper-tiger-69a3cecc7e303a1d",
+          "title": "Paper Tiger",
+          "date": "2026-11-27",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049609~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-club-kid-4a594db46be73216",
+          "title": "Club Kid",
+          "date": "2026-11-27",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049628~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-you-can-see-everything-f5efc1b4843ac44b",
+          "title": "You Can See Everything",
+          "date": "2026-11-27",
+          "time": "9:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049663~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-paper-tiger-a9da0a869b3ff430",
+          "title": "Paper Tiger",
+          "date": "2026-11-27",
+          "time": "9:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049610~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-club-kid-70cd77bac4d68a66",
+          "title": "Club Kid",
+          "date": "2026-11-27",
+          "time": "9:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049629~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-27-i-play-rocky-1e6e27fb93d3d650",
+          "title": "I Play Rocky",
+          "date": "2026-11-27",
+          "time": "9:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049643~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-i-play-rocky-5bbd2d49bfcf0788",
+          "title": "I Play Rocky",
+          "date": "2026-11-28",
+          "time": "10:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049647~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-paper-tiger-467048618f7d1764",
+          "title": "Paper Tiger",
+          "date": "2026-11-28",
+          "time": "10:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049614~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-club-kid-4a9fa9e87591be45",
+          "title": "Club Kid",
+          "date": "2026-11-28",
+          "time": "10:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049633~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-wild-horse-nine-9d615c81971a06d7",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-28",
+          "time": "10:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049686~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-i-play-rocky-7a878a7e8bf1cba1",
+          "title": "I Play Rocky",
+          "date": "2026-11-28",
+          "time": "1:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049644~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-wild-horse-nine-b820448cbbc6b397",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-28",
+          "time": "1:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049683~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-paper-tiger-7f65529b96c1392e",
+          "title": "Paper Tiger",
+          "date": "2026-11-28",
+          "time": "1:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049611~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-club-kid-dfd0a5a27ccc626d",
+          "title": "Club Kid",
+          "date": "2026-11-28",
+          "time": "1:50pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049630~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-i-play-rocky-b5e5d4cec86e0ea1",
+          "title": "I Play Rocky",
+          "date": "2026-11-28",
+          "time": "4:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049645~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-wild-horse-nine-cfdf74c88983b8e8",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-28",
+          "time": "4:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049684~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-paper-tiger-79acaba118d5caad",
+          "title": "Paper Tiger",
+          "date": "2026-11-28",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049612~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-club-kid-0c6eb7fd0e7ef54c",
+          "title": "Club Kid",
+          "date": "2026-11-28",
+          "time": "4:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049631~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-you-can-see-everything-1e170c356bb22147",
+          "title": "You Can See Everything",
+          "date": "2026-11-28",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049665~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-i-play-rocky-142e6d109356cfa0",
+          "title": "I Play Rocky",
+          "date": "2026-11-28",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049646~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-paper-tiger-3136332efcaf27b7",
+          "title": "Paper Tiger",
+          "date": "2026-11-28",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049613~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-28-club-kid-5bd0a7d5844c11c2",
+          "title": "Club Kid",
+          "date": "2026-11-28",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049632~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-i-play-rocky-4d99a75b86a28bd2",
+          "title": "I Play Rocky",
+          "date": "2026-11-29",
+          "time": "1:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049648~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-wild-horse-nine-5eb66c122ae2f3d5",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-29",
+          "time": "1:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049687~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-paper-tiger-1dee5edefff641e3",
+          "title": "Paper Tiger",
+          "date": "2026-11-29",
+          "time": "1:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049615~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-club-kid-19d14e56ba02a0c8",
+          "title": "Club Kid",
+          "date": "2026-11-29",
+          "time": "1:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049634~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-i-play-rocky-290c64f50601c291",
+          "title": "I Play Rocky",
+          "date": "2026-11-29",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049649~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-wild-horse-nine-551b4694a5420f67",
+          "title": "Wild Horse Nine",
+          "date": "2026-11-29",
+          "time": "4:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049688~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-paper-tiger-75517725a96d7aea",
+          "title": "Paper Tiger",
+          "date": "2026-11-29",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049616~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-club-kid-2d4bcb2c7dc6858c",
+          "title": "Club Kid",
+          "date": "2026-11-29",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049635~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-you-can-see-everything-f0d4d7d8421a5615",
+          "title": "You Can See Everything",
+          "date": "2026-11-29",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049667~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-i-play-rocky-3d8fd4973131753d",
+          "title": "I Play Rocky",
+          "date": "2026-11-29",
+          "time": "7:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049650~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-paper-tiger-1706ea6fe6701b46",
+          "title": "Paper Tiger",
+          "date": "2026-11-29",
+          "time": "7:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049617~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-11-29-club-kid-7d352ede7a0cd9a6",
+          "title": "Club Kid",
+          "date": "2026-11-29",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049636~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-01-i-play-rocky-a407076e9a0f0e92",
+          "title": "I Play Rocky",
+          "date": "2026-12-01",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049651~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-01-paper-tiger-c03456668bc7ec17",
+          "title": "Paper Tiger",
+          "date": "2026-12-01",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049618~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-01-club-kid-58607ff7b94fa976",
+          "title": "Club Kid",
+          "date": "2026-12-01",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049637~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-02-i-play-rocky-d75cba14fa62b145",
+          "title": "I Play Rocky",
+          "date": "2026-12-02",
+          "time": "6:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049652~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-02-wild-horse-nine-7e696bbe8d38fca0",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-02",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049695~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-02-paper-tiger-9a055a91e9dad331",
+          "title": "Paper Tiger",
+          "date": "2026-12-02",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049619~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-02-club-kid-a6c4da119ea9fc97",
+          "title": "Club Kid",
+          "date": "2026-12-02",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049638~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-i-play-rocky-e4d2f6b68390bf7c",
+          "title": "I Play Rocky",
+          "date": "2026-12-03",
+          "time": "3:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049654~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-wild-horse-nine-549db8567edad9a1",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-03",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049697~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-paper-tiger-8854b1a97c438715",
+          "title": "Paper Tiger",
+          "date": "2026-12-03",
+          "time": "3:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049620~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-club-kid-9d8a0a42db44af14",
+          "title": "Club Kid",
+          "date": "2026-12-03",
+          "time": "3:50pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049640~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-i-play-rocky-ef8b38b631875365",
+          "title": "I Play Rocky",
+          "date": "2026-12-03",
+          "time": "6:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049653~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-you-can-see-everything-56a3e35e1f164f8d",
+          "title": "You Can See Everything",
+          "date": "2026-12-03",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049671~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-paper-tiger-c1a78eedaae1ea9f",
+          "title": "Paper Tiger",
+          "date": "2026-12-03",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049621~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-03-club-kid-c098526b1e49bf27",
+          "title": "Club Kid",
+          "date": "2026-12-03",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049639~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-25-werwulf-452f98b7cfcd9d35",
+          "title": "Werwulf",
+          "date": "2026-12-25",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048714~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         }
@@ -8568,17 +8720,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-24-open-mic-3e04398b0f58bb0d",
-          "title": "Open Mic.",
-          "date": "2026-11-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-28/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-25-runnin-on-blues-44a3e3754939a4f3",
           "title": "Runnin’ on Blues.",
@@ -8691,41 +8834,13 @@
       ]
     },
     {
-      "venue": "Ypsilanti, Mich., Rynearson Stadium",
-      "address": "",
-      "location_city": "Ypsilanti",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "eastern_michigan-2026-11-24-emu-football-vs-kent-state-night-shift-at-the-factory-e6e5616f6f7a2d63",
-          "title": "EMU Football vs Kent State - Night Shift at The Factory",
-          "date": "2026-11-24",
-          "time": "7:00 pm",
-          "url": "https://today.emich.edu/calendar/16686",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Zal Gaz Grotto",
       "address": "2070 W. Stadium, Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 15,
+      "count": 14,
       "events": [
-        {
-          "id": "observer-2026-11-24-easy-street-jazz-band-c3699be2a3002187",
-          "title": "Easy Street Jazz Band.",
-          "date": "2026-11-24",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2026-11-24/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-jerry-mack-the-terraplanes-3e47b7e0b0afa768",
           "title": "Jerry Mack & the Terraplanes.",
@@ -8879,17 +8994,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-24-birdog-25a41876ca500453",
-          "title": "Birdog.",
-          "date": "2026-11-24",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/birdog/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-25-cracked-hooked-18a476983585612a",
           "title": "Cracked & Hooked.",
