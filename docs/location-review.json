@@ -1,253 +1,6 @@
 {
-  "count": 313,
+  "count": 304,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-investigate-labs-u-m-museum-of-natural-history-3e03b0d5d3832e58",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-11-25",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-29/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-chime-concert-kerrytown-market-shops-0cd6db2426e5d3c8",
-          "title": "Chime Concert: Kerrytown Market & Shops",
-          "date": "2026-11-25",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/chime-concert-kerrytown-market-shops-30/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-bastard-purple-rose-theatre-company-fa551dca4932fd38",
-          "title": "“Bastard”: Purple Rose Theatre Company",
-          "date": "2026-11-25",
-          "time": "3:00 PM",
-          "url": "https://annarborobserver.com/event/bastard-purple-rose-theatre-company-2/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-board-game-night-bløm-mead-cider-6c3cc412485a4af8",
-          "title": "Board Game Night: Bløm Mead + Cider",
-          "date": "2026-11-25",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/board-game-night-blom-mead-cider-12/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-magic-the-gathering-sylvan-factory-de524eb7dedc6b49",
-          "title": "Magic: The Gathering: Sylvan Factory",
-          "date": "2026-11-25",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/magic-the-gathering-sylvan-factory/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-drop-in-knitting-spun-9e9e049a69b47baf",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-11-25",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-24/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-the-game-michigan-vs-ohio-state-ann-arbor-district-library-67286e9f2d9b45f5",
-          "title": "“The Game: Michigan vs. Ohio State”: Ann Arbor District Library",
-          "date": "2026-11-25",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/the-game-michigan-vs-ohio-state-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-video-game-music-live-ann-arbor-district-library-17b92f6813e2e00f",
-          "title": "Video Game Music Live!: Ann Arbor District Library",
-          "date": "2026-11-25",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/video-game-music-live-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-figure-drawing-dzanc-house-88d8414e0af8e81c",
-          "title": "Figure Drawing: Dzanc House",
-          "date": "2026-11-25",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/figure-drawing-dzanc-house-6/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-ann-arbor-group-runs-fleet-feet-b9838b52f6df2c5a",
-          "title": "Ann Arbor Group Runs: Fleet Feet",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ann-arbor-group-runs-fleet-feet-29/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-community-sing-with-matt-watroba-interfaith-center-for-spiritual-growth-66b0aec87a8cf2c2",
-          "title": "“Community Sing with Matt Watroba”: Interfaith Center for Spiritual Growth",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/community-sing-with-matt-watroba-interfaith-center-for-spiritual-growth-5/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-warren-millers-days-off-michigan-theater-aabf7cb1f6b49ef5",
-          "title": "“Warren Miller’s Days Off”: Michigan Theater",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/warren-millers-days-off-michigan-theater/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-wednesday-night-swing-swing-ann-arbor-f8ece13a1b692978",
-          "title": "“Wednesday Night Swing”: Swing Ann Arbor",
-          "date": "2026-11-25",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/wednesday-night-swing-swing-ann-arbor-12/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -1758,25 +1511,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-11-30-michigan-marching-band-practice-4d9b8d52edc1145d",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-11-30",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-11-30/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-11-30-button-lab-ann-arbor-district-library-d96bfb1a0a6e0c54",
           "title": "“Button Lab”: Ann Arbor District Library",
           "date": "2026-11-30",
@@ -2024,11 +1758,11 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-01-michigan-marching-band-practice-41b11e670aa13678",
-          "title": "Michigan Marching Band Practice",
+          "id": "observer-2026-12-01-community-drawing-event-skyline-high-school-national-art-honor-society-8c04af385b161e41",
+          "title": "Community Drawing Event: Skyline High School National Art Honor Society",
           "date": "2026-12-01",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-01/",
+          "time": "4:00 PM",
+          "url": "https://annarborobserver.com/event/community-drawing-workshop-skyline-high-school-national-art-honor-society/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -2157,25 +1891,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-02-michigan-marching-band-practice-c7bd86a6df640d82",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-02",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-02/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-02-board-game-night-bløm-mead-cider-4a4628da8441da5f",
           "title": "Board Game Night: Bløm Mead + Cider",
           "date": "2026-12-02",
@@ -2257,25 +1972,6 @@
           "date": "2026-12-03",
           "time": "11:00 AM",
           "url": "https://annarborobserver.com/event/gretchens-house-foundation-thrift-store-grand-opening/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-03-michigan-marching-band-practice-87c0f485b0636cc3",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-03",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-03/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3031,49 +2727,11 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-07-michigan-marching-band-practice-19a6206503ec7975",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-07",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-07/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-07-harnessing-the-power-of-talking-out-loud-workshop-b5960c6d1cc26167",
           "title": "Harnessing the power of talking out loud workshop",
           "date": "2026-12-07",
           "time": "6:30 PM",
           "url": "https://annarborobserver.com/event/harnessing-the-power-of-talking-out-loud-workshop/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-michigan-marching-band-practice-6fa859e68af38b9d",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-08",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-08/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3164,25 +2822,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-09-michigan-marching-band-practice-dc24d61eb8e5638e",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-09",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-09/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-09-board-game-night-bløm-mead-cider-a6571e5982470827",
           "title": "Board Game Night: Bløm Mead + Cider",
           "date": "2026-12-09",
@@ -3245,25 +2884,6 @@
           "date": "2026-12-09",
           "time": "9:00 AM",
           "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-7/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-10-michigan-marching-band-practice-9935e53ad82e9c46",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-10",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-10/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3468,11 +3088,68 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-12-the-washtenaw-food-hub-holiday-market-3062439a730d9bc0",
+          "title": "The Washtenaw Food Hub Holiday Market",
+          "date": "2026-12-12",
+          "time": "10:00 AM",
+          "url": "https://annarborobserver.com/event/the-washtenaw-food-hub-holiday-market/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-12-winter-market-faee636d073d5699",
           "title": "Winter Market",
           "date": "2026-12-12",
           "time": "10:00 AM",
           "url": "https://annarborobserver.com/event/winter-market/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-12-tiny-expo-ann-arbor-district-library-d5b523a9979c2f04",
+          "title": "Tiny Expo: Ann Arbor District Library",
+          "date": "2026-12-12",
+          "time": "11:00 AM",
+          "url": "https://annarborobserver.com/event/tiny-expo-ann-arbor-district-library/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-12-bløm-holiday-solidarity-market-a5d76089b7232b12",
+          "title": "Bløm Holiday Solidarity Market",
+          "date": "2026-12-12",
+          "time": "12:00 PM",
+          "url": "https://annarborobserver.com/event/blom-holiday-solidarity-market/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3734,6 +3411,44 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-13-christkindlmarkt-st-thomas-catholic-church-8eaea142cdbfd7f5",
+          "title": "Christkindlmarkt: St. Thomas Catholic Church",
+          "date": "2026-12-13",
+          "time": "1:30 PM",
+          "url": "https://annarborobserver.com/event/christkindlmarkt-st-thomas-catholic-church/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-13-art-hop-holiday-shop-d3e32da073437316",
+          "title": "Art Hop! Holiday Shop",
+          "date": "2026-12-13",
+          "time": "2:00 PM",
+          "url": "https://annarborobserver.com/event/art-hop-holiday-shop/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-13-bastard-purple-rose-theatre-company-1f3a0579989a0cc3",
           "title": "“Bastard”: Purple Rose Theatre Company",
           "date": "2026-12-13",
@@ -3796,44 +3511,6 @@
           "date": "2026-12-13",
           "time": "3:00 PM",
           "url": "https://annarborobserver.com/event/winter-prairie-glow/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-michigan-marching-band-practice-6279828b1b9140f6",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-14",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-15-michigan-marching-band-practice-8afc4d3fd5ffebb4",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-15",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-15/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3924,25 +3601,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-16-michigan-marching-band-practice-bbab798cba2a1ffb",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-16",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-16/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-16-board-game-night-bløm-mead-cider-9bc42f30377b5816",
           "title": "Board Game Night: Bløm Mead + Cider",
           "date": "2026-12-16",
@@ -3967,25 +3625,6 @@
           "date": "2026-12-16",
           "time": "9:00 AM",
           "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-8/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-michigan-marching-band-practice-2f7c1d69b9ef8cf9",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-17",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-17/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4076,6 +3715,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-18-last-minute-makers-market-08e4fc95c8a9578b",
+          "title": "Last Minute Makers Market",
+          "date": "2026-12-18",
+          "time": "5:00 PM",
+          "url": "https://annarborobserver.com/event/last-minute-makers-market/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-18-teen-glow-party-b60545649c08684e",
           "title": "Teen Glow Party",
           "date": "2026-12-18",
@@ -4119,6 +3777,25 @@
           "date": "2026-12-18",
           "time": "8:30 PM",
           "url": "https://annarborobserver.com/event/bastard-purple-rose-theatre-company/2026-12-18/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-19-ypsi-artisans-holiday-market-af2af08010f988f6",
+          "title": "Ypsi Artisans Holiday Market",
+          "date": "2026-12-19",
+          "time": "10:00 AM",
+          "url": "https://annarborobserver.com/event/ypsi-artisans-holiday-market-2/2026-12-19/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4209,11 +3886,87 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-20-ann-arbor-oddities-bazaar-a160ba1b89cbf09a",
+          "title": "Ann Arbor Oddities Bazaar",
+          "date": "2026-12-20",
+          "time": "10:00 AM",
+          "url": "https://annarborobserver.com/event/ann-arbor-oddities-bazaar/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-20-ypsi-artisans-holiday-market-7abfdcc6c8ae7a73",
+          "title": "Ypsi Artisans Holiday Market",
+          "date": "2026-12-20",
+          "time": "10:00 AM",
+          "url": "https://annarborobserver.com/event/ypsi-artisans-holiday-market-2/2026-12-20/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-20-sunday-artisan-market-819b2ebad380c4b1",
           "title": "Sunday Artisan Market",
           "date": "2026-12-20",
           "time": "11:00 AM",
           "url": "https://annarborobserver.com/event/sunday-artisan-market-12/2026-12-20/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-20-vinyl-record-pop-up-homes-campus-774d963e7da32657",
+          "title": "Vinyl Record Pop-Up: HOMES Campus",
+          "date": "2026-12-20",
+          "time": "12:00 PM",
+          "url": "https://annarborobserver.com/event/vinyl-record-pop-up-homes-campus/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-20-art-puzzles-hot-chocolate-wsg-gallery-f0844c78346a7b77",
+          "title": "Art, Puzzles, & Hot Chocolate: WSG Gallery",
+          "date": "2026-12-20",
+          "time": "2:00 PM",
+          "url": "https://annarborobserver.com/event/art-puzzles-hot-chocolate-wsg-gallery/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4285,25 +4038,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-21-michigan-marching-band-practice-cade140c22bb8ab5",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-21",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-21-emu-mens-basketball-vs-grace-christian-89f45fb27d972301",
           "title": "EMU Men’s Basketball vs. Grace Christian",
           "date": "2026-12-21",
@@ -4361,25 +4095,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-22-michigan-marching-band-practice-e7e4b689bdd51b97",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-22",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-22/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-22-the-ann-arbor-tuesday-night-gmrs-radio-net-362c19d7be1cbee5",
           "title": "The Ann Arbor Tuesday Night GMRS Radio Net",
           "date": "2026-12-22",
@@ -4418,25 +4133,6 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-23-michigan-marching-band-practice-2e86493dbe1c52af",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-23",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
           "id": "observer-2026-12-23-board-game-night-bløm-mead-cider-d19ff9b3e15fa002",
           "title": "Board Game Night: Bløm Mead + Cider",
           "date": "2026-12-23",
@@ -4456,11 +4152,163 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-24-michigan-marching-band-practice-fc6ea8778136de01",
-          "title": "Michigan Marching Band Practice",
-          "date": "2026-12-24",
-          "time": "4:45 PM",
-          "url": "https://annarborobserver.com/event/michigan-marching-band-practice-3/2026-12-24/",
+          "id": "observer-2026-12-26-looking-forward-to-2027-a-mini-zine-of-aspirations-ann-arbor-district-library-8467633f09488532",
+          "title": "“Looking Forward to 2027: A Mini-Zine of Aspirations”: Ann Arbor District Library",
+          "date": "2026-12-26",
+          "time": "1:00 PM",
+          "url": "https://annarborobserver.com/event/looking-forward-to-2027-a-mini-zine-of-aspirations-ann-arbor-district-library/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-irving-berlins-holiday-inn-the-encore-musical-theatre-company-93aba9b3a7366c79",
+          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
+          "date": "2026-12-26",
+          "time": "2:00 PM",
+          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-26/1/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-owl-right-lets-fly-ann-arbor-district-library-4adec702d5cec66f",
+          "title": "“Owl Right, Let’s Fly!”: Ann Arbor District Library",
+          "date": "2026-12-26",
+          "time": "2:00 PM",
+          "url": "https://annarborobserver.com/event/owl-right-lets-fly-ann-arbor-district-library/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-candlelight-concert-kalkaska-string-quartet-c2e7d2a0ec0dc614",
+          "title": "Candlelight Concert: Kalkaska String Quartet",
+          "date": "2026-12-26",
+          "time": "6:30 PM",
+          "url": "https://annarborobserver.com/event/candlelight-concert-kalkaska-string-quartet/2026-12-26/1/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-irving-berlins-holiday-inn-the-encore-musical-theatre-company-df99b467fc672c5e",
+          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
+          "date": "2026-12-26",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-26/2/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-nate-armbruster-ann-arbor-comedy-showcase-2e684c3a0afb62d5",
+          "title": "Nate Armbruster: Ann Arbor Comedy Showcase",
+          "date": "2026-12-26",
+          "time": "7:15 PM",
+          "url": "https://annarborobserver.com/event/nate-armbruster-ann-arbor-comedy-showcase/2026-12-26/1/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-94daab75a88adf13",
+          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
+          "date": "2026-12-26",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-26/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-candlelight-concert-kalkaska-string-quartet-1a866dc3c8765172",
+          "title": "Candlelight Concert: Kalkaska String Quartet",
+          "date": "2026-12-26",
+          "time": "8:45 PM",
+          "url": "https://annarborobserver.com/event/candlelight-concert-kalkaska-string-quartet/2026-12-26/2/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-26-nate-armbruster-ann-arbor-comedy-showcase-d070cd0997b20455",
+          "title": "Nate Armbruster: Ann Arbor Comedy Showcase",
+          "date": "2026-12-26",
+          "time": "9:45 PM",
+          "url": "https://annarborobserver.com/event/nate-armbruster-ann-arbor-comedy-showcase/2026-12-26/2/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4632,35 +4480,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 53,
+      "count": 50,
       "events": [
-        {
-          "id": "eventbrite-2026-11-25-ricewood-thanksgiving-brisket-2026-89b3686782f10cdf",
-          "title": "Ricewood Thanksgiving Brisket 2026",
-          "date": "2026-11-25",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/ricewood-thanksgiving-brisket-2026-tickets-2004318776415",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-11-25-ann-arbor-sip-chat-bf6f9b9e322103c5",
-          "title": "Ann Arbor Sip & Chat",
-          "date": "2026-11-25",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-sip-chat-tickets-2004297720436",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-11-25-ann-arbor-official-thanksgiving-eve-bar-crawl-2026-4ee00154188c3ade",
-          "title": "Ann Arbor Official Thanksgiving Eve Bar Crawl 2026",
-          "date": "2026-11-25",
-          "time": "20:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-official-thanksgiving-eve-bar-crawl-2026-tickets-1983727142283",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-26-ann-arbor-michigan-empower-your-finances-4aa985f2c5d8e17a",
           "title": "Ann Arbor, Michigan:  Empower Your Finances",
@@ -5124,15 +4945,6 @@
       "count": 10,
       "events": [
         {
-          "id": "city_ann_arbor-2026-11-25-ann-arbor-farmers-market-wednesday-market-19f4606e36ff7368",
-          "title": "Ann Arbor Farmers Market Wednesday Market",
-          "date": "2026-11-25",
-          "time": "7:00 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454768",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
-        {
           "id": "city_ann_arbor-2026-11-28-ann-arbor-farmers-market-saturday-market-regular-hours-147db8a8abb60c8f",
           "title": "Ann Arbor Farmers Market Saturday Market Regular Hours",
           "date": "2026-11-28",
@@ -5212,6 +5024,15 @@
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454772",
           "source": "city_ann_arbor",
           "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-26-ann-arbor-farmers-market-saturday-market-regular-hours-540f81cfcf4ef7c0",
+          "title": "Ann Arbor Farmers Market Saturday Market Regular Hours",
+          "date": "2026-12-26",
+          "time": "7:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454875",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
         }
       ]
     },
@@ -5221,17 +5042,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "observer-2026-11-25-dance-party-c6891861ff061bba",
-          "title": "Dance Party.",
-          "date": "2026-11-25",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/dance-party/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-28-headless-7808ee3ee38b29fc",
           "title": "Headless.",
@@ -5428,17 +5240,6 @@
       "count": 21,
       "events": [
         {
-          "id": "blue_llama-2026-11-25-william-hill-iii-trio-a9f6ce5ee511cc07",
-          "title": "William Hill III Trio",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://bluellamaclub.com/event/william-hill-iii-trio-3/",
-          "source": "blue_llama",
-          "also_listed_at": [
-            "https://annarborobserver.com/event/william-hill-iii-trio/"
-          ]
-        },
-        {
           "id": "blue_llama-2026-11-27-don-hicks-friends-d2d2f76f160a0c47",
           "title": "Don Hicks & Friends",
           "date": "2026-11-27",
@@ -5619,6 +5420,15 @@
           "url": "https://bluellamaclub.com/event/noah-hogan-quartet/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2026-12-26-sean-dobbins-soulful-holidays-e1e2d1a7e3e344cb",
+          "title": "Sean Dobbins Soulful Holidays",
+          "date": "2026-12-26",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/sean-dobbins-soulful-holidays/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -5628,17 +5438,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 8,
+      "count": 7,
       "events": [
-        {
-          "id": "eastern_michigan-2026-11-25-day-before-thanksgiving-no-classes-university-closed-91a632ee99722548",
-          "title": "Day Before Thanksgiving  - No Classes, University Closed",
-          "date": "2026-11-25",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/16734",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2026-11-26-university-closed-thanksgiving-day-eb2211ae9e67f87b",
           "title": "University Closed: Thanksgiving Day",
@@ -5752,24 +5553,6 @@
       "reason": "incomplete_address",
       "count": 29,
       "events": [
-        {
-          "id": "detroit_street_filling-2026-11-25-happy-hour-jordan-smith-hays-7e66ad70a5b72dc7",
-          "title": "Happy Hour: Jordan Smith-Hays",
-          "date": "2026-11-25",
-          "time": "5:30 PM",
-          "url": "https://www.nstarlounge.com/events/hhjordansmithhays11-24",
-          "source": "detroit_street_filling",
-          "also_listed_at": []
-        },
-        {
-          "id": "detroit_street_filling-2026-11-25-open-mic-wednesday-w-annie-bacon-forrest-hejkal-148b34c5a14918c3",
-          "title": "OPEN MIC WEDNESDAY W/ Annie Bacon & Forrest Hejkal",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://www.nstarlounge.com/events/openmic11-25",
-          "source": "detroit_street_filling",
-          "also_listed_at": []
-        },
         {
           "id": "detroit_street_filling-2026-11-27-happy-hour-kedron-400568f2d939aac2",
           "title": "Happy Hour: Kedron",
@@ -6012,6 +5795,24 @@
           "url": "https://www.nstarlounge.com/events/gingersmack12-23",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2026-12-26-dirk-kroll-band-27710bc5fa99387d",
+          "title": "Dirk Kroll Band",
+          "date": "2026-12-26",
+          "time": "6:00 PM",
+          "url": "https://www.nstarlounge.com/events/dirkkrollband",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2026-12-26-isaac-e809338614e31c89",
+          "title": "ISAAC",
+          "date": "2026-12-26",
+          "time": "8:30 PM",
+          "url": "https://www.nstarlounge.com/events/isaac",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -6059,17 +5860,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 22,
       "events": [
-        {
-          "id": "observer-2026-11-25-jake-reichbart-a31117436c4a2846",
-          "title": "Jake Reichbart.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-11-25/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-rick-burgess-trio-e7ada1050c8b8941",
           "title": "Rick Burgess Trio.",
@@ -6249,6 +6041,24 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-24/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2026-12-25-rick-burgess-trio-ffccacd30633783e",
+          "title": "Rick Burgess Trio.",
+          "date": "2026-12-25",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/rick-burgess-trio/2026-12-25/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2026-12-26-rick-burgess-trio-68ba2b064fc90cb7",
+          "title": "Rick Burgess Trio.",
+          "date": "2026-12-26",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/rick-burgess-trio/2026-12-26/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -6361,17 +6171,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "observer-2026-11-25-irish-ish-470b47d53e3249e6",
-          "title": "Irish-ish.",
-          "date": "2026-11-25",
-          "time": "4:00 PM",
-          "url": "https://annarborobserver.com/event/irish-ish-4/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-28-so-say-we-all-e24356c4202e809d",
           "title": "So Say We All.",
@@ -6472,25 +6273,6 @@
           "time": "19:00",
           "url": "https://thesuntimesnews.com/event/dixons-violin-live-2/",
           "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "JD’s Stage",
-      "address": "117 ½ S. Main, Chelsea",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-25-mikaela-davis-john-lee-shannon-493e4d55c4cc892d",
-          "title": "Mikaela Davis & John Lee Shannon.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/mikaela-davis-john-lee-shannon/",
-          "source": "observer",
           "also_listed_at": []
         }
       ]
@@ -7004,26 +6786,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 39,
+      "count": 37,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-25-warren-millers-days-off-bd04153afa6693a6",
-          "title": "Warren Miller’s Days Off",
-          "date": "2026-11-25",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1040969~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-25-la-bola-negra-b594056a74aff2b0",
-          "title": "La Bola Negra",
-          "date": "2026-11-25",
-          "time": "7:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048126~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-11-27-once-upon-a-time-in-harlem-cbed9161ef2fa9cd",
           "title": "Once Upon A Time In Harlem",
@@ -7384,17 +7148,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "observer-2026-11-25-avery-cox-0bc11e92ad3dc478",
-          "title": "Avery Cox.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/avery-cox/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-barks-tales-6b6181c29b59675f",
           "title": "Bark’s Tales.",
@@ -7421,26 +7176,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-25-jordan-smith-hays-26f73c1ce29072fe",
-          "title": "Jordan Smith-Hays.",
-          "date": "2026-11-25",
-          "time": "5:30 PM",
-          "url": "https://annarborobserver.com/event/jordan-smith-hays-3/",
-          "source": "observer",
-          "also_listed_at": []
-        },
-        {
-          "id": "observer-2026-11-25-open-mic-52ea5b5faa9791a4",
-          "title": "Open Mic.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-19/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-kedron-e0db2cf690fefddc",
           "title": "Kedron.",
@@ -7489,8 +7226,17 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 3,
       "events": [
+        {
+          "id": "city_ann_arbor-2026-12-01-employees39-retirement-system-board-of-trustees-dfe00b0ab6bfa1af",
+          "title": "Employees&#39; Retirement System Board of Trustees",
+          "date": "2026-12-01",
+          "time": "3:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214475065",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
         {
           "id": "city_ann_arbor-2026-12-17-employees39-retirement-system-board-of-trustees-315578bfffbb0c83",
           "title": "Employees&#39; Retirement System Board of Trustees",
@@ -7711,17 +7457,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "observer-2026-11-25-strawberry-lake-4f989a71d23cd11e",
-          "title": "Strawberry Lake.",
-          "date": "2026-11-25",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/strawberry-lake-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-abbey-rose-co-aabcbcb0702f2dfd",
           "title": "Abbey Rose & Co.",
@@ -7844,44 +7581,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 64,
+      "count": 61,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-25-i-play-rocky-ee627f693248e00c",
-          "title": "I Play Rocky",
-          "date": "2026-11-25",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048155~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-25-you-can-see-everything-6a19eb65dcf63ee2",
-          "title": "You Can See Everything",
-          "date": "2026-11-25",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048181~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-25-wild-horse-nine-7c9dfb01f1450c92",
-          "title": "Wild Horse Nine",
-          "date": "2026-11-25",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048169~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-25-club-kid-6fa8c0de3db8c28c",
-          "title": "Club Kid",
-          "date": "2026-11-25",
-          "time": "7:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048141~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-11-26-i-play-rocky-2117063338d914cc",
           "title": "I Play Rocky",
@@ -8421,6 +8122,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048714~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-26-werwulf-a20029902eae4c0b",
+          "title": "Werwulf",
+          "date": "2026-12-26",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048715~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -8561,17 +8271,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-25-double-wide-ride-166614eb8a700bda",
-          "title": "Double Wide Ride.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/double-wide-ride-4/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-corndaddy-89ccda21614373f7",
           "title": "Corndaddy.",
@@ -8720,17 +8421,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-11-25-runnin-on-blues-44a3e3754939a4f3",
-          "title": "Runnin’ on Blues.",
-          "date": "2026-11-25",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/runnin-on-blues-4/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-no-conflict-b79fa0172abb3c4b",
           "title": "No Conflict.",
@@ -8766,17 +8458,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 7,
+      "count": 6,
       "events": [
-        {
-          "id": "eventbrite-2026-11-25-trivia-drag-show-at-tap-room-raising-money-for-coats-for-kids-ypsi-7f9de4753bff7628",
-          "title": "TRIVIA & Drag Show at Tap Room raising money for Coats for Kids Ypsi",
-          "date": "2026-11-25",
-          "time": "18:15",
-          "url": "https://www.eventbrite.com/e/trivia-drag-show-at-tap-room-raising-money-for-coats-for-kids-ypsi-tickets-2004587586433",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-29-breakfast-with-santa-3c19f232011cfcf7",
           "title": "Breakfast with Santa",
@@ -8994,17 +8677,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-11-25-cracked-hooked-18a476983585612a",
-          "title": "Cracked & Hooked.",
-          "date": "2026-11-25",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/cracked-hooked-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-27-honey-static-467310de1475b386",
           "title": "Honey Static.",

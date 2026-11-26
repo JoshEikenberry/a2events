@@ -1,22 +1,5 @@
 [
   {
-    "id": "city_ann_arbor-2026-11-25-ann-arbor-farmers-market-wednesday-market-19f4606e36ff7368",
-    "title": "Ann Arbor Farmers Market Wednesday Market",
-    "date": "2026-11-25",
-    "time": "7:00 AM",
-    "venue": "Ann Arbor Farmers Market",
-    "address": "",
-    "category": "city_ann_arbor",
-    "tags": [],
-    "description": "",
-    "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454768",
-    "source": "city_ann_arbor",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369157+00:00"
-  },
-  {
     "id": "city_ann_arbor-2026-11-28-ann-arbor-farmers-market-saturday-market-regular-hours-147db8a8abb60c8f",
     "title": "Ann Arbor Farmers Market Saturday Market Regular Hours",
     "date": "2026-11-28",
@@ -31,7 +14,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369280+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138493+00:00"
+  },
+  {
+    "id": "city_ann_arbor-2026-12-01-employees39-retirement-system-board-of-trustees-dfe00b0ab6bfa1af",
+    "title": "Employees&#39; Retirement System Board of Trustees",
+    "date": "2026-12-01",
+    "time": "3:00 PM",
+    "venue": "Pension Office, 532 S. Maple",
+    "address": "",
+    "category": "city_ann_arbor",
+    "tags": [
+      "public_meeting"
+    ],
+    "description": "Investment Policy Committee &#8211; Retirement System &amp; VEBA<br /><a href=\"http://a2gov.legistar.com/Calendar.aspx\" target=\"_blank\" rel=\"noopener\">View city council, boards and commissions meeting agendas.</a>",
+    "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214475065",
+    "source": "city_ann_arbor",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-26T17:04:09.138599+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-01-city-planning-commission-fce93153a2e9ebe1",
@@ -50,7 +52,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369377+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138679+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-02-ann-arbor-farmers-market-wednesday-market-c79f2b9aeb204be8",
@@ -67,7 +69,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369470+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138771+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-02-downtown-development-authority-56e0a0e308b8b489",
@@ -84,7 +86,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369592+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138840+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-02-zoning-board-of-appeals-11dad342eae2e73a",
@@ -103,7 +105,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369689+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138906+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-02-ann-arbor-public-art-commission-e99928546be13b33",
@@ -122,7 +124,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369788+00:00"
+    "scraped_at": "2026-11-26T17:04:09.138980+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-03-greenbelt-advisory-commission-gac-9966ca95add71d28",
@@ -141,7 +143,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369881+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139047+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-03-cinema-amp-sustainability-series-no-impact-man-with-pre-screening-climate-cafe-7d362815e2e9a613",
@@ -158,7 +160,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.369978+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139119+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-03-glrea-ann-arbor-solar-stories-fcfbf82c1b4683f8",
@@ -175,7 +177,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370066+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139185+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-04-free-family-trivia-night-370d8e7955b0fc07",
@@ -192,7 +194,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370152+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139247+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-04-plant-based-pledge-program-at-kindlefest-28cb259d1b6e9a24",
@@ -209,7 +211,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370239+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139310+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-05-ann-arbor-farmers-market-saturday-market-regular-hours-347585bbb15bbcf9",
@@ -226,7 +228,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370326+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139374+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-07-city-council-168582647eb3cfd9",
@@ -245,7 +247,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370410+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139433+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-elizabeth-dean-fund-committee-dfb381d3acc8a7ec",
@@ -262,7 +264,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370495+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139493+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-housing-board-of-appeals-cfde110a05e7ceb9",
@@ -281,7 +283,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370601+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139552+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-council-administration-committee-1af86631896c722a",
@@ -300,7 +302,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370688+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139612+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-budget-and-labor-committee-0aaba9d4d543fe1d",
@@ -317,7 +319,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370774+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139672+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-sustainability-commission-ea1d410dbf942660",
@@ -336,7 +338,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370857+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139745+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-08-city-planning-commission-1ae235100716862d",
@@ -355,7 +357,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.370939+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139811+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-09-ann-arbor-farmers-market-wednesday-market-6fc4a8f94c17009f",
@@ -372,7 +374,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371025+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139876+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-09-kids-make-believe-walking-sticks-ce5e1c5202dd5f7c",
@@ -389,7 +391,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371112+00:00"
+    "scraped_at": "2026-11-26T17:04:09.139946+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-09-human-rights-commission-fbf6afe2a76bf074",
@@ -408,7 +410,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371199+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140009+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-09-human-rights-commission-11f9158e99ef5ca2",
@@ -427,7 +429,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371283+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140070+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-10-audit-committee-508f3afa1d15407b",
@@ -444,7 +446,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371366+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140130+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-10-audit-committee-e89c49e1acd1738e",
@@ -461,7 +463,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371450+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140188+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-10-renters-commission-09f4364b54966adc",
@@ -480,7 +482,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371558+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140245+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-10-historic-district-commission-de0fe13723bee904",
@@ -499,7 +501,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371646+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140302+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-12-ann-arbor-farmers-market-saturday-market-regular-hours-f8236122c2ff6367",
@@ -516,7 +518,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371733+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140361+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-12-gingerbread-story-stroll-and-cookie-decorating-c0a6294af5ab45e2",
@@ -533,7 +535,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371820+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140420+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-13-plant-based-cooking-demonstration-at-larcher-catering-amp-bakery-0d6818318d05aa1e",
@@ -550,7 +552,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371910+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140481+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-14-city-council-eed8fcd8f128578e",
@@ -569,7 +571,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.371994+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140535+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-15-board-of-review-614263813d11d828",
@@ -588,7 +590,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372086+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140590+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-15-park-advisory-commission-7e2b7414cbb8a2e7",
@@ -607,7 +609,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372175+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140647+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-15-city-planning-commission-e0926205555c408b",
@@ -626,7 +628,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372258+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140703+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-16-ann-arbor-farmers-market-wednesday-market-800b36e6991111a8",
@@ -643,7 +645,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372342+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140775+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-16-downtown-development-authority-639231b821d26414",
@@ -660,7 +662,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372427+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140833+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-16-commission-on-disability-issues-01a967dd31ba3516",
@@ -679,7 +681,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372524+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140889+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-employees39-retirement-system-board-of-trustees-315578bfffbb0c83",
@@ -698,7 +700,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372620+00:00"
+    "scraped_at": "2026-11-26T17:04:09.140948+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-retiree-health-care-benefit-plan-amp-trust-board-of-trustees-veba-9001f8ef24622292",
@@ -717,7 +719,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372711+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141007+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-building-board-of-appeals-7a4ee2855e27589a",
@@ -736,7 +738,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372797+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141061+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-monthly-clothing-swap-clothing-swap-gift-swap-and-furoshiki-workshop-a55ab1f048801767",
@@ -753,7 +755,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372888+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141120+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-public-market-advisory-commission-9ad6a06a54031048",
@@ -772,7 +774,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.372975+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141176+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-public-market-advisory-commission-541b3fd3fc214d41",
@@ -791,7 +793,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373064+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141231+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-renters-commission-67ac576aa2796411",
@@ -810,7 +812,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373145+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141285+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-17-housing-commission-304309f7cf21fc01",
@@ -829,7 +831,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373227+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141339+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-18-love-a-park-wosi-f0f3cbcd781257c4",
@@ -846,7 +848,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373312+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141394+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-19-ann-arbor-farmers-market-saturday-market-regular-hours-9161c8a5667fb221",
@@ -863,7 +865,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373400+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141451+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-21-city-council-7aad12210a37fdee",
@@ -882,7 +884,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373486+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141505+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-22-independent-community-police-oversight-commission-29cb90af27538f63",
@@ -901,7 +903,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373592+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141563+00:00"
   },
   {
     "id": "city_ann_arbor-2026-12-23-ann-arbor-farmers-market-wednesday-market-d82d6e069e936df2",
@@ -918,6 +920,23 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-25T16:59:45.373680+00:00"
+    "scraped_at": "2026-11-26T17:04:09.141620+00:00"
+  },
+  {
+    "id": "city_ann_arbor-2026-12-26-ann-arbor-farmers-market-saturday-market-regular-hours-540f81cfcf4ef7c0",
+    "title": "Ann Arbor Farmers Market Saturday Market Regular Hours",
+    "date": "2026-12-26",
+    "time": "7:00 AM",
+    "venue": "Ann Arbor Farmers Market",
+    "address": "",
+    "category": "city_ann_arbor",
+    "tags": [],
+    "description": "",
+    "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454875",
+    "source": "city_ann_arbor",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-26T17:04:09.141677+00:00"
   }
 ]
