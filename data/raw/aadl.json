@@ -1,24 +1,5 @@
 [
   {
-    "id": "aadl-2026-11-27-tiny-apothecary-69a121707e2995a7",
-    "title": "Tiny Apothecary",
-    "date": "2026-11-27",
-    "time": "5:30 PM",
-    "venue": "Downtown Library: Secret Lab",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/671024",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.817740+00:00"
-  },
-  {
     "id": "aadl-2026-11-28-splatoon-3-hyper-local-splatfest-c9b323500106e89f",
     "title": "Splatoon 3: Hyper-Local Splatfest",
     "date": "2026-11-28",
@@ -35,7 +16,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.818090+00:00"
+    "scraped_at": "2026-11-28T18:15:58.970386+00:00"
   },
   {
     "id": "aadl-2026-11-28-pop-punk-embroidery-5617d9200348a186",
@@ -54,7 +35,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.818392+00:00"
+    "scraped_at": "2026-11-28T18:15:58.970840+00:00"
   },
   {
     "id": "aadl-2026-11-28-ann-arbor-civic-theater-presents-myth-understood-155584f691870d8b",
@@ -73,7 +54,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.818708+00:00"
+    "scraped_at": "2026-11-28T18:15:58.971316+00:00"
   },
   {
     "id": "aadl-2026-11-28-littlest-sewists-c917e223acf74314",
@@ -92,7 +73,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.819008+00:00"
+    "scraped_at": "2026-11-28T18:15:58.971725+00:00"
   },
   {
     "id": "aadl-2026-11-29-spanish-storytime-58b8acc80b994263",
@@ -111,7 +92,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.819293+00:00"
+    "scraped_at": "2026-11-28T18:15:58.972143+00:00"
   },
   {
     "id": "aadl-2026-11-29-pok\u00e9battle-sunday-03537eea3696675e",
@@ -130,7 +111,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.819643+00:00"
+    "scraped_at": "2026-11-28T18:15:58.972552+00:00"
   },
   {
     "id": "aadl-2026-11-29-one-string-electric-guitar-806f64135a114270",
@@ -149,7 +130,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.819997+00:00"
+    "scraped_at": "2026-11-28T18:15:58.972957+00:00"
   },
   {
     "id": "aadl-2026-11-29-ann-arbor-civic-theater-presents-myth-understood-2c5c98602648828f",
@@ -168,26 +149,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.820303+00:00"
-  },
-  {
-    "id": "aadl-2026-11-30-preschool-storytimes-71db38dd2f78ad5d",
-    "title": "Preschool Storytimes",
-    "date": "2026-11-30",
-    "time": "10:30 AM",
-    "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "preschool_storytimes"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/646342",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.820598+00:00"
+    "scraped_at": "2026-11-28T18:15:58.973360+00:00"
   },
   {
     "id": "aadl-2026-11-30-baby-playgroups-a3eb41b9be3bf2b6",
@@ -206,7 +168,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.820901+00:00"
+    "scraped_at": "2026-11-28T18:15:58.973752+00:00"
+  },
+  {
+    "id": "aadl-2026-11-30-preschool-storytimes-71db38dd2f78ad5d",
+    "title": "Preschool Storytimes",
+    "date": "2026-11-30",
+    "time": "10:30 AM",
+    "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/646342",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:15:58.974176+00:00"
   },
   {
     "id": "aadl-2026-11-30-washtenaw-literacy-digital-skills-d16957b92843f408",
@@ -225,7 +206,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.821185+00:00"
+    "scraped_at": "2026-11-28T18:15:58.974554+00:00"
   },
   {
     "id": "aadl-2026-11-30-button-lab-a83f63c4cef6b904",
@@ -244,26 +225,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.821462+00:00"
-  },
-  {
-    "id": "aadl-2026-11-30-beginner-needle-felting-snow-hares-dd45481782bbc1fd",
-    "title": "Beginner Needle Felting: Snow Hares",
-    "date": "2026-11-30",
-    "time": "6:00 PM",
-    "venue": "Downtown Library: Lower Level Program Room Teen\u2013Adult",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/674307",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.821762+00:00"
+    "scraped_at": "2026-11-28T18:15:58.974946+00:00"
   },
   {
     "id": "aadl-2026-11-30-haunted-mitten-presents-true-crime-in-tree-town-fae31a7818f106a7",
@@ -282,7 +244,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.822047+00:00"
+    "scraped_at": "2026-11-28T18:15:58.975328+00:00"
   },
   {
     "id": "aadl-2026-11-30-esl-conversation-groups-86a35f5bce430b51",
@@ -301,26 +263,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.822332+00:00"
+    "scraped_at": "2026-11-28T18:15:58.975699+00:00"
   },
   {
-    "id": "aadl-2026-12-01-baby-playgroups-d8eb77cba2afbbd0",
-    "title": "Baby Playgroups",
-    "date": "2026-12-01",
-    "time": "11:00 AM",
-    "venue": "Traverwood Branch: Program Room Babies Up To 24 Months",
+    "id": "aadl-2026-11-30-beginner-needle-felting-snow-hares-dd45481782bbc1fd",
+    "title": "Beginner Needle Felting: Snow Hares",
+    "date": "2026-11-30",
+    "time": "6:00 PM",
+    "venue": "Downtown Library: Lower Level Program Room Teen\u2013Adult",
     "address": "",
     "category": "community",
     "tags": [
-      "baby_playgroups"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644751",
+    "url": "https://www.aadl.org/node/674307",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.822616+00:00"
+    "scraped_at": "2026-11-28T18:15:58.976129+00:00"
   },
   {
     "id": "aadl-2026-12-01-preschool-storytimes-1568538916416b56",
@@ -339,7 +301,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.822918+00:00"
+    "scraped_at": "2026-11-28T18:15:58.976505+00:00"
   },
   {
     "id": "aadl-2026-12-01-preschool-storytimes-8613d633c87b9492",
@@ -358,7 +320,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.823200+00:00"
+    "scraped_at": "2026-11-28T18:15:58.976891+00:00"
+  },
+  {
+    "id": "aadl-2026-12-01-baby-playgroups-d8eb77cba2afbbd0",
+    "title": "Baby Playgroups",
+    "date": "2026-12-01",
+    "time": "11:00 AM",
+    "venue": "Traverwood Branch: Program Room Babies Up To 24 Months",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "baby_playgroups"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644751",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:15:58.977261+00:00"
   },
   {
     "id": "aadl-2026-12-01-letterpress-open-lab-269c155815a8c2a3",
@@ -377,26 +358,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:01.823478+00:00"
-  },
-  {
-    "id": "aadl-2026-12-01-lets-be-friends-record-collectors-35e763b9d2576660",
-    "title": "Let's Be Friends | Record Collectors",
-    "date": "2026-12-01",
-    "time": "6:00 PM",
-    "venue": "Malletts Creek Branch: Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/671302",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.848823+00:00"
+    "scraped_at": "2026-11-28T18:15:58.977633+00:00"
   },
   {
     "id": "aadl-2026-12-01-aadl-welcomes-medicaid-basics-common-problems-what-you-need-to-know-where-to-get-help-b7e3ca16263e197a",
@@ -415,7 +377,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.849143+00:00"
+    "scraped_at": "2026-11-28T18:15:58.978028+00:00"
   },
   {
     "id": "aadl-2026-12-01-canceled-aadl-welcomes-the-sierra-club-1a5a19d52f1d9909",
@@ -434,26 +396,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.849437+00:00"
+    "scraped_at": "2026-11-28T18:15:59.719107+00:00"
   },
   {
-    "id": "aadl-2026-12-02-preschool-storytimes-91d25a90beab36ff",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-02",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
+    "id": "aadl-2026-12-01-lets-be-friends-record-collectors-35e763b9d2576660",
+    "title": "Let's Be Friends | Record Collectors",
+    "date": "2026-12-01",
+    "time": "6:00 PM",
+    "venue": "Malletts Creek Branch: Program Room",
     "address": "",
     "category": "community",
     "tags": [
-      "preschool_storytimes"
+      "public_event"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/646070",
+    "url": "https://www.aadl.org/node/671302",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.849744+00:00"
+    "scraped_at": "2026-11-28T18:15:59.719510+00:00"
   },
   {
     "id": "aadl-2026-12-02-baby-playgroups-eba30900b147d1fb",
@@ -472,7 +434,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.850034+00:00"
+    "scraped_at": "2026-11-28T18:15:59.719920+00:00"
   },
   {
     "id": "aadl-2026-12-02-baby-playgroups-2dd90240fbd8671d",
@@ -491,26 +453,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.850312+00:00"
+    "scraped_at": "2026-11-28T18:15:59.720307+00:00"
   },
   {
-    "id": "aadl-2026-12-02-esl-conversation-groups-d8fdc4b2ae749be0",
-    "title": "ESL Conversation Groups",
+    "id": "aadl-2026-12-02-preschool-storytimes-91d25a90beab36ff",
+    "title": "Preschool Storytimes",
     "date": "2026-12-02",
-    "time": "6:00 PM",
-    "venue": "Malletts Creek Branch: Program Room",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
     "address": "",
     "category": "community",
     "tags": [
-      "public_event"
+      "preschool_storytimes"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644857",
+    "url": "https://www.aadl.org/node/646070",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.850589+00:00"
+    "scraped_at": "2026-11-28T18:15:59.720682+00:00"
   },
   {
     "id": "aadl-2026-12-02-folk-song-jam-along-92fa59bd283a8a7f",
@@ -529,7 +491,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.850890+00:00"
+    "scraped_at": "2026-11-28T18:15:59.721072+00:00"
   },
   {
     "id": "aadl-2026-12-02-inside-the-local-music-community-99e819966039902d",
@@ -548,7 +510,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.851183+00:00"
+    "scraped_at": "2026-11-28T18:15:59.721462+00:00"
+  },
+  {
+    "id": "aadl-2026-12-02-esl-conversation-groups-d8fdc4b2ae749be0",
+    "title": "ESL Conversation Groups",
+    "date": "2026-12-02",
+    "time": "6:00 PM",
+    "venue": "Malletts Creek Branch: Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644857",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:15:59.721854+00:00"
   },
   {
     "id": "aadl-2026-12-02-tournament-of-tomes-2027-social-mixer-5b8fec53473aa5f6",
@@ -567,7 +548,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.851470+00:00"
+    "scraped_at": "2026-11-28T18:15:59.722233+00:00"
   },
   {
     "id": "aadl-2026-12-03-esl-conversation-groups-980ea0a1f81ede45",
@@ -586,7 +567,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.851766+00:00"
+    "scraped_at": "2026-11-28T18:15:59.722610+00:00"
   },
   {
     "id": "aadl-2026-12-03-preschool-storytimes-08040195a3e0ec45",
@@ -605,7 +586,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.852062+00:00"
+    "scraped_at": "2026-11-28T18:15:59.723003+00:00"
   },
   {
     "id": "aadl-2026-12-03-preschool-storytimes-09d167d3ddf654a6",
@@ -624,7 +605,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.852347+00:00"
+    "scraped_at": "2026-11-28T18:15:59.723374+00:00"
   },
   {
     "id": "aadl-2026-12-03-young-scientists-478827bd303e1053",
@@ -643,7 +624,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.852632+00:00"
+    "scraped_at": "2026-11-28T18:15:59.723740+00:00"
   },
   {
     "id": "aadl-2026-12-03-open-lab-button-makers-silhouette-cutting-machines-die-cutters-embossers-367185dd836f3009",
@@ -662,26 +643,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.852940+00:00"
-  },
-  {
-    "id": "aadl-2026-12-03-author-event-writing-from-life-dr-carmen-bugan-in-conversation-a616c70d1373ab23",
-    "title": "Author Event | Writing from Life: Dr. Carmen Bugan in Conversation",
-    "date": "2026-12-03",
-    "time": "6:30 PM",
-    "venue": "Downtown Library: 4th Floor Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/673238",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.853200+00:00"
+    "scraped_at": "2026-11-28T18:15:59.724138+00:00"
   },
   {
     "id": "aadl-2026-12-03-emerging-writers-write-in-e8666ebbdbc86159",
@@ -700,26 +662,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.853455+00:00"
+    "scraped_at": "2026-11-28T18:15:59.724503+00:00"
   },
   {
-    "id": "aadl-2026-12-04-esl-conversation-groups-e28c149bf534ca6c",
-    "title": "ESL Conversation Groups",
-    "date": "2026-12-04",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room",
+    "id": "aadl-2026-12-03-author-event-writing-from-life-dr-carmen-bugan-in-conversation-a616c70d1373ab23",
+    "title": "Author Event | Writing from Life: Dr. Carmen Bugan in Conversation",
+    "date": "2026-12-03",
+    "time": "6:30 PM",
+    "venue": "Downtown Library: 4th Floor Program Room",
     "address": "",
     "category": "community",
     "tags": [
       "public_event"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644910",
+    "url": "https://www.aadl.org/node/673238",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.853716+00:00"
+    "scraped_at": "2026-11-28T18:15:59.724891+00:00"
   },
   {
     "id": "aadl-2026-12-04-baby-playgroups-347df940c94a22cf",
@@ -738,7 +700,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.853975+00:00"
+    "scraped_at": "2026-11-28T18:15:59.725262+00:00"
+  },
+  {
+    "id": "aadl-2026-12-04-esl-conversation-groups-e28c149bf534ca6c",
+    "title": "ESL Conversation Groups",
+    "date": "2026-12-04",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644910",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:15:59.725622+00:00"
   },
   {
     "id": "aadl-2026-12-04-preschool-storytimes-e52167ca25cb3b81",
@@ -757,7 +738,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:02.854229+00:00"
+    "scraped_at": "2026-11-28T18:15:59.726030+00:00"
   },
   {
     "id": "aadl-2026-12-04-miniatures-painting-workshop-ba6d195ba3136d4e",
@@ -776,7 +757,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.365098+00:00"
+    "scraped_at": "2026-11-28T18:15:59.726390+00:00"
   },
   {
     "id": "aadl-2026-12-04-friday-night-ai-can-ai-help-nature-thrive-0152a975dfb128dd",
@@ -795,7 +776,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.365391+00:00"
+    "scraped_at": "2026-11-28T18:16:01.250286+00:00"
   },
   {
     "id": "aadl-2026-12-05-aadl-welcomes-wee-write-with-826michigan-6dd7b665ab793bba",
@@ -814,26 +795,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.365667+00:00"
-  },
-  {
-    "id": "aadl-2026-12-05-cardboard-elevator-b1fe8c33a282b8d4",
-    "title": "Cardboard Elevator",
-    "date": "2026-12-05",
-    "time": "11:00 AM",
-    "venue": "Downtown Library: Secret Lab Grade K\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/669624",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.365955+00:00"
+    "scraped_at": "2026-11-28T18:16:01.250708+00:00"
   },
   {
     "id": "aadl-2026-12-05-french-storytime-559e7e0085983407",
@@ -852,26 +814,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.366219+00:00"
+    "scraped_at": "2026-11-28T18:16:01.251123+00:00"
   },
   {
-    "id": "aadl-2026-12-05-wapur-washtenaw-area-pick-up-robotics-828bb17a4e2ccfb0",
-    "title": "WAPUR | Washtenaw Area Pick-Up Robotics!",
+    "id": "aadl-2026-12-05-cardboard-elevator-b1fe8c33a282b8d4",
+    "title": "Cardboard Elevator",
     "date": "2026-12-05",
-    "time": "2:00 PM",
-    "venue": "AALF (265 Parkland Plaza) Kids & Families",
+    "time": "11:00 AM",
+    "venue": "Downtown Library: Secret Lab Grade K\u20135",
     "address": "",
     "category": "community",
     "tags": [
-      "public_event"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/676850",
+    "url": "https://www.aadl.org/node/669624",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.366503+00:00"
+    "scraped_at": "2026-11-28T18:16:01.251503+00:00"
   },
   {
     "id": "aadl-2026-12-05-giant-taco-sculptures-62b7808187120014",
@@ -890,7 +852,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.366814+00:00"
+    "scraped_at": "2026-11-28T18:16:01.251903+00:00"
   },
   {
     "id": "aadl-2026-12-05-thumping-stomp-boxes-2ce0f564a68687b7",
@@ -909,7 +871,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.367097+00:00"
+    "scraped_at": "2026-11-28T18:16:01.252282+00:00"
+  },
+  {
+    "id": "aadl-2026-12-05-wapur-washtenaw-area-pick-up-robotics-828bb17a4e2ccfb0",
+    "title": "WAPUR | Washtenaw Area Pick-Up Robotics!",
+    "date": "2026-12-05",
+    "time": "2:00 PM",
+    "venue": "AALF (265 Parkland Plaza) Kids & Families",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/676850",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:01.252662+00:00"
   },
   {
     "id": "aadl-2026-12-06-dancing-babies-with-robin-robinson-68e7d15799bdc511",
@@ -928,7 +909,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.367387+00:00"
+    "scraped_at": "2026-11-28T18:16:01.253067+00:00"
   },
   {
     "id": "aadl-2026-12-06-aadl-welcomes-jewish-storytime-and-activities-bd1e33e82ca51c80",
@@ -947,7 +928,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.367683+00:00"
+    "scraped_at": "2026-11-28T18:16:01.253452+00:00"
   },
   {
     "id": "aadl-2026-12-06-spanish-storytime-926512ae61509d77",
@@ -966,26 +947,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.367995+00:00"
-  },
-  {
-    "id": "aadl-2026-12-06-animal-ear-floral-headbands-6ebb1f9c75d04cb5",
-    "title": "Animal Ear & Floral Headbands",
-    "date": "2026-12-06",
-    "time": "1:00 PM",
-    "venue": "Traverwood Branch: Program Room Grade K\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/669551",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.368267+00:00"
+    "scraped_at": "2026-11-28T18:16:01.253862+00:00"
   },
   {
     "id": "aadl-2026-12-06-science-or-magic-e9fdd19ed9d15005",
@@ -1004,26 +966,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.368520+00:00"
+    "scraped_at": "2026-11-28T18:16:01.254242+00:00"
   },
   {
-    "id": "aadl-2026-12-06-letterpress-open-lab-bebb684703d2851a",
-    "title": "Letterpress Open Lab",
+    "id": "aadl-2026-12-06-animal-ear-floral-headbands-6ebb1f9c75d04cb5",
+    "title": "Animal Ear & Floral Headbands",
     "date": "2026-12-06",
-    "time": "2:00 PM",
-    "venue": "Downtown Library: Secret Lab",
+    "time": "1:00 PM",
+    "venue": "Traverwood Branch: Program Room Grade K\u20135",
     "address": "",
     "category": "community",
     "tags": [
-      "public_event"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/671225",
+    "url": "https://www.aadl.org/node/669551",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.368789+00:00"
+    "scraped_at": "2026-11-28T18:16:01.254616+00:00"
   },
   {
     "id": "aadl-2026-12-06-gift-wrap-swap-e3ecd95995705661",
@@ -1042,7 +1004,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.369046+00:00"
+    "scraped_at": "2026-11-28T18:16:01.255026+00:00"
   },
   {
     "id": "aadl-2026-12-06-sprang-weaving-with-beth-battey-ca269ce2e3cb4c75",
@@ -1061,26 +1023,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.369297+00:00"
+    "scraped_at": "2026-11-28T18:16:01.255393+00:00"
   },
   {
-    "id": "aadl-2026-12-07-baby-playgroups-19b02120cc8de341",
-    "title": "Baby Playgroups",
-    "date": "2026-12-07",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
+    "id": "aadl-2026-12-06-letterpress-open-lab-bebb684703d2851a",
+    "title": "Letterpress Open Lab",
+    "date": "2026-12-06",
+    "time": "2:00 PM",
+    "venue": "Downtown Library: Secret Lab",
     "address": "",
     "category": "community",
     "tags": [
-      "baby_playgroups"
+      "public_event"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644173",
+    "url": "https://www.aadl.org/node/671225",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.369545+00:00"
+    "scraped_at": "2026-11-28T18:16:01.255760+00:00"
   },
   {
     "id": "aadl-2026-12-07-preschool-storytimes-167451da34a6da7e",
@@ -1099,7 +1061,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.369811+00:00"
+    "scraped_at": "2026-11-28T18:16:01.256159+00:00"
   },
   {
     "id": "aadl-2026-12-07-preschool-artstart-66818d49c532a9cd",
@@ -1118,7 +1080,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.370063+00:00"
+    "scraped_at": "2026-11-28T18:16:01.256543+00:00"
+  },
+  {
+    "id": "aadl-2026-12-07-baby-playgroups-19b02120cc8de341",
+    "title": "Baby Playgroups",
+    "date": "2026-12-07",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "baby_playgroups"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644173",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:01.256936+00:00"
   },
   {
     "id": "aadl-2026-12-07-washtenaw-literacy-digital-skills-fdb8cfc6e24fff9d",
@@ -1137,26 +1118,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:04.370315+00:00"
-  },
-  {
-    "id": "aadl-2026-12-07-sewing-lab-pattern-reading-9ab33c2d6335a73c",
-    "title": "Sewing Lab | Pattern Reading",
-    "date": "2026-12-07",
-    "time": "6:00 PM",
-    "venue": "Downtown Library: Secret Lab Grade 6\u2013Adult",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/645715",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.871389+00:00"
+    "scraped_at": "2026-11-28T18:16:01.257318+00:00"
   },
   {
     "id": "aadl-2026-12-07-smell-tell-scentscapes-on-land-sea-and-out-of-this-world-a0867d75f82309d0",
@@ -1175,7 +1137,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.871747+00:00"
+    "scraped_at": "2026-11-28T18:16:01.257698+00:00"
   },
   {
     "id": "aadl-2026-12-07-esl-conversation-groups-b5eee129aaebc37e",
@@ -1194,26 +1156,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.872055+00:00"
+    "scraped_at": "2026-11-28T18:16:02.715076+00:00"
   },
   {
-    "id": "aadl-2026-12-08-preschool-storytimes-f3b28468fd35e100",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-08",
-    "time": "11:00 AM",
-    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
+    "id": "aadl-2026-12-07-sewing-lab-pattern-reading-9ab33c2d6335a73c",
+    "title": "Sewing Lab | Pattern Reading",
+    "date": "2026-12-07",
+    "time": "6:00 PM",
+    "venue": "Downtown Library: Secret Lab Grade 6\u2013Adult",
     "address": "",
     "category": "community",
     "tags": [
-      "preschool_storytimes"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644700",
+    "url": "https://www.aadl.org/node/645715",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.872350+00:00"
+    "scraped_at": "2026-11-28T18:16:02.715482+00:00"
   },
   {
     "id": "aadl-2026-12-08-baby-playgroups-3acf59cebf308c93",
@@ -1232,7 +1194,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.872638+00:00"
+    "scraped_at": "2026-11-28T18:16:02.715893+00:00"
   },
   {
     "id": "aadl-2026-12-08-preschool-storytimes-751ca78a10233fbb",
@@ -1251,7 +1213,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.872944+00:00"
+    "scraped_at": "2026-11-28T18:16:02.716277+00:00"
+  },
+  {
+    "id": "aadl-2026-12-08-preschool-storytimes-f3b28468fd35e100",
+    "title": "Preschool Storytimes",
+    "date": "2026-12-08",
+    "time": "11:00 AM",
+    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644700",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:02.716662+00:00"
   },
   {
     "id": "aadl-2026-12-08-introductory-woodcarving-evergreen-trees-337219b292e87cc8",
@@ -1270,26 +1251,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.873224+00:00"
-  },
-  {
-    "id": "aadl-2026-12-08-book-page-wreath-0d726d1c4a640291",
-    "title": "Book Page Wreath",
-    "date": "2026-12-08",
-    "time": "6:00 PM",
-    "venue": "Pittsfield Branch: Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/671028",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.873506+00:00"
+    "scraped_at": "2026-11-28T18:16:02.717067+00:00"
   },
   {
     "id": "aadl-2026-12-08-a-posse-of-poets-readings-by-scott-beal-terry-blackhawk-ellen-stone-keith-taylor-9fb7c705f583881a",
@@ -1308,26 +1270,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.873790+00:00"
+    "scraped_at": "2026-11-28T18:16:02.717448+00:00"
   },
   {
-    "id": "aadl-2026-12-09-baby-playgroups-d3641106d896f01e",
-    "title": "Baby Playgroups",
-    "date": "2026-12-09",
-    "time": "10:30 AM",
-    "venue": "Pittsfield Branch: Program Room Babies Up To 24 Months",
+    "id": "aadl-2026-12-08-book-page-wreath-0d726d1c4a640291",
+    "title": "Book Page Wreath",
+    "date": "2026-12-08",
+    "time": "6:00 PM",
+    "venue": "Pittsfield Branch: Program Room",
     "address": "",
     "category": "community",
     "tags": [
-      "baby_playgroups"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644032",
+    "url": "https://www.aadl.org/node/671028",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.874048+00:00"
+    "scraped_at": "2026-11-28T18:16:02.717835+00:00"
   },
   {
     "id": "aadl-2026-12-09-baby-playgroups-c948db3fa8915a3b",
@@ -1346,7 +1308,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.874316+00:00"
+    "scraped_at": "2026-11-28T18:16:02.718220+00:00"
   },
   {
     "id": "aadl-2026-12-09-preschool-storytimes-10f8022cf464d0e2",
@@ -1365,26 +1327,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.874577+00:00"
+    "scraped_at": "2026-11-28T18:16:02.718594+00:00"
   },
   {
-    "id": "aadl-2026-12-09-diorama-rama-4583d0bbec25b5bc",
-    "title": "Diorama-rama",
+    "id": "aadl-2026-12-09-baby-playgroups-d3641106d896f01e",
+    "title": "Baby Playgroups",
     "date": "2026-12-09",
-    "time": "1:00 PM",
-    "venue": "Westgate Branch: West Side Room Grade K\u20135",
+    "time": "10:30 AM",
+    "venue": "Pittsfield Branch: Program Room Babies Up To 24 Months",
     "address": "",
     "category": "community",
     "tags": [
-      "crafts"
+      "baby_playgroups"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/675816",
+    "url": "https://www.aadl.org/node/644032",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.874847+00:00"
+    "scraped_at": "2026-11-28T18:16:02.718998+00:00"
   },
   {
     "id": "aadl-2026-12-09-beaded-pipe-cleaner-icicles-snowflakes-15e12e3a5e3d97fb",
@@ -1403,7 +1365,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.875107+00:00"
+    "scraped_at": "2026-11-28T18:16:02.719375+00:00"
+  },
+  {
+    "id": "aadl-2026-12-09-diorama-rama-4583d0bbec25b5bc",
+    "title": "Diorama-rama",
+    "date": "2026-12-09",
+    "time": "1:00 PM",
+    "venue": "Westgate Branch: West Side Room Grade K\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/675816",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:02.719751+00:00"
   },
   {
     "id": "aadl-2026-12-09-preschool-artstart-128bd31770c907ec",
@@ -1422,7 +1403,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.875356+00:00"
+    "scraped_at": "2026-11-28T18:16:02.720162+00:00"
   },
   {
     "id": "aadl-2026-12-09-block-printing-workshop-7cc33b10aaffe9fb",
@@ -1441,26 +1422,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.875606+00:00"
-  },
-  {
-    "id": "aadl-2026-12-09-esl-conversation-groups-38070cc7c08eedc8",
-    "title": "ESL Conversation Groups",
-    "date": "2026-12-09",
-    "time": "6:00 PM",
-    "venue": "Malletts Creek Branch: Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644858",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.875874+00:00"
+    "scraped_at": "2026-11-28T18:16:02.720539+00:00"
   },
   {
     "id": "aadl-2026-12-09-wordplay-and-puzzles-from-block-party-puzzles-3c698e2f95c993ed",
@@ -1479,7 +1441,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.876127+00:00"
+    "scraped_at": "2026-11-28T18:16:02.720956+00:00"
   },
   {
     "id": "aadl-2026-12-09-intro-to-home-recording-f9df5bfda822929e",
@@ -1498,45 +1460,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.876376+00:00"
+    "scraped_at": "2026-11-28T18:16:02.721325+00:00"
   },
   {
-    "id": "aadl-2026-12-10-preschool-artstart-0eb5f9131143a0c2",
-    "title": "Preschool ArtStart",
-    "date": "2026-12-10",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room Age 2\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/669709",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:05.876633+00:00"
-  },
-  {
-    "id": "aadl-2026-12-10-korean-storytime-1c9a6a4b67e26e14",
-    "title": "Korean Storytime",
-    "date": "2026-12-10",
-    "time": "10:30 AM",
-    "venue": "Downtown Library: 1st Floor Lobby Babies & Preschoolers",
+    "id": "aadl-2026-12-09-esl-conversation-groups-38070cc7c08eedc8",
+    "title": "ESL Conversation Groups",
+    "date": "2026-12-09",
+    "time": "6:00 PM",
+    "venue": "Malletts Creek Branch: Program Room",
     "address": "",
     "category": "community",
     "tags": [
       "public_event"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/673286",
+    "url": "https://www.aadl.org/node/644858",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.354298+00:00"
+    "scraped_at": "2026-11-28T18:16:02.721691+00:00"
   },
   {
     "id": "aadl-2026-12-10-esl-conversation-groups-f33fac2728e90835",
@@ -1555,7 +1498,45 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.354598+00:00"
+    "scraped_at": "2026-11-28T18:16:02.722087+00:00"
+  },
+  {
+    "id": "aadl-2026-12-10-preschool-artstart-0eb5f9131143a0c2",
+    "title": "Preschool ArtStart",
+    "date": "2026-12-10",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Age 2\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/669709",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:02.722469+00:00"
+  },
+  {
+    "id": "aadl-2026-12-10-korean-storytime-1c9a6a4b67e26e14",
+    "title": "Korean Storytime",
+    "date": "2026-12-10",
+    "time": "10:30 AM",
+    "venue": "Downtown Library: 1st Floor Lobby Babies & Preschoolers",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/673286",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:04.190158+00:00"
   },
   {
     "id": "aadl-2026-12-10-preschool-storytimes-c12864e74dbbb367",
@@ -1574,7 +1555,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.354920+00:00"
+    "scraped_at": "2026-11-28T18:16:04.190575+00:00"
   },
   {
     "id": "aadl-2026-12-10-preschool-storytimes-3aa4ed9efc895763",
@@ -1593,7 +1574,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.355194+00:00"
+    "scraped_at": "2026-11-28T18:16:04.190989+00:00"
   },
   {
     "id": "aadl-2026-12-10-open-paint-mini-acrylic-paintings-f9bfb336a58dc3e8",
@@ -1612,7 +1593,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.355458+00:00"
+    "scraped_at": "2026-11-28T18:16:04.191377+00:00"
   },
   {
     "id": "aadl-2026-12-10-open-lab-3d-printers-laser-engraver-3d-pens-d6d3cb362f5ba9b4",
@@ -1631,7 +1612,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.355734+00:00"
+    "scraped_at": "2026-11-28T18:16:04.191765+00:00"
   },
   {
     "id": "aadl-2026-12-10-connie-converse-american-cassandra-with-author-howard-fishman-d2394ffd659e0c71",
@@ -1650,7 +1631,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.355992+00:00"
+    "scraped_at": "2026-11-28T18:16:04.192210+00:00"
   },
   {
     "id": "aadl-2026-12-10-mini-hoop-embroidery-6c38117bc0b8642d",
@@ -1669,26 +1650,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.356241+00:00"
-  },
-  {
-    "id": "aadl-2026-12-11-esl-conversation-groups-9a8d97cf759a9f9b",
-    "title": "ESL Conversation Groups",
-    "date": "2026-12-11",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644911",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.356506+00:00"
+    "scraped_at": "2026-11-28T18:16:04.192596+00:00"
   },
   {
     "id": "aadl-2026-12-11-baby-playgroups-e7e6e754065dc85c",
@@ -1707,7 +1669,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.356825+00:00"
+    "scraped_at": "2026-11-28T18:16:04.193007+00:00"
   },
   {
     "id": "aadl-2026-12-11-toddler-activity-course-2703d7d7da1d1989",
@@ -1726,7 +1688,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.357096+00:00"
+    "scraped_at": "2026-11-28T18:16:04.193391+00:00"
+  },
+  {
+    "id": "aadl-2026-12-11-esl-conversation-groups-9a8d97cf759a9f9b",
+    "title": "ESL Conversation Groups",
+    "date": "2026-12-11",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644911",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:04.193766+00:00"
   },
   {
     "id": "aadl-2026-12-11-preschool-storytimes-1caaf326976ef25e",
@@ -1745,7 +1726,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.357354+00:00"
+    "scraped_at": "2026-11-28T18:16:04.194163+00:00"
   },
   {
     "id": "aadl-2026-12-12-aadl-welcomes-wee-write-with-826michigan-b8ef9b89f47aa0f0",
@@ -1764,7 +1745,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.357624+00:00"
+    "scraped_at": "2026-11-28T18:16:04.194545+00:00"
   },
   {
     "id": "aadl-2026-12-12-tiny-expo-indie-art-craft-fair-da39bb0fe3350e6f",
@@ -1783,7 +1764,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.357927+00:00"
+    "scraped_at": "2026-11-28T18:16:04.194946+00:00"
   },
   {
     "id": "aadl-2026-12-12-tiny-expo-hands-on-crafts-0623d85b0b58cdf5",
@@ -1802,7 +1783,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.358187+00:00"
+    "scraped_at": "2026-11-28T18:16:04.195325+00:00"
   },
   {
     "id": "aadl-2026-12-13-arabic-storytime-25628cd1d89bdb4c",
@@ -1821,26 +1802,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.358440+00:00"
-  },
-  {
-    "id": "aadl-2026-12-13-tiny-birds-in-motion-64feb94380cdc534",
-    "title": "Tiny Birds in Motion",
-    "date": "2026-12-13",
-    "time": "12:00 PM",
-    "venue": "Downtown Library: Secret Lab Grade 3\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/668913",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.358700+00:00"
+    "scraped_at": "2026-11-28T18:16:04.195703+00:00"
   },
   {
     "id": "aadl-2026-12-13-lego-connection-3c314d2e01a74b4c",
@@ -1859,7 +1821,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.358957+00:00"
+    "scraped_at": "2026-11-28T18:16:04.196094+00:00"
+  },
+  {
+    "id": "aadl-2026-12-13-tiny-birds-in-motion-64feb94380cdc534",
+    "title": "Tiny Birds in Motion",
+    "date": "2026-12-13",
+    "time": "12:00 PM",
+    "venue": "Downtown Library: Secret Lab Grade 3\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/668913",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:04.196473+00:00"
   },
   {
     "id": "aadl-2026-12-13-n\u00e5lbinding-ancient-fiber-arts-craft-ee7d98b5629ac45a",
@@ -1878,26 +1859,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.359205+00:00"
-  },
-  {
-    "id": "aadl-2026-12-14-preschool-storytimes-86b9fff4afb2b509",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-14",
-    "time": "10:30 AM",
-    "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "preschool_storytimes"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/646344",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:07.359452+00:00"
+    "scraped_at": "2026-11-28T18:16:04.196882+00:00"
   },
   {
     "id": "aadl-2026-12-14-baby-playgroups-976fc57498ac5095",
@@ -1916,7 +1878,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.885674+00:00"
+    "scraped_at": "2026-11-28T18:16:04.197264+00:00"
+  },
+  {
+    "id": "aadl-2026-12-14-preschool-storytimes-86b9fff4afb2b509",
+    "title": "Preschool Storytimes",
+    "date": "2026-12-14",
+    "time": "10:30 AM",
+    "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/646344",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:04.197641+00:00"
   },
   {
     "id": "aadl-2026-12-14-washtenaw-literacy-digital-skills-406cbbc4375d66fc",
@@ -1935,7 +1916,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.886019+00:00"
+    "scraped_at": "2026-11-28T18:16:05.742296+00:00"
   },
   {
     "id": "aadl-2026-12-14-esl-conversation-groups-244d6cb79e32ee4b",
@@ -1954,7 +1935,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.886311+00:00"
+    "scraped_at": "2026-11-28T18:16:05.742707+00:00"
   },
   {
     "id": "aadl-2026-12-14-canceled-aadl-board-meeting-december-14-2026-a570cbccc467e182",
@@ -1973,26 +1954,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.886598+00:00"
-  },
-  {
-    "id": "aadl-2026-12-15-preschool-storytimes-756cf449551b0d46",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-15",
-    "time": "11:00 AM",
-    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "preschool_storytimes"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644701",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.886907+00:00"
+    "scraped_at": "2026-11-28T18:16:05.743124+00:00"
   },
   {
     "id": "aadl-2026-12-15-baby-playgroups-2361c5e202a12703",
@@ -2011,7 +1973,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.887186+00:00"
+    "scraped_at": "2026-11-28T18:16:05.743512+00:00"
   },
   {
     "id": "aadl-2026-12-15-preschool-storytimes-0ee9bd8e05f48c8f",
@@ -2030,7 +1992,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.887481+00:00"
+    "scraped_at": "2026-11-28T18:16:05.743917+00:00"
+  },
+  {
+    "id": "aadl-2026-12-15-preschool-storytimes-756cf449551b0d46",
+    "title": "Preschool Storytimes",
+    "date": "2026-12-15",
+    "time": "11:00 AM",
+    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644701",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:05.744303+00:00"
   },
   {
     "id": "aadl-2026-12-15-inhabitants-architects-significant-residences-of-ann-arbor-with-dale-carlson-c725703f10b70f86",
@@ -2049,7 +2030,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.887780+00:00"
+    "scraped_at": "2026-11-28T18:16:05.744685+00:00"
   },
   {
     "id": "aadl-2026-12-15-riso-lab-5ee31c2eb5a916f0",
@@ -2068,7 +2049,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.888076+00:00"
+    "scraped_at": "2026-11-28T18:16:05.745086+00:00"
   },
   {
     "id": "aadl-2026-12-15-the-listening-room-geese-getting-killed-679108f933edf1ed",
@@ -2087,26 +2068,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.888367+00:00"
-  },
-  {
-    "id": "aadl-2026-12-16-baby-playgroups-8523e34f8fef56f4",
-    "title": "Baby Playgroups",
-    "date": "2026-12-16",
-    "time": "10:30 AM",
-    "venue": "Pittsfield Branch: Program Room Babies Up To 24 Months",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "baby_playgroups"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644033",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.888649+00:00"
+    "scraped_at": "2026-11-28T18:16:05.745470+00:00"
   },
   {
     "id": "aadl-2026-12-16-baby-playgroups-a1f33579ce806891",
@@ -2125,7 +2087,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.888948+00:00"
+    "scraped_at": "2026-11-28T18:16:05.745866+00:00"
   },
   {
     "id": "aadl-2026-12-16-preschool-storytimes-cafe12deb1d6731b",
@@ -2144,7 +2106,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.889231+00:00"
+    "scraped_at": "2026-11-28T18:16:05.746251+00:00"
+  },
+  {
+    "id": "aadl-2026-12-16-baby-playgroups-8523e34f8fef56f4",
+    "title": "Baby Playgroups",
+    "date": "2026-12-16",
+    "time": "10:30 AM",
+    "venue": "Pittsfield Branch: Program Room Babies Up To 24 Months",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "baby_playgroups"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644033",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:05.746630+00:00"
   },
   {
     "id": "aadl-2026-12-16-letterpress-open-lab-20f7bfe9e9cd9c5e",
@@ -2163,26 +2144,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.889488+00:00"
-  },
-  {
-    "id": "aadl-2026-12-16-embroidered-paper-bookmarks-3520a89cc0fa87ca",
-    "title": "Embroidered Paper Bookmarks",
-    "date": "2026-12-16",
-    "time": "6:00 PM",
-    "venue": "Pittsfield Branch: Program Room",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/672951",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.889751+00:00"
+    "scraped_at": "2026-11-28T18:16:05.747040+00:00"
   },
   {
     "id": "aadl-2026-12-16-downtown-library-project-rfp-open-house-3724225f0ebaccaf",
@@ -2201,7 +2163,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.890005+00:00"
+    "scraped_at": "2026-11-28T18:16:05.747418+00:00"
   },
   {
     "id": "aadl-2026-12-16-esl-conversation-groups-e54f49bc3585ab21",
@@ -2220,7 +2182,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.890252+00:00"
+    "scraped_at": "2026-11-28T18:16:05.747793+00:00"
+  },
+  {
+    "id": "aadl-2026-12-16-embroidered-paper-bookmarks-3520a89cc0fa87ca",
+    "title": "Embroidered Paper Bookmarks",
+    "date": "2026-12-16",
+    "time": "6:00 PM",
+    "venue": "Pittsfield Branch: Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/672951",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:05.748187+00:00"
   },
   {
     "id": "aadl-2026-12-16-the-enduring-popularity-of-murder-she-wrote-and-cozy-mysteries-with-dr-bridget-kies-176ff918fbbea382",
@@ -2239,7 +2220,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.890510+00:00"
+    "scraped_at": "2026-11-28T18:16:05.748576+00:00"
   },
   {
     "id": "aadl-2026-12-17-little-play-date-127e02646519cafc",
@@ -2258,7 +2239,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.890790+00:00"
+    "scraped_at": "2026-11-28T18:16:05.748969+00:00"
   },
   {
     "id": "aadl-2026-12-17-esl-conversation-groups-e4d11bd1039d9080",
@@ -2277,26 +2258,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:08.891048+00:00"
-  },
-  {
-    "id": "aadl-2026-12-17-preschool-storytimes-cee731cba941dbca",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-17",
-    "time": "11:00 AM",
-    "venue": "Traverwood Branch: Program Room Age 2\u20135 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "preschool_storytimes"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644233",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.395841+00:00"
+    "scraped_at": "2026-11-28T18:16:05.749339+00:00"
   },
   {
     "id": "aadl-2026-12-17-preschool-storytimes-03f5e6c93671b9ce",
@@ -2315,7 +2277,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.396156+00:00"
+    "scraped_at": "2026-11-28T18:16:05.749713+00:00"
+  },
+  {
+    "id": "aadl-2026-12-17-preschool-storytimes-cee731cba941dbca",
+    "title": "Preschool Storytimes",
+    "date": "2026-12-17",
+    "time": "11:00 AM",
+    "venue": "Traverwood Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644233",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:07.191664+00:00"
   },
   {
     "id": "aadl-2026-12-17-open-lab-sewing-machines-silhouette-cutters-heat-press-72e6e0e1b4871ae5",
@@ -2334,7 +2315,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.396438+00:00"
+    "scraped_at": "2026-11-28T18:16:07.192119+00:00"
   },
   {
     "id": "aadl-2026-12-17-aadl-welcomes-mental-health-book-club-with-nami-music-and-mind-harnessing-the-arts-for-health-and-wellness-20984734de8ea512",
@@ -2353,26 +2334,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.396722+00:00"
-  },
-  {
-    "id": "aadl-2026-12-18-sensation-stations-e8ea0226d9abf26b",
-    "title": "Sensation Stations",
-    "date": "2026-12-18",
-    "time": "10:30 AM",
-    "venue": "Traverwood Branch: Program Room Ages 10 Months\u20132 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/673757",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.396992+00:00"
+    "scraped_at": "2026-11-28T18:16:07.192526+00:00"
   },
   {
     "id": "aadl-2026-12-18-esl-conversation-groups-f03f5485433fb6d0",
@@ -2391,7 +2353,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.397251+00:00"
+    "scraped_at": "2026-11-28T18:16:07.192937+00:00"
   },
   {
     "id": "aadl-2026-12-18-baby-playgroups-a1eb37826be3ed25",
@@ -2410,7 +2372,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.397536+00:00"
+    "scraped_at": "2026-11-28T18:16:07.193328+00:00"
+  },
+  {
+    "id": "aadl-2026-12-18-sensation-stations-e8ea0226d9abf26b",
+    "title": "Sensation Stations",
+    "date": "2026-12-18",
+    "time": "10:30 AM",
+    "venue": "Traverwood Branch: Program Room Ages 10 Months\u20132 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/673757",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:07.193717+00:00"
   },
   {
     "id": "aadl-2026-12-18-preschool-storytimes-a5a48971ecc1f9c3",
@@ -2429,7 +2410,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.397853+00:00"
+    "scraped_at": "2026-11-28T18:16:07.194122+00:00"
   },
   {
     "id": "aadl-2026-12-18-button-lab-b91c021600a005cc",
@@ -2448,7 +2429,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.398147+00:00"
+    "scraped_at": "2026-11-28T18:16:07.194500+00:00"
   },
   {
     "id": "aadl-2026-12-18-world-famous-trivia-6b6bd94e5c28a79f",
@@ -2467,26 +2448,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.398440+00:00"
-  },
-  {
-    "id": "aadl-2026-12-19-baby-chick-pom-pom-5a01d43928198dee",
-    "title": "Baby Chick Pom Pom",
-    "date": "2026-12-19",
-    "time": "11:00 AM",
-    "venue": "Traverwood Branch: Program Room Grade K\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "crafts"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/674456",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.398763+00:00"
+    "scraped_at": "2026-11-28T18:16:07.194903+00:00"
   },
   {
     "id": "aadl-2026-12-19-spy-academy-d02c608899b63ba4",
@@ -2505,7 +2467,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.399049+00:00"
+    "scraped_at": "2026-11-28T18:16:07.195299+00:00"
   },
   {
     "id": "aadl-2026-12-19-japanese-storytime-12aef08be5f7f968",
@@ -2524,26 +2486,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.399311+00:00"
+    "scraped_at": "2026-11-28T18:16:07.195679+00:00"
   },
   {
-    "id": "aadl-2026-12-19-super-smash-bros-ultimate-tournament-b62f8c9b1386453a",
-    "title": "Super Smash Bros. Ultimate Tournament",
+    "id": "aadl-2026-12-19-baby-chick-pom-pom-5a01d43928198dee",
+    "title": "Baby Chick Pom Pom",
     "date": "2026-12-19",
-    "time": "1:00 PM",
-    "venue": "Downtown Library: 4th Floor Program Room",
+    "time": "11:00 AM",
+    "venue": "Traverwood Branch: Program Room Grade K\u20135",
     "address": "",
     "category": "community",
     "tags": [
-      "public_event"
+      "crafts"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/666429",
+    "url": "https://www.aadl.org/node/674456",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.399569+00:00"
+    "scraped_at": "2026-11-28T18:16:07.196079+00:00"
   },
   {
     "id": "aadl-2026-12-19-downtown-library-project-rfp-open-house-dd125a3810cabf9e",
@@ -2562,7 +2524,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.399848+00:00"
+    "scraped_at": "2026-11-28T18:16:07.196459+00:00"
+  },
+  {
+    "id": "aadl-2026-12-19-super-smash-bros-ultimate-tournament-b62f8c9b1386453a",
+    "title": "Super Smash Bros. Ultimate Tournament",
+    "date": "2026-12-19",
+    "time": "1:00 PM",
+    "venue": "Downtown Library: 4th Floor Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/666429",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:07.196848+00:00"
   },
   {
     "id": "aadl-2026-12-19-intro-to-sewing-machines-mini-pillows-0085a6b9eed2bb26",
@@ -2581,7 +2562,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.400111+00:00"
+    "scraped_at": "2026-11-28T18:16:07.197226+00:00"
   },
   {
     "id": "aadl-2026-12-20-ojibway-storytime-fc82338166d20601",
@@ -2600,26 +2581,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.400372+00:00"
-  },
-  {
-    "id": "aadl-2026-12-20-chesstastic-f2d01ac7ed421962",
-    "title": "Chesstastic",
-    "date": "2026-12-20",
-    "time": "1:00 PM",
-    "venue": "Traverwood Branch: Program Room Grade K\u2013Adult",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/670983",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.400632+00:00"
+    "scraped_at": "2026-11-28T18:16:07.197606+00:00"
   },
   {
     "id": "aadl-2026-12-20-all-ages-mario-kart-tournament-7ee76fc49d820aed",
@@ -2638,7 +2600,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.400916+00:00"
+    "scraped_at": "2026-11-28T18:16:07.198006+00:00"
+  },
+  {
+    "id": "aadl-2026-12-20-chesstastic-f2d01ac7ed421962",
+    "title": "Chesstastic",
+    "date": "2026-12-20",
+    "time": "1:00 PM",
+    "venue": "Traverwood Branch: Program Room Grade K\u2013Adult",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/670983",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:07.198380+00:00"
   },
   {
     "id": "aadl-2026-12-20-sparkle-snowpeople-5491175736cb3d30",
@@ -2657,26 +2638,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:10.401180+00:00"
-  },
-  {
-    "id": "aadl-2026-12-20-sew-so-small-pencil-case-04949e3a1493bf08",
-    "title": "Sew So Small: Pencil Case",
-    "date": "2026-12-20",
-    "time": "3:00 PM",
-    "venue": "Downtown Library: Lower Level Program Room Grade K\u2013Adult",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/673498",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.836398+00:00"
+    "scraped_at": "2026-11-28T18:16:07.198753+00:00"
   },
   {
     "id": "aadl-2026-12-20-hand-felted-flowers-06f62c8e73ff074b",
@@ -2695,26 +2657,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.836722+00:00"
+    "scraped_at": "2026-11-28T18:16:07.199150+00:00"
   },
   {
-    "id": "aadl-2026-12-21-baby-playgroups-715a7e7e19ba27f1",
-    "title": "Baby Playgroups",
-    "date": "2026-12-21",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
+    "id": "aadl-2026-12-20-sew-so-small-pencil-case-04949e3a1493bf08",
+    "title": "Sew So Small: Pencil Case",
+    "date": "2026-12-20",
+    "time": "3:00 PM",
+    "venue": "Downtown Library: Lower Level Program Room Grade K\u2013Adult",
     "address": "",
     "category": "community",
     "tags": [
-      "baby_playgroups"
+      "public_event"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/644175",
+    "url": "https://www.aadl.org/node/673498",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.837027+00:00"
+    "scraped_at": "2026-11-28T18:16:08.735596+00:00"
   },
   {
     "id": "aadl-2026-12-21-preschool-storytimes-bc5ae5da93f04c1e",
@@ -2733,7 +2695,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.837319+00:00"
+    "scraped_at": "2026-11-28T18:16:08.736063+00:00"
+  },
+  {
+    "id": "aadl-2026-12-21-baby-playgroups-715a7e7e19ba27f1",
+    "title": "Baby Playgroups",
+    "date": "2026-12-21",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "baby_playgroups"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644175",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:08.736452+00:00"
   },
   {
     "id": "aadl-2026-12-21-paper-squishies-b18e3409fe7d27ac",
@@ -2752,7 +2733,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.837601+00:00"
+    "scraped_at": "2026-11-28T18:16:08.736846+00:00"
   },
   {
     "id": "aadl-2026-12-21-hip-hop-with-mr-alexis-eee6324d56252fcb",
@@ -2771,7 +2752,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.837921+00:00"
+    "scraped_at": "2026-11-28T18:16:08.737234+00:00"
   },
   {
     "id": "aadl-2026-12-21-canceled-washtenaw-literacy-digital-skills-612611d79a401263",
@@ -2790,7 +2771,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.838205+00:00"
+    "scraped_at": "2026-11-28T18:16:08.737617+00:00"
   },
   {
     "id": "aadl-2026-12-21-introductory-woodcarving-evergreen-trees-5c62c133493d5cec",
@@ -2809,7 +2790,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.838532+00:00"
+    "scraped_at": "2026-11-28T18:16:08.738047+00:00"
   },
   {
     "id": "aadl-2026-12-21-handmade-felt-food-eggplant-d9a356289249b441",
@@ -2828,26 +2809,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.838863+00:00"
-  },
-  {
-    "id": "aadl-2026-12-22-baby-playgroups-0268b85fb0f23ab7",
-    "title": "Baby Playgroups",
-    "date": "2026-12-22",
-    "time": "11:00 AM",
-    "venue": "Traverwood Branch: Program Room Babies Up To 24 Months",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "baby_playgroups"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/644754",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.839150+00:00"
+    "scraped_at": "2026-11-28T18:16:08.738420+00:00"
   },
   {
     "id": "aadl-2026-12-22-preschool-storytimes-5b489efc0328b70a",
@@ -2866,7 +2828,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.839433+00:00"
+    "scraped_at": "2026-11-28T18:16:08.738798+00:00"
   },
   {
     "id": "aadl-2026-12-22-open-lab-soldering-electronics-circuits-f1a1f7248c9d46ee",
@@ -2885,7 +2847,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.839726+00:00"
+    "scraped_at": "2026-11-28T18:16:08.739201+00:00"
   },
   {
     "id": "aadl-2026-12-22-preschool-storytimes-41310e8821b78e87",
@@ -2904,26 +2866,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.840050+00:00"
+    "scraped_at": "2026-11-28T18:16:08.739577+00:00"
   },
   {
-    "id": "aadl-2026-12-22-chinese-papercraft-vase-with-lyla-wang-31cdb45b36feb6b8",
-    "title": "Chinese Papercraft Vase With Lyla Wang",
+    "id": "aadl-2026-12-22-baby-playgroups-0268b85fb0f23ab7",
+    "title": "Baby Playgroups",
     "date": "2026-12-22",
-    "time": "1:00 PM",
-    "venue": "Downtown Library: Lower Level Program Room Grade K\u20135",
+    "time": "11:00 AM",
+    "venue": "Traverwood Branch: Program Room Babies Up To 24 Months",
     "address": "",
     "category": "community",
     "tags": [
-      "crafts"
+      "baby_playgroups"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/675955",
+    "url": "https://www.aadl.org/node/644754",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.840333+00:00"
+    "scraped_at": "2026-11-28T18:16:08.739968+00:00"
   },
   {
     "id": "aadl-2026-12-22-llama-loom-weaving-bd61fa41ccc051e8",
@@ -2942,7 +2904,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.840614+00:00"
+    "scraped_at": "2026-11-28T18:16:08.740339+00:00"
+  },
+  {
+    "id": "aadl-2026-12-22-chinese-papercraft-vase-with-lyla-wang-31cdb45b36feb6b8",
+    "title": "Chinese Papercraft Vase With Lyla Wang",
+    "date": "2026-12-22",
+    "time": "1:00 PM",
+    "venue": "Downtown Library: Lower Level Program Room Grade K\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/675955",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:08.740711+00:00"
   },
   {
     "id": "aadl-2026-12-22-the-art-of-math-4c2ec2de9ae740fa",
@@ -2961,7 +2942,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.840930+00:00"
+    "scraped_at": "2026-11-28T18:16:08.741103+00:00"
   },
   {
     "id": "aadl-2026-12-22-lego-letterpress-5beef2ce1a82337d",
@@ -2980,26 +2961,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.841216+00:00"
-  },
-  {
-    "id": "aadl-2026-12-23-preschool-storytimes-cb4ecee056589b5e",
-    "title": "Preschool Storytimes",
-    "date": "2026-12-23",
-    "time": "10:30 AM",
-    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "preschool_storytimes"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/646073",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.841500+00:00"
+    "scraped_at": "2026-11-28T18:16:08.741471+00:00"
   },
   {
     "id": "aadl-2026-12-23-baby-playgroups-0caaefaf51a8f4f4",
@@ -3018,7 +2980,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.841800+00:00"
+    "scraped_at": "2026-11-28T18:16:08.741885+00:00"
   },
   {
     "id": "aadl-2026-12-23-baby-playgroups-2dfcca64eb7330d7",
@@ -3037,26 +2999,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:11.842081+00:00"
+    "scraped_at": "2026-11-28T18:16:08.742266+00:00"
   },
   {
-    "id": "aadl-2026-12-23-magic-show-with-jeff-wawrzaszek-6d72f1b07fcf7f80",
-    "title": "Magic Show with Jeff Wawrzaszek",
+    "id": "aadl-2026-12-23-preschool-storytimes-cb4ecee056589b5e",
+    "title": "Preschool Storytimes",
     "date": "2026-12-23",
-    "time": "1:00 PM",
-    "venue": "Downtown Library: 1st Floor Lobby Grade K\u20135",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Age 2\u20135 Years",
     "address": "",
     "category": "community",
     "tags": [
-      "performers"
+      "preschool_storytimes"
     ],
     "description": "",
-    "url": "https://www.aadl.org/node/671398",
+    "url": "https://www.aadl.org/node/646073",
     "source": "aadl",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.375418+00:00"
+    "scraped_at": "2026-11-28T18:16:08.742636+00:00"
   },
   {
     "id": "aadl-2026-12-23-animal-mosaic-62ad2bda6c14f61d",
@@ -3075,7 +3037,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.375711+00:00"
+    "scraped_at": "2026-11-28T18:16:08.743025+00:00"
+  },
+  {
+    "id": "aadl-2026-12-23-magic-show-with-jeff-wawrzaszek-6d72f1b07fcf7f80",
+    "title": "Magic Show with Jeff Wawrzaszek",
+    "date": "2026-12-23",
+    "time": "1:00 PM",
+    "venue": "Downtown Library: 1st Floor Lobby Grade K\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "performers"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/671398",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.261194+00:00"
   },
   {
     "id": "aadl-2026-12-26-looking-forward-to-2027-a-mini-zine-of-aspirations-0712c57c429a787e",
@@ -3094,26 +3075,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.375985+00:00"
-  },
-  {
-    "id": "aadl-2026-12-26-owl-right-lets-fly-dc14ca2e0757d745",
-    "title": "Owl Right, Let's Fly!",
-    "date": "2026-12-26",
-    "time": "2:00 PM",
-    "venue": "Downtown Library: 1st Floor Lobby Grade K\u2013Adult",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/671304",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.376246+00:00"
+    "scraped_at": "2026-11-28T18:16:10.261610+00:00"
   },
   {
     "id": "aadl-2026-12-26-art-of-puppetry-with-jeff-jantz-26b8e57eddae7481",
@@ -3132,7 +3094,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.376500+00:00"
+    "scraped_at": "2026-11-28T18:16:10.262030+00:00"
+  },
+  {
+    "id": "aadl-2026-12-26-owl-right-lets-fly-dc14ca2e0757d745",
+    "title": "Owl Right, Let's Fly!",
+    "date": "2026-12-26",
+    "time": "2:00 PM",
+    "venue": "Downtown Library: 1st Floor Lobby Grade K\u2013Adult",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/671304",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.262420+00:00"
   },
   {
     "id": "aadl-2026-12-27-diy-animal-tracks-field-guides-15e383302a28fb4d",
@@ -3151,26 +3132,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.376773+00:00"
-  },
-  {
-    "id": "aadl-2026-12-27-wacky-art-game-show-74a49056c102beb0",
-    "title": "Wacky Art Game Show",
-    "date": "2026-12-27",
-    "time": "1:00 PM",
-    "venue": "Downtown Library: 1st Floor Lobby Grade K\u20135",
-    "address": "",
-    "category": "community",
-    "tags": [
-      "public_event"
-    ],
-    "description": "",
-    "url": "https://www.aadl.org/node/673414",
-    "source": "aadl",
-    "also_listed_at": [],
-    "image_url": null,
-    "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.377028+00:00"
+    "scraped_at": "2026-11-28T18:16:10.262811+00:00"
   },
   {
     "id": "aadl-2026-12-27-drag-bingo-9b13901ad9d3dfcb",
@@ -3189,7 +3151,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.377283+00:00"
+    "scraped_at": "2026-11-28T18:16:10.263216+00:00"
   },
   {
     "id": "aadl-2026-12-27-star-jars-cb0fed998bc4f220",
@@ -3208,6 +3170,139 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-11-27T19:19:13.377536+00:00"
+    "scraped_at": "2026-11-28T18:16:10.263601+00:00"
+  },
+  {
+    "id": "aadl-2026-12-27-wacky-art-game-show-74a49056c102beb0",
+    "title": "Wacky Art Game Show",
+    "date": "2026-12-27",
+    "time": "1:00 PM",
+    "venue": "Downtown Library: 1st Floor Lobby Grade K\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/673414",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.264006+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-baby-playgroups-34ed15804d91f916",
+    "title": "Baby Playgroups",
+    "date": "2026-12-28",
+    "time": "10:30 AM",
+    "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "baby_playgroups"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/644176",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.264383+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-preschool-storytimes-bbe79872853607fc",
+    "title": "Preschool Storytimes",
+    "date": "2026-12-28",
+    "time": "10:30 AM",
+    "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "preschool_storytimes"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/646346",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.264765+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-canceled-washtenaw-literacy-digital-skills-2285c86dbac45c78",
+    "title": "CANCELED: Washtenaw Literacy Digital Skills",
+    "date": "2026-12-28",
+    "time": "12:00 PM",
+    "venue": "Downtown Library: 3rd Floor Community Room 2 Adult",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "tutoring"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/674972",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.265172+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-balloon-powered-cars-09890ef99abdb1cb",
+    "title": "Balloon-Powered Cars",
+    "date": "2026-12-28",
+    "time": "1:00 PM",
+    "venue": "Westgate Branch: West Side Room Grade K\u20135",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "crafts"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/670064",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.265559+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-dinosaur-dig-site-74c06e86a0118cf6",
+    "title": "Dinosaur Dig Site",
+    "date": "2026-12-28",
+    "time": "1:00 PM",
+    "venue": "Downtown Library: Secret Lab Preschool\u2013Grade 5",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "public_event"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/671324",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.265977+00:00"
+  },
+  {
+    "id": "aadl-2026-12-28-jurassic-park-bingo-movie-screening-c64a6280cfc3d1bc",
+    "title": "Jurassic Park Bingo & Movie Screening",
+    "date": "2026-12-28",
+    "time": "5:30 PM",
+    "venue": "Downtown Library: Lower Level Program Room",
+    "address": "",
+    "category": "community",
+    "tags": [
+      "film_video_events"
+    ],
+    "description": "",
+    "url": "https://www.aadl.org/node/672751",
+    "source": "aadl",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-11-28T18:16:10.266360+00:00"
   }
 ]
