@@ -1,538 +1,6 @@
 {
-  "count": 1019,
+  "count": 986,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-santa-and-the-grinch-at-the-stone-chalet-daa5c6ca3dc22031",
-          "title": "Santa and the Grinch at the Stone Chalet",
-          "date": "2026-11-29",
-          "time": "10:00 AM",
-          "url": "https://annarborobserver.com/event/santa-and-the-grinch-at-the-stone-chalet/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-ypsi-artisans-holiday-market-ceef869ad8c8a412",
-          "title": "Ypsi Artisans Holiday Market",
-          "date": "2026-11-29",
-          "time": "10:00 AM",
-          "url": "https://annarborobserver.com/event/ypsi-artisans-holiday-market/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-elemental-ecstatic-dance-67d68e4e65c14c76",
-          "title": "Elemental Ecstatic Dance",
-          "date": "2026-11-29",
-          "time": "10:45 AM",
-          "url": "https://annarborobserver.com/event/elemental-ecstatic-dance-11/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-11-29-frutig-farms-wedding-expo-84c857eb2b7b4227",
-          "title": "Frutig Farms' Wedding Expo",
-          "date": "2026-11-29",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/frutig-farms-wedding-expo-tickets-1999728640194",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-hac-ultimate-34fa0e187e30c9d0",
-          "title": "H.A.C. Ultimate",
-          "date": "2026-11-29",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/h-a-c-ultimate-12/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-investigate-labs-u-m-museum-of-natural-history-c51dc3c28e1ebcf2",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-11-29",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-29/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-sunday-artisan-market-ea3c279e6a703523",
-          "title": "Sunday Artisan Market",
-          "date": "2026-11-29",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/sunday-artisan-market-12/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-warner-brothers-cartoon-shorts-michigan-theater-e1429e40a2d3878e",
-          "title": "“Warner Brothers Cartoon Shorts”: Michigan Theater",
-          "date": "2026-11-29",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/warner-brothers-cartoon-shorts-michigan-theater/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-creature-encounters-adult-open-hours-the-creature-conservancy-20691fdc104b0b92",
-          "title": "“Creature Encounters & Adult Open Hours”: The Creature Conservancy",
-          "date": "2026-11-29",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/creature-encounters-adult-open-hours-the-creature-conservancy-25/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-critter-house-open-hours-leslie-science-nature-center-9e4df95aa5741184",
-          "title": "Critter House Open Hours: Leslie Science & Nature Center",
-          "date": "2026-11-29",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/critter-house-open-hours-leslie-science-nature-center-20/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-open-board-games-sylvan-factory-a19811b3a3919756",
-          "title": "Open Board Games: Sylvan Factory",
-          "date": "2026-11-29",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/open-board-games-sylvan-factory-12/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-drop-in-knitting-spun-07a0e4ad105bf5b8",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-24/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-ecological-restoration-workday-washtenaw-bird-nature-alliance-c017528963a6ae88",
-          "title": "“Ecological Restoration Workday”: Washtenaw Bird & Nature Alliance",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/ecological-restoration-workday-washtenaw-bird-nature-alliance-5/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-gemily-the-ark-10cb9aa2ba29ef3c",
-          "title": "Gemily: the Ark",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/gemily-the-ark/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-one-string-electric-guitar-building-ann-arbor-district-library-807caab151c685ba",
-          "title": "“One-String Electric Guitar Building”: Ann Arbor District Library",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/one-string-electric-guitar-building-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-pokébattle-sunday-ann-arbor-district-library-a953ccc11c295f69",
-          "title": "“PokéBattle Sunday”: Ann Arbor District Library",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/pokebattle-sunday-ann-arbor-district-library-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-u-m-museum-of-natural-history-planetarium-dome-theater-6971db08ee8e02eb",
-          "title": "U-M Museum of Natural History Planetarium & Dome Theater",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/u-m-museum-of-natural-history-planetarium-dome-theater-29/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-bastard-purple-rose-theatre-company-363921740ec8d862",
-          "title": "“Bastard”: Purple Rose Theatre Company",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/bastard-purple-rose-theatre-company-2/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-chasing-clouds-penny-seats-theatre-company-7487ae4b1450eba1",
-          "title": "“Chasing Clouds”: Penny Seats Theatre Company",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/chasing-clouds-penny-seats-theatre-company/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-highlights-of-the-kelsey-u-m-kelsey-museum-of-archaeology-saturday-sampler-3195c4a18be13c3d",
-          "title": "“Highlights of the Kelsey”: U-M Kelsey Museum of Archaeology Saturday Sampler",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/highlights-of-the-kelsey-u-m-kelsey-museum-of-archaeology-saturday-sampler/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-irving-berlins-holiday-inn-the-encore-musical-theatre-company-9bb77b194ce470e0",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-myth-understood-ann-arbor-civic-theatre-junior-theatre-8cca6ebfdd664ca6",
-          "title": "“Myth-Understood”: Ann Arbor Civic Theatre Junior Theatre",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/myth-understood-ann-arbor-civic-theatre-junior-theatre/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-sunday-drop-in-tour-u-m-kelsey-museum-of-archaeology-4218a48f63021973",
-          "title": "Sunday Drop-in Tour: U-M Kelsey Museum of Archaeology",
-          "date": "2026-11-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/sunday-drop-in-tour-u-m-kelsey-museum-of-archaeology-10/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-a-thrill-of-hope-a-musical-journey-through-christmas-a2-philharmonic-orchestra-and-chorus-6dd4e533fb1c60cd",
-          "title": "“A Thrill of Hope: A Musical Journey Through Christmas”: A2 Philharmonic Orchestra and Chorus.",
-          "date": "2026-11-29",
-          "time": "3:30 PM",
-          "url": "https://annarborobserver.com/event/a-thrill-of-hope-a-musical-journey-through-christmas-a2-philharmonic-orchestra-and-chorus/2026-11-29/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-a-thrill-of-hope-a-musical-journey-through-christmas-a2-philharmonic-orchestra-and-chorus-41d432ce0d912667",
-          "title": "“A Thrill of Hope: A Musical Journey Through Christmas”: A2 Philharmonic Orchestra and Chorus.",
-          "date": "2026-11-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/a-thrill-of-hope-a-musical-journey-through-christmas-a2-philharmonic-orchestra-and-chorus/2026-11-29/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-ann-arbor-morris-4bf1475b3a70ae32",
-          "title": "Ann Arbor Morris",
-          "date": "2026-11-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/ann-arbor-morris-5/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-ballroom-dance-club-at-the-u-m-63f922ef4ac7dd9d",
-          "title": "Ballroom Dance Club at the U-M",
-          "date": "2026-11-29",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ballroom-dance-club-at-the-u-m-12/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-traditional-irish-session-conor-oneills-8460200684b0dd42",
-          "title": "Traditional Irish Session: Conor O’Neill’s",
-          "date": "2026-11-29",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/traditional-irish-session-conor-oneills-12/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -618,11 +86,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-11-30-recycling-b-week-cf4cc1ecc8b1efcc",
+          "id": "ypsilanti-2026-11-30-recycling-b-week-fd01f9d4f3cc7f72",
           "title": "Recycling \"B\" Week",
           "date": "2026-11-30",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=29&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4439&month=11&year=2026&day=30&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -18198,17 +17666,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 46,
+      "count": 45,
       "events": [
-        {
-          "id": "eventbrite-2026-11-29-sculpt-sip-shop-pure-barre-x-lululemon-pop-up-cc1ced5e67664858",
-          "title": "SCULPT, SIP & SHOP: Pure Barre X lululemon Pop-Up",
-          "date": "2026-11-29",
-          "time": "09:00",
-          "url": "https://www.eventbrite.com/e/sculpt-sip-shop-pure-barre-x-lululemon-pop-up-tickets-2004718604311",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-11-30-michigan-engineering-north-campus-tour-b4d53f26256796c4",
           "title": "Michigan Engineering North Campus Tour",
@@ -18715,17 +18174,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-11-29-jazz-jam-session-0c286bd5372e9306",
-          "title": "Jazz Jam Session.",
-          "date": "2026-11-29",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/jazz-jam-session-10/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-06-jazz-jam-session-a8ccb31a36b99614",
           "title": "Jazz Jam Session.",
@@ -18817,17 +18267,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "observer-2026-11-29-kat-edmonson-25897e96abf858b7",
-          "title": "Kat Edmonson.",
-          "date": "2026-11-29",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/kat-edmonson/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-30-open-stage-e7522c112df269bd",
           "title": "Open Stage.",
@@ -18845,8 +18286,17 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 2,
       "events": [
+        {
+          "id": "eastern_michigan-2026-12-04-attend-the-ballet-with-mcnair-d264678840026765",
+          "title": "Attend the Ballet with McNair",
+          "date": "2026-12-04",
+          "time": "6:00 pm",
+          "url": "https://today.emich.edu/calendar/17903",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        },
         {
           "id": "eastern_michigan-2026-12-11-coco-cookies-crafts-with-mcnair-035ae269d515225d",
           "title": "Coco, Cookies & Crafts with McNair",
@@ -18866,15 +18316,6 @@
       "reason": "incomplete_address",
       "count": 20,
       "events": [
-        {
-          "id": "blue_llama-2026-11-29-stella-cole-c433c9758905c55f",
-          "title": "Stella Cole",
-          "date": "2026-11-29",
-          "time": "6:00 PM",
-          "url": "https://bluellamaclub.com/event/stella-cole-sun/",
-          "source": "blue_llama",
-          "also_listed_at": []
-        },
         {
           "id": "blue_llama-2026-12-02-date-night-aris-chalin-piano-duo-4e450ba41f300ab3",
           "title": "Date Night: Aris Chalin Piano Duo",
@@ -19043,6 +18484,15 @@
           "date": "2026-12-27",
           "time": "6:00 PM",
           "url": "https://bluellamaclub.com/event/dave-sharp-worlds-quartet-dec/",
+          "source": "blue_llama",
+          "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2026-12-30-nye-eve-with-april-varner-3665733050db2b73",
+          "title": "NYE Eve with April Varner",
+          "date": "2026-12-30",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/nye-eve-with-april-varner/",
           "source": "blue_llama",
           "also_listed_at": []
         }
@@ -19404,25 +18854,6 @@
       ]
     },
     {
-      "venue": "Dexter Area Museum",
-      "address": "3443 Inverness St, Dexter, M, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-04-opening-of-the-dexter-area-museum-2643691c14caf8b1",
-          "title": "Opening Of The Dexter Area Museum",
-          "date": "2026-12-04",
-          "time": "13:00",
-          "url": "https://thesuntimesnews.com/event/opening-of-the-dexter-area-museum/2026-12-04/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Dexter High School Center for the Performing Arts",
       "address": "2200 North Parker Road, Dexter, M, United States",
       "location_city": "",
@@ -19669,25 +19100,6 @@
       ]
     },
     {
-      "venue": "Freighthouse",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-11-29-ypsi-artisans-market-0ad4ea3fbeab1d59",
-          "title": "Ypsi Artisans Market",
-          "date": "2026-11-29",
-          "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4779&month=11&year=2026&day=29&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Guy C. Larcom Jr. City Hall Building, 301 E. Huron Street 1st Floor Conference Room South",
       "address": "301 E. Huron Street 1st Floor Conference Room South",
       "location_city": "",
@@ -19702,25 +19114,6 @@
           "time": "9:00 AM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431843",
           "source": "city_ann_arbor",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Hear.Say Brewing + Theater.",
-      "address": "2350 W. Liberty.",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-11-29-hard-candy-535763415ef85941",
-          "title": "Hard Candy.",
-          "date": "2026-11-29",
-          "time": "3:00 PM",
-          "url": "https://annarborobserver.com/event/hard-candy-3/",
-          "source": "observer",
           "also_listed_at": []
         }
       ]
@@ -20280,62 +19673,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 31,
+      "count": 25,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-29-warner-bros-cartoon-shorts-d5a0ad723753809d",
-          "title": "Warner Bros Cartoon Shorts",
-          "date": "2026-11-29",
-          "time": "11:00am",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1023693~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-once-upon-a-time-in-harlem-97c2732307090653",
-          "title": "Once Upon A Time In Harlem",
-          "date": "2026-11-29",
-          "time": "12:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049595~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-miracle-on-34th-street-0206678c50d37e76",
-          "title": "Miracle on 34th Street",
-          "date": "2026-11-29",
-          "time": "1:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1043194~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-la-bola-negra-bfc3b63de9cc26a5",
-          "title": "La Bola Negra",
-          "date": "2026-11-29",
-          "time": "2:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049600~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-la-bola-negra-9f22960ae38283b7",
-          "title": "La Bola Negra",
-          "date": "2026-11-29",
-          "time": "5:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049601~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-once-upon-a-time-in-harlem-aa9c18db746f6ef1",
-          "title": "Once Upon A Time In Harlem",
-          "date": "2026-11-29",
-          "time": "5:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049596~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-01-la-bola-negra-ca741ab8a309a384",
           "title": "La Bola Negra",
@@ -20607,7 +19946,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "city_ann_arbor-2026-12-01-employees39-retirement-system-board-of-trustees-dfe00b0ab6bfa1af",
@@ -20615,6 +19954,15 @@
           "date": "2026-12-01",
           "time": "3:00 PM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214475065",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-08-employees39-retirement-system-board-of-trustees-a901146308b31cd0",
+          "title": "Employees&#39; Retirement System Board of Trustees",
+          "date": "2026-12-08",
+          "time": "3:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214769257",
           "source": "city_ann_arbor",
           "also_listed_at": []
         },
@@ -20691,17 +20039,8 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 8,
+      "count": 7,
       "events": [
-        {
-          "id": "riverside-2026-11-29-pajaki-polish-paper-chandelier-artmakingriverside-e205d4c18a8c2fa5",
-          "title": "Pajaki: Polish Paper Chandelier | Artmaking@Riverside",
-          "date": "2026-11-29",
-          "time": "1:00 PM",
-          "url": "https://www.riversidearts.org/event/pajaki-polish-paper-chandelier-artmakingriverside/",
-          "source": "riverside",
-          "also_listed_at": []
-        },
         {
           "id": "riverside-2026-12-04-riverside-swings-dc2e395b0090f0fb",
           "title": "Riverside Swings",
@@ -20791,25 +20130,6 @@
           "time": "5:00 PM",
           "url": "https://www.riversidearts.org/event/riversides-ypsi-fine-arts-club/2026-12-16/",
           "source": "riverside",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Roots of Wisdom Acupuncture, PLLC",
-      "address": "231, Little Lake Dr. Suite G, Ann Arbor, MI, United States",
-      "location_city": "Ann Arbor",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-04-qigong-and-tai-chi-fridays-1289f1aa28f890ad",
-          "title": "Qigong and Tai Chi Fridays",
-          "date": "2026-12-04",
-          "time": "16:30",
-          "url": "https://thesuntimesnews.com/event/qigong-and-tai-chi-fridays/2026-12-04/",
-          "source": "sun_times_news",
           "also_listed_at": []
         }
       ]
@@ -20916,116 +20236,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 33,
+      "count": 21,
       "events": [
-        {
-          "id": "michigan_theater-2026-11-29-i-play-rocky-4d99a75b86a28bd2",
-          "title": "I Play Rocky",
-          "date": "2026-11-29",
-          "time": "1:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049648~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-wild-horse-nine-5eb66c122ae2f3d5",
-          "title": "Wild Horse Nine",
-          "date": "2026-11-29",
-          "time": "1:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049687~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-paper-tiger-1dee5edefff641e3",
-          "title": "Paper Tiger",
-          "date": "2026-11-29",
-          "time": "1:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049615~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-club-kid-19d14e56ba02a0c8",
-          "title": "Club Kid",
-          "date": "2026-11-29",
-          "time": "1:40pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049634~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-i-play-rocky-290c64f50601c291",
-          "title": "I Play Rocky",
-          "date": "2026-11-29",
-          "time": "4:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049649~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-wild-horse-nine-551b4694a5420f67",
-          "title": "Wild Horse Nine",
-          "date": "2026-11-29",
-          "time": "4:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049688~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-paper-tiger-75517725a96d7aea",
-          "title": "Paper Tiger",
-          "date": "2026-11-29",
-          "time": "4:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049616~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-club-kid-2d4bcb2c7dc6858c",
-          "title": "Club Kid",
-          "date": "2026-11-29",
-          "time": "4:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049635~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-you-can-see-everything-f0d4d7d8421a5615",
-          "title": "You Can See Everything",
-          "date": "2026-11-29",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049667~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-i-play-rocky-3d8fd4973131753d",
-          "title": "I Play Rocky",
-          "date": "2026-11-29",
-          "time": "7:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049650~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-paper-tiger-1706ea6fe6701b46",
-          "title": "Paper Tiger",
-          "date": "2026-11-29",
-          "time": "7:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049617~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-11-29-club-kid-7d352ede7a0cd9a6",
-          "title": "Club Kid",
-          "date": "2026-11-29",
-          "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049636~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-01-i-play-rocky-a407076e9a0f0e92",
           "title": "I Play Rocky",
@@ -21255,25 +20467,6 @@
       ]
     },
     {
-      "venue": "The Center",
-      "address": "45 Neckel Ct., Milan, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-11-29-euchre-tournament-fundraiser-6b0081ebbbad0df0",
-          "title": "Euchre Tournament Fundraiser",
-          "date": "2026-11-29",
-          "time": "15:00",
-          "url": "https://thesuntimesnews.com/event/euchre-tournament-fundraiser/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "The Encore Musical Theatre",
       "address": "7714 Ann Arbor St., Dexter, M, United States",
       "location_city": "",
@@ -21350,20 +20543,56 @@
       ]
     },
     {
-      "venue": "Water Tower Distilling Co.",
-      "address": "23 N. Washington,, Ypsilanti",
+      "venue": "Veterans Memorial Park, Veterans Memorial Park-Meeting room",
+      "address": "",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 5,
       "events": [
         {
-          "id": "observer-2026-11-29-ii-v-i-orchestra-d89112412c6a3b50",
-          "title": "II-V-I Orchestra.",
-          "date": "2026-11-29",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ii-v-i-orchestra-5/",
-          "source": "observer",
+          "id": "city_ann_arbor-2026-12-01-toddler-time-at-veterans-memorial-park-5d9c2ab25adc05b5",
+          "title": "Toddler Time at Veterans Memorial Park",
+          "date": "2026-12-01",
+          "time": "10:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763738",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-08-toddler-time-at-veterans-memorial-park-4fe28aa86a2b8104",
+          "title": "Toddler Time at Veterans Memorial Park",
+          "date": "2026-12-08",
+          "time": "10:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763739",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-15-toddler-time-at-veterans-memorial-park-6e1c1552b1e4b2ee",
+          "title": "Toddler Time at Veterans Memorial Park",
+          "date": "2026-12-15",
+          "time": "10:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763740",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-22-toddler-time-at-veterans-memorial-park-f9f6f96da8105c1f",
+          "title": "Toddler Time at Veterans Memorial Park",
+          "date": "2026-12-22",
+          "time": "10:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763741",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2026-12-29-toddler-time-at-veterans-memorial-park-4d3d24d5884373c7",
+          "title": "Toddler Time at Veterans Memorial Park",
+          "date": "2026-12-29",
+          "time": "10:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763742",
+          "source": "city_ann_arbor",
           "also_listed_at": []
         }
       ]
@@ -21411,7 +20640,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 3,
       "events": [
         {
           "id": "eastern_michigan-2026-12-03-faculty-affairs-committee-meeting-df74881189ddd25b",
@@ -21423,6 +20652,15 @@
           "also_listed_at": [
             "https://today.emich.edu/calendar/17883"
           ]
+        },
+        {
+          "id": "eastern_michigan-2026-12-03-board-of-regents-recognition-reception-877a169ae6adeb65",
+          "title": "Board of Regents Recognition Reception",
+          "date": "2026-12-03",
+          "time": "3:30 pm",
+          "url": "https://today.emich.edu/calendar/17968",
+          "source": "eastern_michigan",
+          "also_listed_at": []
         },
         {
           "id": "eastern_michigan-2026-12-03-educational-policies-committee-meeting-7932c9163c72be0d",
@@ -21441,17 +20679,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "eventbrite-2026-11-29-breakfast-with-santa-3c19f232011cfcf7",
-          "title": "Breakfast with Santa",
-          "date": "2026-11-29",
-          "time": "09:00",
-          "url": "https://www.eventbrite.com/e/breakfast-with-santa-tickets-2004388906175",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-02-ecstatic-dance-somatic-release-8fd4efef859c735c",
           "title": "Ecstatic Dance ~ Somatic Release",
@@ -21505,17 +20734,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 15,
+      "count": 14,
       "events": [
-        {
-          "id": "observer-2026-11-29-phil-ogilvies-rhythm-kings-a39e1057d77fb8a7",
-          "title": "Phil Ogilvie’s Rhythm Kings.",
-          "date": "2026-11-29",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/phil-ogilvies-rhythm-kings-9/2026-11-29/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-11-30-paul-keller-orchestra-6b41491f34810970",
           "title": "Paul Keller Orchestra.",
