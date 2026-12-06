@@ -14960,7 +14960,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 19,
       "events": [
         {
           "id": "observer-2026-12-08-jake-reichbart-9f50ade87870fbc0",
@@ -15121,6 +15121,15 @@
           "date": "2027-01-02",
           "time": "7:00 PM",
           "url": "https://annarborobserver.com/event/rick-burgess-trio/2027-01-02/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-05-jake-reichbart-c3e480d354525a32",
+          "title": "Jake Reichbart.",
+          "date": "2027-01-05",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-05/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -17571,7 +17580,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 21,
       "events": [
         {
           "id": "observer-2026-12-06-phil-ogilvies-rhythm-kings-508684966ca920f5",
@@ -17750,6 +17759,15 @@
           "date": "2027-01-04",
           "time": "7:00 PM",
           "url": "https://annarborobserver.com/event/paul-keller-orchestra/2027-01-04/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-05-easy-street-jazz-band-b9cecc36c6015c30",
+          "title": "Easy Street Jazz Band.",
+          "date": "2027-01-05",
+          "time": "5:00 PM",
+          "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2027-01-05/",
           "source": "observer",
           "also_listed_at": []
         }
