@@ -221,6 +221,15 @@
     }
     .filter-reset { justify-self: start; background: none; color: var(--accent); border: 1px solid var(--border); border-radius: 0.375rem; padding: 0.45rem 0.75rem; cursor: pointer; }
     .filter-reset:hover { border-color: var(--accent); }
+    .hidden-keywords { margin-bottom: 0.75rem; padding: 0.55rem 0.75rem; border: 1px solid var(--border); border-radius: 0.375rem; }
+    .hidden-keywords summary { color: var(--accent); cursor: pointer; }
+    .hidden-keywords form { display: grid; gap: 0.5rem; margin-top: 0.5rem; }
+    .hidden-keywords textarea {
+      width: 100%; min-height: 4.5rem; resize: vertical; padding: 0.55rem 0.7rem;
+      font: inherit; background: var(--surface); border: 1px solid var(--border);
+      border-radius: 0.375rem; color: var(--text);
+    }
+    .hidden-keywords p { font-size: 0.85rem; color: var(--muted); }
     @media (max-width: 720px) {
       nav { padding: 0.65rem 1rem; }
       .nav-title { flex-basis: auto; flex-grow: 1; }
@@ -333,9 +342,20 @@
       </label>
       <label class="filter-field">From date <input id="date-from" type="date" /></label>
       <label class="filter-field">Through date <input id="date-to" type="date" /></label>
-      <button class="filter-reset" id="reset-filters" type="button">Clear all filters</button>
+      <button class="filter-reset" id="reset-filters" type="button">Clear temporary filters</button>
       <a class="filter-reset" href="./location-review.json">Location research queue (JSON)</a>
     </div>
+    <details class="hidden-keywords">
+      <summary>Hide events by keyword <span id="hidden-keyword-count"></span></summary>
+      <form id="hidden-keyword-form">
+        <p id="hidden-keyword-help">Hide events whose title or description contains any of these words or phrases, ignoring case. Saved in this browser only.</p>
+        <label class="filter-field">One word or phrase per line
+          <textarea id="hidden-keyword-input" rows="3" aria-describedby="hidden-keyword-help" placeholder="baby playgroup&#10;preschool storytime"></textarea>
+        </label>
+        <button class="filter-reset" type="submit">Save hidden keywords</button>
+        <p id="hidden-keyword-status" role="status"></p>
+      </form>
+    </details>
     <section class="events-list" id="events-list" aria-label="Events" aria-live="polite" aria-atomic="false">
       <div class="state-message"><h2>Loading events…</h2></div>
     </section>
@@ -356,6 +376,8 @@
   var activeTags = new Set();
   var calYear = TODAY.getFullYear();
   var calMonth = TODAY.getMonth();
+  var HIDDEN_KEYWORDS_KEY = "a2events.hiddenKeywords";
+  var hiddenKeywords = [];
 
   function pad2(n) { return String(n).padStart(2, "0"); }
   function fmtIso(d) { return d.getFullYear() + "-" + pad2(d.getMonth() + 1) + "-" + pad2(d.getDate()); }
@@ -456,6 +478,15 @@
     return /\b(?:online|virtual|zoom)\b/i.test(location) ? "online" : "needs_review";
   }
 
+  function isHidden(ev) {
+    if (!hiddenKeywords.length) return false;
+    var title = (ev.title || "").toLowerCase();
+    var description = (ev.description || "").toLowerCase();
+    return hiddenKeywords.some(function(keyword) {
+      return title.includes(keyword) || description.includes(keyword);
+    });
+  }
+
   function getFiltered() {
     var query = document.getElementById("search").value.trim().toLowerCase();
     var source = document.getElementById("source").value;
@@ -479,7 +510,7 @@
       if (city && (ev.location_city || "").toLowerCase().indexOf(city) === -1) return false;
       if (query && [ev.title, ev.venue, ev.address, ev.location_city, ev.description, ev.source, (ev.tags || []).join(" ")]
         .join(" ").toLowerCase().indexOf(query) === -1) return false;
-      return true;
+      return !isHidden(ev);
     });
   }
 
@@ -566,7 +597,9 @@
 
   function getEventDays() {
     var days = {};
-    allEvents.forEach(function(ev) { days[ev.date] = true; });
+    allEvents.forEach(function(ev) {
+      if (!days[ev.date] && !isHidden(ev)) days[ev.date] = true;
+    });
     return days;
   }
 
@@ -759,6 +792,40 @@
     });
   }
 
+  function initHiddenKeywords() {
+    var input = document.getElementById("hidden-keyword-input");
+    var count = document.getElementById("hidden-keyword-count");
+    var status = document.getElementById("hidden-keyword-status");
+
+    function applyKeywords(text) {
+      hiddenKeywords = Array.from(new Set(text.toLowerCase().split("\n").map(function(line) {
+        return line.trim();
+      }).filter(Boolean)));
+      input.value = hiddenKeywords.join("\n");
+      count.textContent = hiddenKeywords.length ? "(" + hiddenKeywords.length + ")" : "";
+    }
+
+    try {
+      applyKeywords(localStorage.getItem(HIDDEN_KEYWORDS_KEY) || "");
+    } catch (err) {
+      // Filtering still works for this visit when storage is blocked.
+    }
+
+    document.getElementById("hidden-keyword-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      applyKeywords(input.value);
+      try {
+        if (hiddenKeywords.length) localStorage.setItem(HIDDEN_KEYWORDS_KEY, input.value);
+        else localStorage.removeItem(HIDDEN_KEYWORDS_KEY);
+        status.textContent = hiddenKeywords.length ? "Hidden keywords saved." : "Hidden keywords cleared.";
+      } catch (err) {
+        status.textContent = "Browser storage is unavailable. Changes apply until you reload.";
+      }
+      renderCalendar();
+      renderEvents();
+    });
+  }
+
   // Keep in sync with merge.py: display ranges are sorted by their start.
   function startTimeMinutes(value) {
     value = (value || "").trim();
@@ -807,6 +874,7 @@
     initTabs();
     initCalNav();
     initFilters();
+    initHiddenKeywords();
     renderCalendar();
 
     fetch("./events.json")

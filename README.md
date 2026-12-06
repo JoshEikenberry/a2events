@@ -80,6 +80,8 @@ Open `http://localhost:8000/`.
 
 The calendar defaults to a dark theme. Search titles, venues, descriptions, and tags, or combine the source and date-range filters with a category, tag, or calendar day. The RSS links provide all-events, arts and community feeds.
 
+Use **Hide events by keyword** to save words or phrases such as `baby playgroup` or `preschool storytime`, one per line. A match anywhere in the title or description hides the event, ignoring case. To undo an exclusion, remove its line and save again. These settings stay in your browser and do not affect RSS feeds.
+
 ---
 
 ## Running tests
