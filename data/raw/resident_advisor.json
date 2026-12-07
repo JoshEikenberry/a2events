@@ -1,1 +1,22 @@
-[]
+[
+  {
+    "id": "resident_advisor-2026-12-18-a2-db-7584a994f79cd991",
+    "title": "A2 D&B",
+    "date": "2026-12-18",
+    "time": "7:30 PM",
+    "venue": "Ashley Street Social",
+    "address": "336 S Ashley St, Ann Arbor, MI 48104",
+    "category": "arts_culture",
+    "tags": [
+      "music",
+      "electronic"
+    ],
+    "description": "",
+    "url": "https://ra.co/events/2602604",
+    "source": "resident_advisor",
+    "also_listed_at": [],
+    "image_url": "https://images.ra.co/467d4b452bae0eaf44200fe2716568a734511e1c.png",
+    "possible_duplicate": false,
+    "scraped_at": "2026-12-07T18:11:22.888437+00:00"
+  }
+]
