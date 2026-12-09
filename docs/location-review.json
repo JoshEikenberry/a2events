@@ -1,443 +1,6 @@
 {
-  "count": 700,
+  "count": 678,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-every-person-for-themselves-how-ai-will-reshape-the-american-economy-and-impact-the-quality-of-life-u-m-osher-lifelong-learning-institute-distinguished-lecture-series-205c766cd0b8d3b9",
-          "title": "“Every Person for Themselves?: How AI Will Reshape the American Economy and Impact the Quality of Life”: U-M Osher Lifelong Learning Institute Distinguished Lecture Series",
-          "date": "2026-12-08",
-          "time": "10:00 AM",
-          "url": "https://annarborobserver.com/event/every-person-for-themselves-how-ai-will-reshape-the-american-economy-and-impact-the-quality-of-life-u-m-osher-lifelong-learning-institute-distinguished-lecture-series/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-investigate-labs-u-m-museum-of-natural-history-ffe9dd9408d33f93",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-12-08",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-30/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-carillon-concert-series-u-m-school-of-music-703ab75e82fd1989",
-          "title": "Carillon Concert Series: U-M School of Music",
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/carillon-concert-series-u-m-school-of-music/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-u-m-center-for-chinese-studies-noon-lecture-series-caf19e33fb53e03d",
-          "title": "U-M Center for Chinese Studies Noon Lecture Series",
-          "date": "2026-12-08",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/u-m-center-for-chinese-studies-noon-lecture-series-3/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-duplicate-bridge-ann-arbor-city-club-5f49999cb01d45b4",
-          "title": "Duplicate Bridge: Ann Arbor City Club",
-          "date": "2026-12-08",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-city-club-31/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-introductory-woodcarving-evergreen-trees-ann-arbor-district-library-ca2b4105da4b6441",
-          "title": "“Introductory Woodcarving: Evergreen Trees”: Ann Arbor District Library",
-          "date": "2026-12-08",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/introductory-woodcarving-evergreen-trees-ann-arbor-district-library/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-a-posse-of-poets-ann-arbor-district-library-df8ee71bb8caac7a",
-          "title": "“A Posse of Poets”: Ann Arbor District Library",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/a-posse-of-poets-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-book-page-wreath-ann-arbor-district-library-ef4de756ea29790d",
-          "title": "“Book Page Wreath”: Ann Arbor District Library",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/book-page-wreath-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-collage-chill-dzanc-house-1ad07202c7b85702",
-          "title": "Collage & Chill: Dzanc House",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/collage-chill-dzanc-house-3/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-drop-in-knitting-spun-eeb31a0157b81aa0",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-holiday-concert-out-ensemble-6596eca1b6db0c64",
-          "title": "Holiday Concert: Out Ensemble",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/holiday-concert-out-ensemble/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-live-trivia-sam-hill-bbc74ce4516cae7b",
-          "title": "Live Trivia: Sam Hill",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/live-trivia-sam-hill/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-songwriting-meet-up-bløm-mead-cider-5f63e9bde74a1fed",
-          "title": "Songwriting Meet-up: Bløm Mead + Cider",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/songwriting-meet-up-blom-mead-cider-3/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-tour-de-dirt-ann-arbor-bicycle-touring-society-b0b03fa7852bb503",
-          "title": "“Tour de Dirt”: Ann Arbor Bicycle Touring Society",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/tour-de-dirt-ann-arbor-bicycle-touring-society-2/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-turning-your-lawn-into-a-prairie-or-other-native-plant-ecosystem-stewardship-network-stewards-circle-36fb17457e53c11e",
-          "title": "“Turning Your Lawn Into a Prairie (or Other Native Plant Ecosystem)”: Stewardship Network Stewards’ Circle",
-          "date": "2026-12-08",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/turning-your-lawn-into-a-prairie-or-other-native-plant-ecosystem-stewardship-network-stewards-circle/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-shape-note-singing-ypsi-7080e2bb47f9c089",
-          "title": "Shape Note Singing Ypsi",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/shape-note-singing-ypsi-3/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-sound-silence-canterbury-house-5efef338b6ac9b74",
-          "title": "“Sound & Silence”: Canterbury House",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/sound-silence-canterbury-house-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-tuesday-english-country-dance-ann-arbor-community-of-traditional-music-and-dance-debedd1f1d6e5f1a",
-          "title": "Tuesday English Country Dance: Ann Arbor Community of Traditional Music and Dance",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/tuesday-english-country-dance-ann-arbor-community-of-traditional-music-and-dance-12/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-jazz-ensemble-concert-emu-music-department-723b86ffe8c1a2f0",
-          "title": "Jazz Ensemble Concert: EMU Music Department",
-          "date": "2026-12-08",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/jazz-ensemble-concert-emu-music-department/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-winter-concert-pioneer-high-school-orchestras-5e8f1925372b499e",
-          "title": "Winter Concert: Pioneer High School Orchestras",
-          "date": "2026-12-08",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/winter-concert-pioneer-high-school-orchestras/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-womens-a-cappella-chorus-rehearsal-voices-in-harmony-3951b2ac7f7c8291",
-          "title": "Women’s A Cappella Chorus Rehearsal: Voices in Harmony",
-          "date": "2026-12-08",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/womens-a-cappella-chorus-rehearsal-voices-in-harmony-11/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-campus-jazz-ensemble-u-m-music-school-5924f0efea341a84",
-          "title": "Campus Jazz Ensemble: U-M Music School",
-          "date": "2026-12-08",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/campus-jazz-ensemble-u-m-music-school/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-08-the-ann-arbor-tuesday-night-gmrs-radio-net-9b629376ca9c938c",
-          "title": "The Ann Arbor Tuesday Night GMRS Radio Net",
-          "date": "2026-12-08",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/the-ann-arbor-tuesday-night-gmrs-radio-net/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -751,6 +314,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-09-artist-talk-art-exhibit-64b2c6e9dd8c7b8a",
+          "title": "Artist Talk & Art Exhibit",
+          "date": "2026-12-09",
+          "time": "6:00 PM",
+          "url": "https://annarborobserver.com/event/artist-talk-art-exhibit/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-09-community-table-the-washtenaw-food-hub-11d067f87aa9af2e",
           "title": "“Community Table”: The Washtenaw Food Hub",
           "date": "2026-12-09",
@@ -998,11 +580,49 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-09-open-house-allen-creek-preschool-441efed673e6e113",
+          "title": "Open House: Allen Creek Preschool",
+          "date": "2026-12-09",
+          "time": "8:00 AM",
+          "url": "https://annarborobserver.com/event/open-house-allen-creek-preschool/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-09-planet-fitness-toy-drive-8089c754e6e7e644",
           "title": "Planet Fitness Toy Drive",
           "date": "2026-12-09",
           "time": "8:00 AM",
           "url": "https://annarborobserver.com/event/planet-fitness-toy-drive/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-09-the-mahjong-cocktail-collection-book-signingim-caroline-keen-gould-founder-of-palm-terrazza-a-michigan-mahjong-entertaining-brand-today-december-9th-from-11-am-to-3-pm-ill-be-at-leyla-2386-e-stadium-blvd-lamppost-plaza-next-to-trader-joes-signing-my-new-hardcover-the-mahjong-cocktail-collection-33-craft-cocktails-each-with-a-mahjong-tip-a-snack-pairing-and-a-zero-proof-version-made-for-afternoons-with-friends-the-event-is-free-and-anyone-who-preordered-can-pick-up-a-signed-copy-in-person-b58d4089fc713985",
+          "title": "“The Mahjong Cocktail Collection” Book SigningI’m Caroline Keen-Gould, founder of Palm Terrazza, a Michigan mahjong entertaining brand. Today, December 9th, from 11 a.m. to 3 p.m., I’ll be at Leyla (2386 E. Stadium Blvd., Lamppost Plaza, next to Trader Joe’s) signing my new hardcover, The Mahjong Cocktail Collection: 33 craft cocktails, each with a mahjong tip, a snack pairing and a zero-proof version, made for afternoons with friends. The event is free, and anyone who preordered can pick up a signed copy in person.",
+          "date": "2026-12-09",
+          "time": "8:00 AM",
+          "url": "https://annarborobserver.com/event/the-mahjong-cocktail-collection-book-signingim-caroline-keen-gould-founder-of-palm-terrazza-a-michigan-mahjong-entertaining-brand-today-december-9th-from-11-a-m-to-3-p-m-ill-be-at-leyl/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -5368,11 +4988,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-14-recycling-b-week-4da912818cbb9ccf",
+          "id": "ypsilanti-2026-12-14-recycling-b-week-c39daf119f5a47c2",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-14",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4440&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4440&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -5691,11 +5311,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-15-theride-bus-operations-feedback-meeting-b2c370e4659a9a73",
+          "id": "ypsilanti-2026-12-15-theride-bus-operations-feedback-meeting-e88dc1ef7156a424",
           "title": "TheRide Bus Operations Feedback Meeting",
           "date": "2026-12-15",
           "time": "4:30 PM - 6:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4960&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4960&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -7078,11 +6698,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-d60c1287d185ffa1",
+          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-a2dc230e43c686ca",
           "title": "YSC Annual Holiday Party",
           "date": "2026-12-18",
           "time": "11:00 AM - 2:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -7501,6 +7121,25 @@
           "date": "2026-12-18",
           "time": "7:15 PM",
           "url": "https://annarborobserver.com/event/zack-martina-ann-arbor-comedy-showcase/2026-12-18/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2026-12-18-ann-arbor-drum-bass-11c2dc1c8d44c16d",
+          "title": "Ann Arbor Drum & Bass",
+          "date": "2026-12-18",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/ann-arbor-drum-bass/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -8883,6 +8522,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-20-meet-santa-675ab4b2c5ad8a22",
+          "title": "Meet Santa",
+          "date": "2026-12-20",
+          "time": "2:00 PM",
+          "url": "https://annarborobserver.com/event/meet-santa/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-20-michigame-design-lab-game-playtesting-bløm-mead-cider-1b5561bc88745e55",
           "title": "Michigame Design Lab Game Playtesting: Bløm Mead + Cider",
           "date": "2026-12-20",
@@ -9225,11 +8883,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-recycling-a-week-0913766f500f51e1",
+          "id": "ypsilanti-2026-12-21-recycling-a-week-2bd70c89a04ec73b",
           "title": "Recycling \"A\" Week",
           "date": "2026-12-21",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -10973,11 +10631,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-9bd4c805956301f3",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-6ae7007ab3137594",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -12371,17 +12029,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 11,
+      "count": 10,
       "events": [
-        {
-          "id": "observer-2026-12-08-patterson-hood-4987a39ab29c29e5",
-          "title": "Patterson Hood.",
-          "date": "2026-12-08",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/patterson-hood/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-10-ebird-friends-holiday-show-f843dffd455bf31a",
           "title": "Ebird & Friends Holiday Show",
@@ -12518,17 +12167,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 12,
+      "count": 11,
       "events": [
-        {
-          "id": "observer-2026-12-08-trsh-3f7ea9263466d26f",
-          "title": "Trsh.",
-          "date": "2026-12-08",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/trsh/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-09-midweek-massacre-23fe5d75a476ad9a",
           "title": "“Midweek Massacre.”",
@@ -12700,7 +12340,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 20,
       "events": [
         {
           "id": "blue_llama-2026-12-09-rod-williams-trio-220760bbe8de1c3f",
@@ -12883,6 +12523,24 @@
           "url": "https://bluellamaclub.com/event/bobby-streng-quartet/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-08-wemu-501-jazz-series-mr-b-piano-135eec57b983a568",
+          "title": "WEMU 5:01 Jazz Series: Mr. B Piano",
+          "date": "2027-01-08",
+          "time": "4:00 PM",
+          "url": "https://bluellamaclub.com/event/mr-b-piano-501/",
+          "source": "blue_llama",
+          "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-08-sean-dobbins-cb2e1f30a581b33e",
+          "title": "Sean Dobbins",
+          "date": "2027-01-08",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/sean-dobbins-jan/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -13003,50 +12661,41 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
         {
-          "id": "ypsilanti-2026-12-08-regular-city-council-meeting-297965c4c153cff0",
-          "title": "Regular City Council Meeting",
-          "date": "2026-12-08",
-          "time": "6:00 PM - 10:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4312&month=12&year=2026&day=8&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        },
-        {
-          "id": "ypsilanti-2026-12-10-administrative-hearings-bureau-63a29d92bb2f01be",
+          "id": "ypsilanti-2026-12-10-administrative-hearings-bureau-7beb2087318dd113",
           "title": "Administrative Hearings Bureau",
           "date": "2026-12-10",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4830&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4830&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-17-ypac-ypsilanti-police-advisory-commission-f913b44c0878fe93",
+          "id": "ypsilanti-2026-12-17-ypac-ypsilanti-police-advisory-commission-a06188ccad51f10e",
           "title": "YPAC (Ypsilanti Police Advisory Commission)",
           "date": "2026-12-17",
           "time": "7:00 PM - 9:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4730&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4730&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-17-administrative-hearings-bureau-a9bb3a8b52e876bc",
+          "id": "ypsilanti-2026-12-17-administrative-hearings-bureau-ebf1e0bf484bc18c",
           "title": "Administrative Hearings Bureau",
           "date": "2026-12-17",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4831&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4831&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-a409f61d993d5f8f",
+          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-dbddf79f788346ac",
           "title": "Parks & Arts Commission Meeting",
           "date": "2026-12-21",
           "time": "6:30 PM - 8:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -13058,7 +12707,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 22,
       "events": [
         {
           "id": "detroit_street_filling-2026-12-09-happy-hour-molly-kober-f0d34ec3b2bc9978",
@@ -13243,6 +12892,24 @@
           "url": "https://www.nstarlounge.com/events/queeropenmicjan",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-08-happy-hour-the-widdershins-4b3e0f74c80bd2e9",
+          "title": "HAPPY HOUR: The Widdershins",
+          "date": "2027-01-08",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhwiddershins1-8",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-08-bluegrass-friday-pontiac-trail-blazers-ft-erin-zindle-e65fa524d161e2b0",
+          "title": "BLUEGRASS FRIDAY: PONTIAC TRAIL BLAZERS ft. Erin Zindle",
+          "date": "2027-01-08",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/bluegrasss1-8",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -13292,15 +12959,6 @@
       "reason": "incomplete_address",
       "count": 21,
       "events": [
-        {
-          "id": "observer-2026-12-08-jake-reichbart-9f50ade87870fbc0",
-          "title": "Jake Reichbart.",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-09-jake-reichbart-dae1d1ecac378ebc",
           "title": "Jake Reichbart.",
@@ -13480,6 +13138,15 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-07/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-08-rick-burgess-trio-8cd01bc7e4bd2f81",
+          "title": "Rick Burgess Trio.",
+          "date": "2027-01-08",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/rick-burgess-trio/2027-01-08/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -13557,20 +13224,20 @@
       "count": 2,
       "events": [
         {
-          "id": "ypsilanti-2026-12-13-ypsi-flea-swap-82770827012e42be",
+          "id": "ypsilanti-2026-12-13-ypsi-flea-swap-beb5142ebb49c933",
           "title": "Ypsi Flea & Swap",
           "date": "2026-12-13",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4780&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4780&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-e4b544cb056cdf82",
+          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-f0ea4dad280bcf19",
           "title": "Ypsi Artisans Market",
           "date": "2026-12-19",
           "time": "8:00 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -13698,25 +13365,6 @@
       ]
     },
     {
-      "venue": "Historic Webster Village",
-      "address": "5583 Webster Church Rd, Dexter, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-12-christmas-in-the-village-53b2c892e3808d2b",
-          "title": "Christmas in the Village",
-          "date": "2026-12-12",
-          "time": "16:00",
-          "url": "https://thesuntimesnews.com/event/christmas-in-the-village-2/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Hudson Mills Metropark",
       "address": "8801 North Territorial Road, Dexter, United States",
       "location_city": "",
@@ -13834,8 +13482,17 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 5,
       "events": [
+        {
+          "id": "sun_times_news-2026-12-11-mr-b-the-kerrytown-stompers-let-the-good-times-stomp-e58492fd613ceca4",
+          "title": "Mr. B & The Kerrytown Stompers: Let the Good Times Stomp!",
+          "date": "2026-12-11",
+          "time": "19:30",
+          "url": "https://thesuntimesnews.com/event/mr-b-the-kerrytown-stompers-let-the-good-times-stomp/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
         {
           "id": "sun_times_news-2026-12-13-ellen-rowes-all-about-the-trio-holiday-spectacular-1c1601bccb2d0bd2",
           "title": "Ellen Rowe’s All About the Trio: Holiday Spectacular",
@@ -13860,6 +13517,15 @@
           "date": "2026-12-20",
           "time": "16:00",
           "url": "https://thesuntimesnews.com/event/winter-solstice-celebration-with-kathryn-goodson-friends-celestial/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-31-new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear-da9f0ab5b3f3d9b2",
+          "title": "New Year’s Eve with Pete Siers featuring Dave Bennett & Cliff Monear",
+          "date": "2026-12-31",
+          "time": "20:30",
+          "url": "https://thesuntimesnews.com/event/new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -13890,17 +13556,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-08-council-administration-committee-1af86631896c722a",
-          "title": "Council Administration Committee",
-          "date": "2026-12-08",
-          "time": "4:15 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431800",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-28-council-policy-agenda-committee-4a21c7498efccaa8",
           "title": "Council Policy Agenda Committee",
@@ -13926,25 +13583,6 @@
           "date": "2026-12-09",
           "time": "7:00 PM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431753",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Larcom City Hall, 301 E Huron St, Basement, conference room A",
-      "address": "301 E Huron St, Basement, conference room A",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "city_ann_arbor-2026-12-08-budget-and-labor-committee-0aaba9d4d543fe1d",
-          "title": "Budget and Labor Committee",
-          "date": "2026-12-08",
-          "time": "5:30 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454827",
           "source": "city_ann_arbor",
           "also_listed_at": []
         }
@@ -14234,35 +13872,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 33,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-08-mystery-member-matinee-42d284854317a50e",
-          "title": "Mystery Member Matinee",
-          "date": "2026-12-08",
-          "time": "4:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048546~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-08-tampopo-7f313f98ea77cd6b",
-          "title": "Tampopo",
-          "date": "2026-12-08",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049915~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-08-la-bola-negra-a01854520ca26fee",
-          "title": "La Bola Negra",
-          "date": "2026-12-08",
-          "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1050680~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-09-la-bola-negra-ad706f10ded60c7d",
           "title": "La Bola Negra",
@@ -14309,11 +13920,119 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-11-ink-368ee7d00c3455d1",
+          "title": "Ink",
+          "date": "2026-12-11",
+          "time": "8:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052774~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-ink-c11c72048f16a173",
+          "title": "Ink",
+          "date": "2026-12-12",
+          "time": "3:50pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052775~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-josephine-bcf00cd7f23b3b59",
+          "title": "Josephine",
+          "date": "2026-12-12",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052751~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-ink-c8bbed475c05715e",
+          "title": "Ink",
+          "date": "2026-12-12",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052776~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-josephine-baa79e6b3d91dc41",
+          "title": "Josephine",
+          "date": "2026-12-12",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052752~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-ink-66a28097ebbfe6db",
+          "title": "Ink",
+          "date": "2026-12-12",
+          "time": "9:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052777~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-josephine-2f85003c180a0186",
+          "title": "Josephine",
+          "date": "2026-12-12",
+          "time": "9:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052753~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-ink-2b7e7a9dbcc58f4a",
+          "title": "Ink",
+          "date": "2026-12-13",
+          "time": "1:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052778~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-13-the-grinch-66ae73eda4c93631",
           "title": "The Grinch",
           "date": "2026-12-13",
           "time": "1:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1044427~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-josephine-360f595d982099d7",
+          "title": "Josephine",
+          "date": "2026-12-13",
+          "time": "3:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052754~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-ink-c9a3836794cbecd7",
+          "title": "Ink",
+          "date": "2026-12-13",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052779~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-josephine-49b0372cf0160c82",
+          "title": "Josephine",
+          "date": "2026-12-13",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052755~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-ink-d83fc789f544def2",
+          "title": "Ink",
+          "date": "2026-12-13",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052780~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -14341,6 +14060,24 @@
           "date": "2026-12-16",
           "time": "7:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1044163~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-16-ink-8c8c2faf07f0e442",
+          "title": "Ink",
+          "date": "2026-12-16",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052781~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-ink-5f47f1af817245e6",
+          "title": "Ink",
+          "date": "2026-12-17",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052782~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -14645,25 +14382,6 @@
       ]
     },
     {
-      "venue": "Online Live Event",
-      "address": "Online, Sun Prairie, MI, United States",
-      "location_city": "Sun Prairie",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-08-planning-ahead-preparing-for-lifes-big-and-unexpected-moments-dc23512b781d82fe",
-          "title": "Planning Ahead: Preparing for Life’s Big (and Unexpected) Moments",
-          "date": "2026-12-08",
-          "time": "12:00",
-          "url": "https://thesuntimesnews.com/event/planning-ahead-preparing-for-lifes-big-and-unexpected-moments/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Parkridge Community Center",
       "address": "",
       "location_city": "",
@@ -14672,11 +14390,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-beyond-the-bell-a9b03927ea2d12f8",
+          "id": "ypsilanti-2026-12-21-beyond-the-bell-5d5c06d091693e18",
           "title": "Beyond the Bell",
           "date": "2026-12-21",
           "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=8&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=9&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -14688,17 +14406,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-08-employees39-retirement-system-board-of-trustees-a901146308b31cd0",
-          "title": "Employees&#39; Retirement System Board of Trustees",
-          "date": "2026-12-08",
-          "time": "3:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214769257",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-17-employees39-retirement-system-board-of-trustees-315578bfffbb0c83",
           "title": "Employees&#39; Retirement System Board of Trustees",
@@ -14725,17 +14434,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "eastern_michigan-2026-12-08-bsn-information-sessions-6c5d2ff63fd83836",
-          "title": "BSN Information Sessions",
-          "date": "2026-12-08",
-          "time": "6:00 pm",
-          "url": "https://today.emich.edu/calendar/16745",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2026-12-11-dissertation-defense-lucas-langdon-leadership-counseling-114d6ff0a11bd145",
           "title": "Dissertation Defense: Lucas Langdon (Leadership & Counseling)",
@@ -14755,15 +14455,6 @@
       "reason": "incomplete_address",
       "count": 6,
       "events": [
-        {
-          "id": "riverside-2026-12-08-shape-note-singing-ypsilanti-ce9ecc0892133394",
-          "title": "Shape Note Singing | Ypsilanti",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://www.riversidearts.org/event/shape-note-singing-ypsilanti-2/2026-12-08/",
-          "source": "riverside",
-          "also_listed_at": []
-        },
         {
           "id": "riverside-2026-12-11-riverside-swings-64111176d0a845c6",
           "title": "Riverside Swings",
@@ -14806,6 +14497,15 @@
           "date": "2027-01-01",
           "time": "8:00 PM",
           "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-01/",
+          "source": "riverside",
+          "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-08-riverside-swings-39d0d7374ade6bf8",
+          "title": "Riverside Swings",
+          "date": "2027-01-08",
+          "time": "8:00 PM",
+          "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-08/",
           "source": "riverside",
           "also_listed_at": []
         }
@@ -14926,25 +14626,6 @@
       ]
     },
     {
-      "venue": "School of Public Health I - Room 1680, Cornely Community Room",
-      "address": "1415 Washington Heights, Ann Arbor, MI, MI, United States",
-      "location_city": "Ann Arbor",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-09-cornely-career-community-workspace-6317c541fef85e31",
-          "title": "Cornely Career Community Workspace!",
-          "date": "2026-12-09",
-          "time": "13:00",
-          "url": "https://thesuntimesnews.com/event/cornely-career-community-workspace/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Seventh Day Adventist Church 2796 Packard Rd, Ann Arbor MI",
       "address": "2796 Packard Rd, Ann Arbor MI",
       "location_city": "",
@@ -14988,35 +14669,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 86,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-08-behemoth-c083ff59c520469f",
-          "title": "Behemoth!",
-          "date": "2026-12-08",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1050609~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-08-elsinore-9ae0558d07ad1dd8",
-          "title": "Elsinore",
-          "date": "2026-12-08",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1050631~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-08-club-kid-e595cd440d18c6ef",
-          "title": "Club Kid",
-          "date": "2026-12-08",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1050667~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-09-paper-tiger-b7590a451f17d506",
           "title": "Paper Tiger",
@@ -15126,11 +14780,632 @@
           "also_listed_at": []
         },
         {
-          "id": "michigan_theater-2026-12-18-dune-part-three-dcf5c4e16d11e23b",
+          "id": "michigan_theater-2026-12-11-wild-horse-nine-f72fbdea4f3fc415",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-11",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052702~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-behemoth-60f7411104f821d2",
+          "title": "Behemoth!",
+          "date": "2026-12-11",
+          "time": "3:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052668~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-paper-tiger-5d31a2cb5efceeb3",
+          "title": "Paper Tiger",
+          "date": "2026-12-11",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052721~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-elsinore-0fadc95d138031da",
+          "title": "Elsinore",
+          "date": "2026-12-11",
+          "time": "4:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052683~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-wild-horse-nine-134894f543bb58a4",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-11",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052704~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-behemoth-10e4fd759881a79c",
+          "title": "Behemoth!",
+          "date": "2026-12-11",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052669~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-club-kid-ffd06de7fc27936e",
+          "title": "Club Kid",
+          "date": "2026-12-11",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052732~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-elsinore-7ba04aaa7870d4d8",
+          "title": "Elsinore",
+          "date": "2026-12-11",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052687~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-you-can-see-everything-347ee19681540049",
+          "title": "You Can See Everything",
+          "date": "2026-12-11",
+          "time": "9:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052714~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-behemoth-22b36825b39a029a",
+          "title": "Behemoth!",
+          "date": "2026-12-11",
+          "time": "9:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052670~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-elsinore-d7d36ce10a286a15",
+          "title": "Elsinore",
+          "date": "2026-12-11",
+          "time": "9:35pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052688~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-11-club-kid-c965ef2a40556158",
+          "title": "Club Kid",
+          "date": "2026-12-11",
+          "time": "9:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052733~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-wild-horse-nine-64a2630a3c06911e",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-12",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052706~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-behemoth-4ecd27edb724af58",
+          "title": "Behemoth!",
+          "date": "2026-12-12",
+          "time": "3:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052671~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-paper-tiger-f15723f4c440b67f",
+          "title": "Paper Tiger",
+          "date": "2026-12-12",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052727~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-elsinore-fc5e6a7c0ef8855b",
+          "title": "Elsinore",
+          "date": "2026-12-12",
+          "time": "4:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052689~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-wild-horse-nine-f993d278ac2d7126",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-12",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052707~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-behemoth-7ebbf1e5e9c64f8a",
+          "title": "Behemoth!",
+          "date": "2026-12-12",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052672~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-club-kid-e391d1f4e0291843",
+          "title": "Club Kid",
+          "date": "2026-12-12",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052734~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-elsinore-f14453a0d51927df",
+          "title": "Elsinore",
+          "date": "2026-12-12",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052690~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-you-can-see-everything-d203a7e8e367a4a4",
+          "title": "You Can See Everything",
+          "date": "2026-12-12",
+          "time": "9:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052715~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-behemoth-3634e05f51ca4e00",
+          "title": "Behemoth!",
+          "date": "2026-12-12",
+          "time": "9:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052673~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-elsinore-3d8384a4b8878e8f",
+          "title": "Elsinore",
+          "date": "2026-12-12",
+          "time": "9:35pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052691~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-12-club-kid-c5306c10f1ff3ace",
+          "title": "Club Kid",
+          "date": "2026-12-12",
+          "time": "9:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052735~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-wild-horse-nine-882a5627146d111c",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-13",
+          "time": "1:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052708~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-behemoth-4a3109176fb9dd9d",
+          "title": "Behemoth!",
+          "date": "2026-12-13",
+          "time": "1:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052674~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-paper-tiger-186b9e4469e09127",
+          "title": "Paper Tiger",
+          "date": "2026-12-13",
+          "time": "2:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052728~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-elsinore-4e02b2d8332548fa",
+          "title": "Elsinore",
+          "date": "2026-12-13",
+          "time": "2:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052693~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-wild-horse-nine-151336f5972d4d35",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-13",
+          "time": "4:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052709~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-behemoth-f7f1099eab5f519c",
+          "title": "Behemoth!",
+          "date": "2026-12-13",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052675~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-club-kid-0e00c0a8ce23eb76",
+          "title": "Club Kid",
+          "date": "2026-12-13",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052736~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-elsinore-6d837e20efad365a",
+          "title": "Elsinore",
+          "date": "2026-12-13",
+          "time": "5:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052694~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-you-can-see-everything-3e29dbcc0b632c2f",
+          "title": "You Can See Everything",
+          "date": "2026-12-13",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052717~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-behemoth-91a6fce35dfe5185",
+          "title": "Behemoth!",
+          "date": "2026-12-13",
+          "time": "7:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052676~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-elsinore-33324b28ccccb127",
+          "title": "Elsinore",
+          "date": "2026-12-13",
+          "time": "7:35pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052695~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-13-club-kid-f009eaea9cf0efde",
+          "title": "Club Kid",
+          "date": "2026-12-13",
+          "time": "7:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052737~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-15-wild-horse-nine-3faf7a049bfb5774",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-15",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052710~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-15-behemoth-f3648e2167f89d06",
+          "title": "Behemoth!",
+          "date": "2026-12-15",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052677~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-15-club-kid-d62e096ffbb7c8a9",
+          "title": "Club Kid",
+          "date": "2026-12-15",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052740~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-15-elsinore-cf886e2c081e85a7",
+          "title": "Elsinore",
+          "date": "2026-12-15",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052696~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-16-you-can-see-everything-aad8f533b0dbab69",
+          "title": "You Can See Everything",
+          "date": "2026-12-16",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052718~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-16-behemoth-d8fffc843a3ea496",
+          "title": "Behemoth!",
+          "date": "2026-12-16",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052678~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-16-paper-tiger-190c8aa20021f9fe",
+          "title": "Paper Tiger",
+          "date": "2026-12-16",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052729~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-16-elsinore-3eb202c89ddb608f",
+          "title": "Elsinore",
+          "date": "2026-12-16",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052698~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-wild-horse-nine-a0fe801457081000",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-17",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052712~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-behemoth-9f3af6f9bb83339f",
+          "title": "Behemoth!",
+          "date": "2026-12-17",
+          "time": "4:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052680~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-paper-tiger-cf7061c2d8df9768",
+          "title": "Paper Tiger",
+          "date": "2026-12-17",
+          "time": "5:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052731~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-elsinore-be7586d44f437da4",
+          "title": "Elsinore",
+          "date": "2026-12-17",
+          "time": "5:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052699~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-you-can-see-everything-78156844687a6ae4",
+          "title": "You Can See Everything",
+          "date": "2026-12-17",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052719~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-behemoth-7f7ea91f67bbcae3",
+          "title": "Behemoth!",
+          "date": "2026-12-17",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052681~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-club-kid-02346aeab7c84c24",
+          "title": "Club Kid",
+          "date": "2026-12-17",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052741~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-17-elsinore-4d5f3fbb41000ce3",
+          "title": "Elsinore",
+          "date": "2026-12-17",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052700~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-dune-part-three-5ef551afbf4ccd57",
           "title": "Dune: Part Three",
           "date": "2026-12-18",
-          "time": "12:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1049912~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "time": "10:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052767~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-4fedf71cc293fdd5",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "3:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052756~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-dune-part-three-cdb6fc9e2e5b16af",
+          "title": "Dune: Part Three",
+          "date": "2026-12-18",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052765~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-63be2bfe66bda2d5",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052757~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-dune-part-three-7d9937a93c9f8281",
+          "title": "Dune: Part Three",
+          "date": "2026-12-18",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052766~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-e34dd9d7ccbabbb0",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "9:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052758~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-ea576d3c9e9ff13a",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "10:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052770~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-c44bbafffce5d541",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "3:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052759~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-4083149af98d2153",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "3:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052768~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-a87be7c4bdffb844",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052760~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-307fe4cebf63e016",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052769~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-d1d5a907cb29f14f",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "9:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052761~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-avengers-doomsday-b2d644ed173a1da5",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-20",
+          "time": "1:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052762~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-dune-part-three-a6f0cfb7e9cbfa86",
+          "title": "Dune: Part Three",
+          "date": "2026-12-20",
+          "time": "1:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052771~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-avengers-doomsday-ea06a3f34102ed5c",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-20",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052763~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-dune-part-three-37556c29d9df69cc",
+          "title": "Dune: Part Three",
+          "date": "2026-12-20",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052772~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-avengers-doomsday-ae78f887657849f3",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-20",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052764~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-dune-part-three-72a4dda6d2fba7f7",
+          "title": "Dune: Part Three",
+          "date": "2026-12-20",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052773~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -15267,25 +15542,6 @@
       ]
     },
     {
-      "venue": "The First Congregational Church of Ann Arbor",
-      "address": "608 E William St, Ann Arbor, M, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-12-vocal-arts-ensemble-of-ann-arbor-presents-winter-blast-7cb3bfece5d068ad",
-          "title": "Vocal Arts Ensemble of Ann Arbor Presents: Winter Blast",
-          "date": "2026-12-12",
-          "time": "19:30",
-          "url": "https://thesuntimesnews.com/event/vocal-arts-ensemble-of-ann-arbor-presents-winter-blast/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "The Ranch",
       "address": "122 W. Washington, Ann Arbor",
       "location_city": "",
@@ -15391,17 +15647,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-08-toddler-time-at-veterans-memorial-park-4fe28aa86a2b8104",
-          "title": "Toddler Time at Veterans Memorial Park",
-          "date": "2026-12-08",
-          "time": "10:00 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763739",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-15-toddler-time-at-veterans-memorial-park-6e1c1552b1e4b2ee",
           "title": "Toddler Time at Veterans Memorial Park",
@@ -15519,17 +15766,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 19,
+      "count": 18,
       "events": [
-        {
-          "id": "observer-2026-12-08-big-top-swing-84daecdf6a4de5dc",
-          "title": "Big Top Swing.",
-          "date": "2026-12-08",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/big-top-swing-3/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-09-dog-latin-5fe7bdc912f5d03f",
           "title": "Dog Latin.",
@@ -15728,17 +15966,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 19,
+      "count": 18,
       "events": [
-        {
-          "id": "observer-2026-12-08-easy-street-jazz-band-e0be53bb5563b5d0",
-          "title": "Easy Street Jazz Band.",
-          "date": "2026-12-08",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2026-12-08/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-10-steve-somers-friends-f31f66a3f490e3a4",
           "title": "Steve Somers & Friends.",
@@ -15909,17 +16138,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 15,
+      "count": 14,
       "events": [
-        {
-          "id": "observer-2026-12-08-nathan-flanders-presents-b6322ef0d78fca7f",
-          "title": "Nathan Flanders Presents.",
-          "date": "2026-12-08",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/nathan-flanders-presents/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-09-sound-invaders-02d6801f1de5ec87",
           "title": "“Sound Invaders.”",
@@ -16044,6 +16264,25 @@
           "time": "8:00 PM",
           "url": "https://annarborobserver.com/event/friends-with-benefits-nye-party/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "Zion Lutheran Church",
+      "address": "1501 W Liberty Rd, Ann Arbor, M, United States",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2026-12-11-its-a-wonderful-life-a-live-radio-play-8aed522411266bbc",
+          "title": "It’s a Wonderful Life: A Live Radio Play",
+          "date": "2026-12-11",
+          "time": "19:00",
+          "url": "https://thesuntimesnews.com/event/its-a-wonderful-life-a-live-radio-play/2026-12-11/",
+          "source": "sun_times_news",
           "also_listed_at": []
         }
       ]
