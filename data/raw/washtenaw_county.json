@@ -16,7 +16,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507067+00:00"
+    "scraped_at": "2026-12-15T01:43:14.163933+00:00"
   },
   {
     "id": "washtenaw_county-2026-12-16-board-of-public-works-december-2026-meeting-c7922e25da615f66",
@@ -35,7 +35,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507148+00:00"
+    "scraped_at": "2026-12-15T01:43:14.164015+00:00"
   },
   {
     "id": "washtenaw_county-2026-12-16-continuum-of-care-board-december-meeting-ad5391f9a1368ae9",
@@ -54,7 +54,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507211+00:00"
+    "scraped_at": "2026-12-15T01:43:14.164077+00:00"
   },
   {
     "id": "washtenaw_county-2026-12-16-december-16-2026-special-board-of-commissioners-meeting-396acdfd787c9b96",
@@ -73,7 +73,26 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507274+00:00"
+    "scraped_at": "2026-12-15T01:43:14.164136+00:00"
+  },
+  {
+    "id": "washtenaw_county-2026-12-18-wccmh-board-a13facfd091c00e5",
+    "title": "WCCMH Board",
+    "date": "2026-12-18",
+    "time": "9:30 AM",
+    "venue": "4135 Washtenaw Ave, Ann Arbor, Michigan",
+    "address": "",
+    "category": "washtenaw_county",
+    "tags": [
+      "public_meeting"
+    ],
+    "description": "",
+    "url": "https://washtenawcomi.portal.civicclerk.com/event/4396",
+    "source": "washtenaw_county",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-12-15T01:43:14.164192+00:00"
   },
   {
     "id": "washtenaw_county-2027-01-06-board-of-commissioners-first-meeting-43964771d3ecb0ff",
@@ -92,7 +111,7 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507332+00:00"
+    "scraped_at": "2026-12-15T01:43:14.164248+00:00"
   },
   {
     "id": "washtenaw_county-2027-01-12-parks-recreation-commission-80a1625293b2cdc0",
@@ -111,6 +130,25 @@
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-13T22:26:05.507387+00:00"
+    "scraped_at": "2026-12-15T01:43:14.164302+00:00"
+  },
+  {
+    "id": "washtenaw_county-2027-01-13-materials-management-planning-committee-6be846669d6282b5",
+    "title": "Materials Management Planning Committee",
+    "date": "2027-01-13",
+    "time": "10:00 AM",
+    "venue": "Washtenaw County Learning Resource Center, 4135 Washtenaw Avenue, Ann Arbor, MI",
+    "address": "",
+    "category": "washtenaw_county",
+    "tags": [
+      "public_meeting"
+    ],
+    "description": "",
+    "url": "https://washtenawcomi.portal.civicclerk.com/event/4373",
+    "source": "washtenaw_county",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-12-15T01:43:14.164372+00:00"
   }
 ]
