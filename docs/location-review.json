@@ -1,272 +1,6 @@
 {
-  "count": 427,
+  "count": 423,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-duplicate-bridge-ann-arbor-senior-center-19d685cd76db13e0",
-          "title": "Duplicate Bridge: Ann Arbor Senior Center",
-          "date": "2026-12-14",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-senior-center-23/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-washtenaw-literacy-digital-skills-ann-arbor-district-library-2f2ba07a4e729c12",
-          "title": "“Washtenaw Literacy Digital Skills”: Ann Arbor District Library",
-          "date": "2026-12-14",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/washtenaw-literacy-digital-skills-ann-arbor-district-library-2/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-we-the-people-a-space-for-creative-writing-reflection-community-conversation-285f4c54b3bcfdf8",
-          "title": "We the People – a space for creative writing, reflection, & community conversation",
-          "date": "2026-12-14",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/we-the-people-a-space-for-creative-writing-reflection-community-conversation/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-14-recycling-b-week-88192adb5982a24c",
-          "title": "Recycling \"B\" Week",
-          "date": "2026-12-14",
-          "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4440&month=12&year=2026&day=14&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-drop-in-knitting-spun-7559eb286640aedf",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-14",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-group-runs-ann-arbor-running-company-5490032bfaa5964d",
-          "title": "Group Runs: Ann Arbor Running Company",
-          "date": "2026-12-14",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-the-ego-trip-psychedelic-toads-a-trail-of-deaths-and-the-guru-who-peddled-transcendence-literati-book-club-3629ac437f438b3e",
-          "title": "“The Ego Trip: Psychedelic Toads, a Trail of Deaths, and the Guru Who Peddled Transcendence”: Literati Book Club",
-          "date": "2026-12-14",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/the-ego-trip-psychedelic-toads-a-trail-of-deaths-and-the-guru-who-peddled-transcendence-literati-book-club/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-ypsi-clown-social-dzanc-house-cadcaac55b9414f7",
-          "title": "“Ypsi Clown Social”: Dzanc House",
-          "date": "2026-12-14",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/ypsi-clown-social-dzanc-house/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-large-ensemble-meeting-ann-arbor-recorder-society-fba9badf7f795fdf",
-          "title": "Large Ensemble Meeting: Ann Arbor Recorder Society",
-          "date": "2026-12-14",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/large-ensemble-meeting-ann-arbor-recorder-society/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-the-nutcracker-world-ballet-company-0ba7ba75be097f10",
-          "title": "“The Nutcracker”: World Ballet Company",
-          "date": "2026-12-14",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/the-nutcracker-world-ballet-company/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-scandinavian-music-jam-795d846dfb12cb1e",
-          "title": "Scandinavian Music Jam",
-          "date": "2026-12-14",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/scandinavian-music-jam-8/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-tartan-and-thistle-scottish-country-dancers-fbee02f9b01daf66",
-          "title": "Tartan and Thistle Scottish Country Dancers",
-          "date": "2026-12-14",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/tartan-and-thistle-scottish-country-dancers-13/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-comedy-show-the-blind-pig-6b291fed10a5aeb2",
-          "title": "Comedy Show: The Blind Pig",
-          "date": "2026-12-14",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/comedy-show-the-blind-pig-12/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-14-weekly-rehearsal-washtenaw-womens-community-chorus-894b34038f5a430a",
-          "title": "Weekly Rehearsal: Washtenaw Women’s Community Chorus",
-          "date": "2026-12-14",
-          "time": "9:30 AM",
-          "url": "https://annarborobserver.com/event/weekly-rehearsal-washtenaw-womens-community-chorus-4/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -390,11 +124,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-15-theride-bus-operations-feedback-meeting-cec015ccbd28f320",
+          "id": "ypsilanti-2026-12-15-theride-bus-operations-feedback-meeting-b592efd4d312d776",
           "title": "TheRide Bus Operations Feedback Meeting",
           "date": "2026-12-15",
           "time": "4:30 PM - 6:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4960&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4960&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -1853,11 +1587,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-6f97b8be74e53a61",
+          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-3fde524c5f3bf0e8",
           "title": "YSC Annual Holiday Party",
           "date": "2026-12-18",
           "time": "11:00 AM - 2:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -3088,6 +2822,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-19-hundreds-of-beavers-michigan-theater-135b6978c92d6f04",
+          "title": "“Hundreds of Beavers”: Michigan Theater",
+          "date": "2026-12-19",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/hundreds-of-beavers-michigan-theater/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2026-12-19-irving-berlins-holiday-inn-the-encore-musical-theatre-company-f7210878474174d9",
           "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
           "date": "2026-12-19",
@@ -4095,11 +3848,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-recycling-a-week-d4e482fbe361f98d",
+          "id": "ypsilanti-2026-12-21-recycling-a-week-8267d8b43c807664",
           "title": "Recycling \"A\" Week",
           "date": "2026-12-21",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -5881,11 +5634,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-066d4c97511e6c17",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-9e86205ac5045e69",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -6603,6 +6356,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2026-12-31-new-years-eve-party-a9e28ab8c206c92c",
+          "title": "New Year’s Eve Party",
+          "date": "2026-12-31",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/new-years-eve-party-2/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "eventbrite-2027-01-01-argentine-tango-practica-first-fridays-of-the-month-3337-ann-arbor-saline-f11a4f32ea1cb4cb",
           "title": "Argentine Tango practica: First Fridays of the month @3337 Ann Arbor-Saline",
           "date": "2027-01-01",
@@ -6907,6 +6679,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-08-up-we-soar-falun-dafa-association-of-michigan-ae5bbc0b12363bca",
+          "title": "“Up We Soar”: Falun Dafa Association of Michigan",
+          "date": "2027-01-08",
+          "time": "5:30 PM",
+          "url": "https://annarborobserver.com/event/up-we-soar-falun-dafa-association-of-michigan/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-09-emu-womens-basketball-vs-ohio-4b74c7cb57f995ab",
           "title": "EMU Women’s Basketball vs. Ohio",
           "date": "2027-01-09",
@@ -6983,6 +6774,63 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-10-open-house-parent-panel-e4436d49341b7876",
+          "title": "Open House & Parent Panel",
+          "date": "2027-01-10",
+          "time": "12:30 PM",
+          "url": "https://annarborobserver.com/event/open-house-parent-panel/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-10-newcomer-welcome-sunday-and-congregational-life-fair-0e83bbab36f69798",
+          "title": "Newcomer Welcome Sunday and Congregational Life Fair",
+          "date": "2027-01-10",
+          "time": "9:00 AM",
+          "url": "https://annarborobserver.com/event/newcomer-welcome-sunday-and-congregational-life-fair/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2027-01-11-mitten-week-at-salt-valley-arts-cut-chat-connect-70dd39de2e389c21",
+          "title": "Mitten Week at Salt Valley Arts: CUT, CHAT & CONNECT",
+          "date": "2027-01-11",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/mitten-week-at-salt-valley-arts-cut-chat-connect/2027-01-11/2/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-11-group-runs-ann-arbor-running-company-d49c6ccb16acb978",
           "title": "Group Runs: Ann Arbor Running Company",
           "date": "2027-01-11",
@@ -7032,6 +6880,44 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2027-01-14-mitten-week-at-salt-valley-arts-sew-stitch-socialize-bcf6de6539e4d198",
+          "title": "Mitten Week at Salt Valley Arts: Sew, Stitch & Socialize",
+          "date": "2027-01-14",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/mitten-week-at-salt-valley-arts-sew-stitch-socialize/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-14-group-runs-ann-arbor-running-company-49d9f3bc2399d067",
+          "title": "Group Runs: Ann Arbor Running Company",
+          "date": "2027-01-14",
+          "time": "6:00 PM",
+          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2027-01-14/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "2000 S. Industrial Hwy",
       "address": "2000 S. Industrial Hwy",
       "location_city": "",
@@ -7056,35 +6942,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 56,
+      "count": 53,
       "events": [
-        {
-          "id": "eventbrite-2026-12-14-monday-momentum-43a4c5ca8092dfd1",
-          "title": "Monday Momentum",
-          "date": "2026-12-14",
-          "time": "09:00",
-          "url": "https://www.eventbrite.com/e/monday-momentum-tickets-1995479160887",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-14-great-lakes-business-forum-with-mi-attorney-general-elect-eli-savit-ea873127c857912c",
-          "title": "Great Lakes Business Forum with MI Attorney General-Elect Eli Savit",
-          "date": "2026-12-14",
-          "time": "17:30",
-          "url": "https://www.eventbrite.com/e/great-lakes-business-forum-with-mi-attorney-general-elect-eli-savit-tickets-1993924246095",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-14-womens-follow-the-yogi-heated-womens-yoga-in-ann-arbor-e6a962c143f4302d",
-          "title": "Women's Follow the Yogi: Heated Women's Yoga in Ann Arbor",
-          "date": "2026-12-14",
-          "time": "17:45",
-          "url": "https://www.eventbrite.com/e/womens-follow-the-yogi-heated-womens-yoga-in-ann-arbor-tickets-2005598531196",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-15-ann-arbor-healthcare-job-fair-ann-arbor-career-fair-abc639bdd819123c",
           "title": "Ann Arbor Healthcare Job Fair - Ann Arbor Career Fair",
@@ -7918,7 +7777,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 19,
       "events": [
         {
           "id": "blue_llama-2026-12-16-date-night-jacob-hart-piano-duo-7bf647e4638c550e",
@@ -8091,6 +7950,15 @@
           "url": "https://bluellamaclub.com/event/jacob-hart-piano-jan-1/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-14-michael-malis-quartet-7fe0b26b31512eaf",
+          "title": "Michael Malis Quartet",
+          "date": "2027-01-14",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/michael-malis-jan/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -8100,17 +7968,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "eastern_michigan-2026-12-14-fall-final-examinations-5794822675914257",
-          "title": "Fall Final Examinations",
-          "date": "2026-12-14",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/16558",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2026-12-24-university-closed-winter-holiday-f7b1be2a418bd830",
           "title": "University Closed: Winter Holiday",
@@ -8232,29 +8091,29 @@
       "count": 3,
       "events": [
         {
-          "id": "ypsilanti-2026-12-17-ypac-ypsilanti-police-advisory-commission-0c34ba6824de73a3",
+          "id": "ypsilanti-2026-12-17-ypac-ypsilanti-police-advisory-commission-5307adfbb4a14f85",
           "title": "YPAC (Ypsilanti Police Advisory Commission)",
           "date": "2026-12-17",
           "time": "7:00 PM - 9:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4730&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4730&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-17-administrative-hearings-bureau-dacd64d312a692b9",
+          "id": "ypsilanti-2026-12-17-administrative-hearings-bureau-093b2ebf3d36271f",
           "title": "Administrative Hearings Bureau",
           "date": "2026-12-17",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4831&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4831&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-614ebd6d97e6dcb9",
+          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-0a487c6656309d72",
           "title": "Parks & Arts Commission Meeting",
           "date": "2026-12-21",
           "time": "6:30 PM - 8:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -8266,7 +8125,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 20,
       "events": [
         {
           "id": "detroit_street_filling-2026-12-16-happy-hour-joseph-groele-e87efb9ae0023da7",
@@ -8363,8 +8222,8 @@
           "also_listed_at": []
         },
         {
-          "id": "detroit_street_filling-2027-01-06-poetry-open-mic-w-forrest-hejkal-cat-h-bradley-copy-e4f2d03f7cbd5e9f",
-          "title": "Poetry Open Mic W/ Forrest Hejkal & cat h. bradley (Copy)",
+          "id": "detroit_street_filling-2027-01-06-poetry-open-mic-w-forrest-hejkal-cat-h-bradley-1a5e7fabedacbd07",
+          "title": "Poetry Open Mic W/ Forrest Hejkal & cat h. bradley",
           "date": "2027-01-06",
           "time": "7:00 PM",
           "url": "https://www.nstarlounge.com/events/poetryopenmicjan6",
@@ -8433,6 +8292,24 @@
           "url": "https://www.nstarlounge.com/events/hhtrippytea1-13",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-14-happy-hour-lily-bowen-4fa333024410c190",
+          "title": "Happy Hour: Lily Bowen",
+          "date": "2027-01-14",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhlilybowen1-14",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-14-lgbtq-night-dyke-night-5d6ea475c4b91ebd",
+          "title": "LGBTQ Night: Dyke Night",
+          "date": "2027-01-14",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/dykenightjan14",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -8480,7 +8357,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 21,
       "events": [
         {
           "id": "observer-2026-12-15-jake-reichbart-86da526d7793769a",
@@ -8661,6 +8538,15 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-13/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-14-jake-reichbart-9068a788dccebc20",
+          "title": "Jake Reichbart.",
+          "date": "2027-01-14",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-14/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -8720,11 +8606,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-6b946469c7971cc6",
+          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-92e24031f5dd22b1",
           "title": "Ypsi Artisans Market",
           "date": "2026-12-19",
           "time": "8:00 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -8872,12 +8758,31 @@
       ]
     },
     {
+      "venue": "Jolly Pumpkin Artisan Ales & Kitchen",
+      "address": "2319 Bishop Circle E, Dexter, M, United States",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2026-12-29-washtenaw-meats-monthly-community-dinner-7669050b1d38ce4c",
+          "title": "Washtenaw Meats monthly community dinner",
+          "date": "2026-12-29",
+          "time": "18:00",
+          "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2026-12-29/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Kerrytown Concert House",
       "address": "415 N Fourth Ave, Ann Arbor, M, United States",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 3,
       "events": [
         {
           "id": "sun_times_news-2026-12-17-christmas-by-candlelight-with-r-mackenzie-lewis-friends-79502e2312e037a6",
@@ -8894,6 +8799,15 @@
           "date": "2026-12-20",
           "time": "16:00",
           "url": "https://thesuntimesnews.com/event/winter-solstice-celebration-with-kathryn-goodson-friends-celestial/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-31-new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear-da9f0ab5b3f3d9b2",
+          "title": "New Year’s Eve with Pete Siers featuring Dave Bennett & Cliff Monear",
+          "date": "2026-12-31",
+          "time": "20:30",
+          "url": "https://thesuntimesnews.com/event/new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -8952,17 +8866,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-14-city-council-eed8fcd8f128578e",
-          "title": "City Council",
-          "date": "2026-12-14",
-          "time": "7:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431790",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-15-city-planning-commission-e0926205555c408b",
           "title": "City Planning Commission",
@@ -9035,7 +8940,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "observer-2026-12-17-the-pherotones-32c3196edbb6b122",
@@ -9063,6 +8968,15 @@
           "url": "https://annarborobserver.com/event/the-pherotones-10/2027-01-07/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-14-the-pherotones-d909800d95af5089",
+          "title": "The Pherotones.",
+          "date": "2027-01-14",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/the-pherotones-10/2027-01-14/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -9081,6 +8995,25 @@
           "time": "6:30 PM",
           "url": "https://annarborobserver.com/event/chris-casello/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "LIVE (102 S 1st St) Adult",
+      "address": "102 S 1st St) Adult",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "aadl-2027-01-14-nerd-nite-26fe75f900507697",
+          "title": "Nerd Nite",
+          "date": "2027-01-14",
+          "time": "7:00 PM",
+          "url": "https://www.aadl.org/node/678375",
+          "source": "aadl",
           "also_listed_at": []
         }
       ]
@@ -9157,17 +9090,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 17,
+      "count": 27,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-14-world-ballet-company-the-nutcracker-379c57d6e6934de9",
-          "title": "World Ballet Company: The Nutcracker",
-          "date": "2026-12-14",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1005700~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-15-world-ballet-company-the-nutcracker-30887dea2322a070",
           "title": "World Ballet Company: The Nutcracker",
@@ -9214,11 +9138,38 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-18-you-can-see-everything-aef2dea8b3f1d6f6",
+          "title": "You Can See Everything",
+          "date": "2026-12-18",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053607~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-18-parents-night-out-while-you-were-sleeping-fc30bfa00a079739",
           "title": "Parents' Night Out: While You Were Sleeping",
           "date": "2026-12-18",
           "time": "7:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048456~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-you-can-see-everything-a9f14050688e5750",
+          "title": "You Can See Everything",
+          "date": "2026-12-19",
+          "time": "3:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053624~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-ink-c372336acd190fd7",
+          "title": "Ink",
+          "date": "2026-12-19",
+          "time": "4:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053669~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -9232,6 +9183,24 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-19-ink-8287336102d8f3f7",
+          "title": "Ink",
+          "date": "2026-12-19",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053670~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-ink-172ff729180a5162",
+          "title": "Ink",
+          "date": "2026-12-20",
+          "time": "1:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053873~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-20-elf-028e47d6ecdc5bb9",
           "title": "Elf",
           "date": "2026-12-20",
@@ -9241,11 +9210,56 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-20-ink-d0e362be65f3db06",
+          "title": "Ink",
+          "date": "2026-12-20",
+          "time": "3:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053874~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-you-can-see-everything-fe29c61d9424c5a1",
+          "title": "You Can See Everything",
+          "date": "2026-12-20",
+          "time": "4:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053875~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-22-ink-09a0fb12b03bbfc8",
+          "title": "Ink",
+          "date": "2026-12-22",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053806~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-22-its-a-wonderful-life-400e0cb734cfa3f3",
           "title": "It's a Wonderful Life",
           "date": "2026-12-22",
           "time": "7:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048554~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-you-can-see-everything-bb9417d1d5fb6241",
+          "title": "You Can See Everything",
+          "date": "2026-12-23",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053637~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-ink-db10baa4dcb11e92",
+          "title": "Ink",
+          "date": "2026-12-23",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053807~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -9309,6 +9323,15 @@
           "date": "2027-01-12",
           "time": "7:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051656~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-14-nirvanna-the-band-the-show-season-1-episode-5-8-78bdcca4f98631fd",
+          "title": "Nirvanna The Band The Show: Season 1 Episode 5 - 8",
+          "date": "2027-01-14",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046215~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         }
@@ -9448,11 +9471,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-beyond-the-bell-3172dc0410bdcc8b",
+          "id": "ypsilanti-2026-12-21-beyond-the-bell-2634e841b1840411",
           "title": "Beyond the Bell",
           "date": "2026-12-21",
           "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=14&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=15&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -9522,15 +9545,6 @@
           "also_listed_at": []
         },
         {
-          "id": "riverside-2026-12-25-riverside-swings-59bbb3d580aa2c6a",
-          "title": "Riverside Swings",
-          "date": "2026-12-25",
-          "time": "8:00 PM",
-          "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2026-12-25/",
-          "source": "riverside",
-          "also_listed_at": []
-        },
-        {
           "id": "riverside-2027-01-01-riverside-swings-0fee6657c038214b",
           "title": "Riverside Swings",
           "date": "2027-01-01",
@@ -9590,6 +9604,15 @@
           "date": "2027-01-12",
           "time": "7:00 PM",
           "url": "https://www.riversidearts.org/event/shape-note-singing-ypsilanti-2/2027-01-12/",
+          "source": "riverside",
+          "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-14-rentalsriverside-violin-bootcamp-with-lea-detlefs-dcb00620090c9073",
+          "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+          "date": "2027-01-14",
+          "time": "6:00 PM",
+          "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-14/",
           "source": "riverside",
           "also_listed_at": []
         }
@@ -9713,7 +9736,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 38,
+      "count": 86,
       "events": [
         {
           "id": "michigan_theater-2026-12-15-wild-horse-nine-3faf7a049bfb5774",
@@ -9869,6 +9892,60 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-18-dune-part-three-a02e3a73d1acc3e5",
+          "title": "Dune: Part Three",
+          "date": "2026-12-18",
+          "time": "10:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053827~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-874326acb7f47226",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "11:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053810~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-5cbf80cd63f89bb6",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "11:50am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053808~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-dune-part-three-eb78240a86507f6a",
+          "title": "Dune: Part Three",
+          "date": "2026-12-18",
+          "time": "12:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053825~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-wild-horse-nine-54e3744c4209a9a2",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-18",
+          "time": "1:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053842~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-elsinore-16377fec02454c3b",
+          "title": "Elsinore",
+          "date": "2026-12-18",
+          "time": "2:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053852~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-18-avengers-doomsday-4fedf71cc293fdd5",
           "title": "Avengers: Doomsday",
           "date": "2026-12-18",
@@ -9883,6 +9960,24 @@
           "date": "2026-12-18",
           "time": "3:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052765~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-behemoth-44594712bc90ea7c",
+          "title": "Behemoth!",
+          "date": "2026-12-18",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053857~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-club-kid-5957a0e8364f38c1",
+          "title": "Club Kid",
+          "date": "2026-12-18",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053865~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -9905,6 +10000,24 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-18-dune-part-three-da5aea14970697ac",
+          "title": "Dune: Part Three",
+          "date": "2026-12-18",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053826~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-18-avengers-doomsday-bf47ca534852fa82",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-18",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053809~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-18-avengers-doomsday-e34dd9d7ccbabbb0",
           "title": "Avengers: Doomsday",
           "date": "2026-12-18",
@@ -9919,6 +10032,78 @@
           "date": "2026-12-19",
           "time": "10:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052770~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-b8eab8f5eb135cc5",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "10:45am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053829~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-aaba05cf46c088d0",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "10:50pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053831~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-4fdbf2b2dc3dd14a",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "11:00am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053812~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-5c605ff36b598e0b",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "11:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053814~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-b28de7f377a5913c",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "11:50am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053811~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-dune-part-three-f3af0712c1dc6260",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "12:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053828~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-wild-horse-nine-e57f4f15890be25f",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-19",
+          "time": "2:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053843~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-elsinore-4c624a8129cbcaec",
+          "title": "Elsinore",
+          "date": "2026-12-19",
+          "time": "2:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053853~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -9941,6 +10126,24 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-19-behemoth-044f455383f20dc6",
+          "title": "Behemoth!",
+          "date": "2026-12-19",
+          "time": "4:40pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053859~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-club-kid-ef3498c7b9ba1d3c",
+          "title": "Club Kid",
+          "date": "2026-12-19",
+          "time": "4:50pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053866~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-19-avengers-doomsday-a87be7c4bdffb844",
           "title": "Avengers: Doomsday",
           "date": "2026-12-19",
@@ -9959,11 +10162,83 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-19-dune-part-three-cf9cf69e261ff6e6",
+          "title": "Dune: Part Three",
+          "date": "2026-12-19",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053830~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-19-avengers-doomsday-8e80f69e5b03e267",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-19",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053813~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-19-avengers-doomsday-d1d5a907cb29f14f",
           "title": "Avengers: Doomsday",
           "date": "2026-12-19",
           "time": "9:45pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052761~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-wild-horse-nine-2b13e0b52797786a",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-20",
+          "time": "10:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053846~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-avengers-doomsday-fdb9dd7e30100263",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-20",
+          "time": "11:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053816~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-club-kid-1bee6b901907118a",
+          "title": "Club Kid",
+          "date": "2026-12-20",
+          "time": "11:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053868~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-dune-part-three-69e5abc260639aa1",
+          "title": "Dune: Part Three",
+          "date": "2026-12-20",
+          "time": "11:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053837~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-dune-part-three-17eac164fa537704",
+          "title": "Dune: Part Three",
+          "date": "2026-12-20",
+          "time": "11:30am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053834~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-avengers-doomsday-9266fb2622b4864c",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-20",
+          "time": "11:45am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053815~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -9986,6 +10261,15 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-20-elsinore-3a7eee9be89311b3",
+          "title": "Elsinore",
+          "date": "2026-12-20",
+          "time": "3:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053854~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-20-avengers-doomsday-ea06a3f34102ed5c",
           "title": "Avengers: Doomsday",
           "date": "2026-12-20",
@@ -10004,6 +10288,24 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2026-12-20-elsinore-46964231be5cf34c",
+          "title": "Elsinore",
+          "date": "2026-12-20",
+          "time": "5:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053855~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-behemoth-136111cbc5f1853d",
+          "title": "Behemoth!",
+          "date": "2026-12-20",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053861~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2026-12-20-avengers-doomsday-ae78f887657849f3",
           "title": "Avengers: Doomsday",
           "date": "2026-12-20",
@@ -10018,6 +10320,159 @@
           "date": "2026-12-20",
           "time": "8:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052773~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-20-club-kid-f2630d35bc3cb3c0",
+          "title": "Club Kid",
+          "date": "2026-12-20",
+          "time": "8:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053867~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-22-behemoth-0d56b82b9e73a02a",
+          "title": "Behemoth!",
+          "date": "2026-12-22",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053862~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-22-avengers-doomsday-8153ab84a86efa07",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-22",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053817~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-22-dune-part-three-eeb41ef30187b725",
+          "title": "Dune: Part Three",
+          "date": "2026-12-22",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053838~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-22-club-kid-7335728130c4c71c",
+          "title": "Club Kid",
+          "date": "2026-12-22",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053869~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-behemoth-8ae61220b382bb46",
+          "title": "Behemoth!",
+          "date": "2026-12-23",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053863~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-avengers-doomsday-2e38e0a28db29649",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-23",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053818~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-dune-part-three-626f909e60cc90b0",
+          "title": "Dune: Part Three",
+          "date": "2026-12-23",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053839~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-23-club-kid-9fe436f50d9a5816",
+          "title": "Club Kid",
+          "date": "2026-12-23",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053870~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-avengers-doomsday-f3632b3d0f37b95b",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-24",
+          "time": "3:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053821~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-dune-part-three-b96c39749e9fab79",
+          "title": "Dune: Part Three",
+          "date": "2026-12-24",
+          "time": "3:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053840~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-elsinore-caf65609ca1590f3",
+          "title": "Elsinore",
+          "date": "2026-12-24",
+          "time": "3:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053856~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-wild-horse-nine-de77a1f279a86f46",
+          "title": "Wild Horse Nine",
+          "date": "2026-12-24",
+          "time": "3:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053847~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-club-kid-48b0b72d9ad2d89c",
+          "title": "Club Kid",
+          "date": "2026-12-24",
+          "time": "6:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053871~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-avengers-doomsday-1917b14b5f6a93a2",
+          "title": "Avengers: Doomsday",
+          "date": "2026-12-24",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053822~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-dune-part-three-811b9dda1277af07",
+          "title": "Dune: Part Three",
+          "date": "2026-12-24",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053841~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2026-12-24-behemoth-eb179cde7490a70e",
+          "title": "Behemoth!",
+          "date": "2026-12-24",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053864~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -10065,7 +10520,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "observer-2026-12-17-open-mic-6d3246cf8f75edc4",
@@ -10093,6 +10548,15 @@
           "url": "https://annarborobserver.com/event/open-mic-20/2027-01-07/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-14-open-mic-e441e5ae3de26c9f",
+          "title": "Open Mic.",
+          "date": "2027-01-14",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/open-mic-20/2027-01-14/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -10102,7 +10566,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "sun_times_news-2026-12-15-a-merry-little-christmas-cabaret-11da64b839aecd06",
@@ -10128,6 +10592,15 @@
           "date": "2026-12-17",
           "time": "19:00",
           "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-17/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-22-sensory-friendly-performance-holiday-inn-09596c21f2fb677a",
+          "title": "Sensory Friendly Performance -HOLIDAY INN",
+          "date": "2026-12-22",
+          "time": "14:00",
+          "url": "https://thesuntimesnews.com/event/sensory-friendly-performance-holiday-inn/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -10513,17 +10986,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 17,
       "events": [
-        {
-          "id": "observer-2026-12-14-paul-keller-orchestra-81b44dbf4af01d37",
-          "title": "Paul Keller Orchestra.",
-          "date": "2026-12-14",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/paul-keller-orchestra/2026-12-14/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-15-easy-street-jazz-band-b76f458d9cfb1534",
           "title": "Easy Street Jazz Band.",
@@ -10685,17 +11149,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 9,
+      "count": 8,
       "events": [
-        {
-          "id": "observer-2026-12-14-rj-redline-band-341218079e999418",
-          "title": "RJ Redline Band.",
-          "date": "2026-12-14",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/rj-redline-band-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-16-post-ford-d38f0186cfbbbb26",
           "title": "Post-Ford.",
