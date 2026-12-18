@@ -1,538 +1,6 @@
 {
-  "count": 368,
+  "count": 337,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-investigate-labs-u-m-museum-of-natural-history-c577a40a0be972b1",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-12-17",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-30/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-the-guild-of-artists-artisans-holiday-artist-market-04c38209043bf95b",
-          "title": "The Guild of Artists & Artisans Holiday Artist Market",
-          "date": "2026-12-17",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/the-guild-of-artists-artisans-holiday-artist-market/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-duplicate-bridge-ann-arbor-senior-center-73e7dc85f33e059c",
-          "title": "Duplicate Bridge: Ann Arbor Senior Center",
-          "date": "2026-12-17",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-senior-center-23/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-12-17-living-room-conversation-politics-and-personal-relationships-3d1f7a3ca6fb308a",
-          "title": "Living Room Conversation: Politics and Personal Relationships",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/living-room-conversation-politics-and-personal-relationships-registration-2004916639640",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-12-17-understand-your-health-a-discovery-workshop-ddeefafc981fd477",
-          "title": "Understand Your Health: A Discovery Workshop",
-          "date": "2026-12-17",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/understand-your-health-a-discovery-workshop-tickets-1986832363082",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-duplicate-bridge-ann-arbor-city-club-c9770ff946d3f160",
-          "title": "Duplicate Bridge: Ann Arbor City Club",
-          "date": "2026-12-17",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/duplicate-bridge-ann-arbor-city-club-31/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-ikebana-international-ad2fd17216f27264",
-          "title": "Ikebana International",
-          "date": "2026-12-17",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/ikebana-international/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-third-thursdays-at-the-library-u-m-library-6be7833aaf4a7051",
-          "title": "“Third Thursdays at the Library”: U-M Library",
-          "date": "2026-12-17",
-          "time": "4:00 PM",
-          "url": "https://annarborobserver.com/event/third-thursdays-at-the-library-u-m-library-3/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-open-lab-ann-arbor-district-library-4a3afe24ce810c3c",
-          "title": "Open Lab: Ann Arbor District Library",
-          "date": "2026-12-17",
-          "time": "5:30 PM",
-          "url": "https://annarborobserver.com/event/open-lab-ann-arbor-district-library-10/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-bad-decisions-track-club-6605bdf717d80713",
-          "title": "Bad Decisions Track Club",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/bad-decisions-track-club-13/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-drop-in-knitting-spun-bd0f8672e517fd92",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-group-runs-ann-arbor-running-company-33d7daff2dde028d",
-          "title": "Group Runs: Ann Arbor Running Company",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-holiday-movies-trivia-homes-campus-90aec43e7c3a0293",
-          "title": "Holiday Movies Trivia: HOMES Campus",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/holiday-movies-trivia-homes-campus/2026-12-17/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-music-and-mind-harnessing-the-arts-for-health-and-wellness-ann-arbor-district-librarynational-alliance-on-mental-illness-washtenaw-county-mental-health-book-club-bd90d9e4c2b14395",
-          "title": "“Music and Mind: Harnessing the Arts for Health and Wellness”: Ann Arbor District Library/National Alliance on Mental Illness Washtenaw County Mental Health Book Club",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/music-and-mind-harnessing-the-arts-for-health-and-wellness-ann-arbor-district-library-national-alliance-on-mental-illness-washtenaw-county-mental-health-book-club-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-politics-and-personal-relationships-conversation-5181af65fa3af440",
-          "title": "Politics and Personal Relationships Conversation",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/politics-and-personal-relationships-conversation/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-repairsday-thursday-all-hands-active-8bbb6ef2ebf74f73",
-          "title": "“Repairsday Thursday”: All Hands Active",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/repairsday-thursday-all-hands-active-13/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-third-thursday-tour-u-m-kelsey-museum-of-archaeology-088465dd0f80ebb3",
-          "title": "“Third Thursday Tour”: U-M Kelsey Museum of Archaeology",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/third-thursday-tour-u-m-kelsey-museum-of-archaeology-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-drum-circle-ozs-music-environment-674c350e78cf7514",
-          "title": "Drum Circle: Oz’s Music Environment",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/drum-circle-ozs-music-environment-3/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-holiday-movies-trivia-homes-campus-a2768315ad7bc69c",
-          "title": "Holiday Movies Trivia: HOMES Campus",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/holiday-movies-trivia-homes-campus/2026-12-17/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-irving-berlins-holiday-inn-the-encore-musical-theatre-company-83157f93f628ef5a",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-live-trivia-bløm-mead-cider-2ec26f51521e216a",
-          "title": "Live Trivia: Bløm Mead + Cider",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/live-trivia-blom-mead-cider-20/2026-12-17/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-the-peoples-comedy-show-hearsay-brewing-theater-96c9a3cc8dc504df",
-          "title": "“The People’s Comedy Show”: Hear.Say Brewing + Theater",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/the-peoples-comedy-show-hear-say-brewing-theater/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-words-music-open-mic-interfaith-center-for-spiritual-growth-b2824c35e3ac48aa",
-          "title": "Words & Music Open Mic: Interfaith Center for Spiritual Growth",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/words-music-open-mic-interfaith-center-for-spiritual-growth/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-zack-martina-ann-arbor-comedy-showcase-59bc288b276c4a5b",
-          "title": "Zack Martina: Ann Arbor Comedy Showcase",
-          "date": "2026-12-17",
-          "time": "7:15 PM",
-          "url": "https://annarborobserver.com/event/zack-martina-ann-arbor-comedy-showcase/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-bastard-purple-rose-theatre-company-20a51256d0a2837a",
-          "title": "“Bastard”: Purple Rose Theatre Company",
-          "date": "2026-12-17",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/bastard-purple-rose-theatre-company/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-christmas-by-candlelight-kerrytown-concert-house-79d16df91d95d2b3",
-          "title": "“Christmas by Candlelight”: Kerrytown Concert House",
-          "date": "2026-12-17",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/christmas-by-candlelight-kerrytown-concert-house/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-fanny-alexander-michigan-theater-74771d2d142d073c",
-          "title": "“Fanny & Alexander”: Michigan Theater",
-          "date": "2026-12-17",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/fanny-alexander-michigan-theater/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-live-trivia-bløm-mead-cider-ca18654866b3b368",
-          "title": "Live Trivia: Bløm Mead + Cider",
-          "date": "2026-12-17",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/live-trivia-blom-mead-cider-20/2026-12-17/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -580,11 +48,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-a25a9a3ae7fe868b",
+          "id": "ypsilanti-2026-12-18-ysc-annual-holiday-party-7e92612f60a858e1",
           "title": "YSC Annual Holiday Party",
           "date": "2026-12-18",
           "time": "11:00 AM - 2:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4908&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2841,11 +2309,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-recycling-a-week-62fe5080162e451e",
+          "id": "ypsilanti-2026-12-21-recycling-a-week-04a03ee390d0ab7c",
           "title": "Recycling \"A\" Week",
           "date": "2026-12-21",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -4627,11 +4095,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-6a789b765cdb1ea2",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-b3c406b89038fc75",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -5805,6 +5273,25 @@
       "count": 1,
       "events": [
         {
+          "id": "sun_times_news-2027-01-11-mitten-week-at-salt-valley-arts-cut-chat-connect-70dd39de2e389c21",
+          "title": "Mitten Week at Salt Valley Arts: CUT, CHAT & CONNECT",
+          "date": "2027-01-11",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/mitten-week-at-salt-valley-arts-cut-chat-connect/2027-01-11/2/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-11-group-runs-ann-arbor-running-company-d49c6ccb16acb978",
           "title": "Group Runs: Ann Arbor Running Company",
           "date": "2027-01-11",
@@ -5849,6 +5336,25 @@
           "time": "9:00 AM",
           "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-10/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2027-01-14-mitten-week-at-salt-valley-arts-sew-stitch-socialize-bcf6de6539e4d198",
+          "title": "Mitten Week at Salt Valley Arts: Sew, Stitch & Socialize",
+          "date": "2027-01-14",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/mitten-week-at-salt-valley-arts-sew-stitch-socialize/",
+          "source": "sun_times_news",
           "also_listed_at": []
         }
       ]
@@ -5911,88 +5417,13 @@
       ]
     },
     {
-      "venue": "2000 S. Industrial Hwy",
-      "address": "2000 S. Industrial Hwy",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "city_ann_arbor-2026-12-17-housing-commission-304309f7cf21fc01",
-          "title": "Housing Commission",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431706",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Ann Arbor",
       "address": "Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 45,
+      "count": 39,
       "events": [
-        {
-          "id": "eventbrite-2026-12-17-ann-arbor-professional-networking-bc9a1a2b1660f31c",
-          "title": "Ann Arbor Professional Networking",
-          "date": "2026-12-17",
-          "time": "07:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-professional-networking-tickets-2001881480397",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-17-coaches-counselors-chat-club-morning-meeting-for-december-91204d5e0ec7548d",
-          "title": "Coaches & Counselors Chat Club morning meeting for December",
-          "date": "2026-12-17",
-          "time": "08:00",
-          "url": "https://www.eventbrite.com/e/coaches-counselors-chat-club-morning-meeting-for-december-tickets-2005654289972",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-17-the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymeal-3dbe5e4bcdf0d834",
-          "title": "The Benefits of Herbs and Spices - Cooking Class in Ann Arbor | Cozymeal™",
-          "date": "2026-12-17",
-          "time": "17:00",
-          "url": "https://www.eventbrite.com/e/the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymealtm-tickets-2001673846358",
-          "source": "eventbrite",
-          "also_listed_at": [
-            "https://www.eventbrite.com/e/authentic-and-flaky-parisian-pastries-cooking-class-in-ann-arbor-cozymealtm-tickets-2001673844352"
-          ]
-        },
-        {
-          "id": "eventbrite-2026-12-17-ann-arbor-speed-dating-for-singles-age-30s40s-michigan-at-rabbit-hole-aac076ae5aa57acd",
-          "title": "Ann Arbor Speed Dating for Singles Age 30s/40s ♥ Michigan at Rabbit Hole",
-          "date": "2026-12-17",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-speed-dating-for-singles-age-30s40s-michigan-at-rabbit-hole-tickets-2003467069938",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-17-winter-menu-holiday-cocktail-class-0b9e2b8e12d7aa2d",
-          "title": "Winter Menu Holiday Cocktail Class",
-          "date": "2026-12-17",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/winter-menu-holiday-cocktail-class-tickets-2006364013775",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-17-comedy-on-tap-lowertown-bar-and-cafe-71ec51cc0730728f",
-          "title": "Comedy On Tap @ Lowertown Bar and Cafe",
-          "date": "2026-12-17",
-          "time": "20:00",
-          "url": "https://www.eventbrite.com/e/comedy-on-tap-lowertown-bar-and-cafe-tickets-2005728545071",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-18-free-ugly-sweater-party-big-ypsilanti-b9ec04d583c9e0dc",
           "title": "FREE Ugly Sweater Party | BIG Ypsilanti",
@@ -6389,7 +5820,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 7,
+      "count": 8,
       "events": [
         {
           "id": "observer-2026-12-18-same-eyes-faacaf82787ecee3",
@@ -6451,6 +5882,15 @@
           "date": "2027-01-10",
           "time": "9:00 PM",
           "url": "https://annarborobserver.com/event/jazz-jam-session-10/2027-01-10/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-17-jazz-jam-session-202f97befe26bbe0",
+          "title": "Jazz Jam Session.",
+          "date": "2027-01-17",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/jazz-jam-session-10/2027-01-17/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -6529,17 +5969,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-17-loperry-8a3065e3fc9f9b58",
-          "title": "Loperry.",
-          "date": "2026-12-17",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/loperry-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-christmas-chaos-2026-1bc3a0eec197a268",
           "title": "“Christmas Chaos 2026.”",
@@ -6632,17 +6063,6 @@
       "reason": "incomplete_address",
       "count": 20,
       "events": [
-        {
-          "id": "blue_llama-2026-12-17-langston-m-kitchen-the-mahogany-collective-0508abf71f8d2083",
-          "title": "Langston M. Kitchen & The Mahogany Collective",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://bluellamaclub.com/event/langston-m-kitchen-the-mahogany-collective-copy/",
-          "source": "blue_llama",
-          "also_listed_at": [
-            "https://annarborobserver.com/event/langston-m-kitchen-the-mahogany-collective/"
-          ]
-        },
         {
           "id": "blue_llama-2026-12-18-aguankós-holiday-show-1a9ce2c3f8631e12",
           "title": "Aguankó's Holiday Show",
@@ -6821,6 +6241,15 @@
           "url": "https://bluellamaclub.com/event/tumbao-bravo-5/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-17-neal-anderson-quintet-42ded1c38bb3545a",
+          "title": "Neal Anderson Quintet",
+          "date": "2027-01-17",
+          "time": "6:00 PM",
+          "url": "https://bluellamaclub.com/event/neal-anderson-quintet/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -6950,32 +6379,14 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-17-ypac-ypsilanti-police-advisory-commission-ae562180c7236d7f",
-          "title": "YPAC (Ypsilanti Police Advisory Commission)",
-          "date": "2026-12-17",
-          "time": "7:00 PM - 9:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4730&month=12&year=2026&day=17&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        },
-        {
-          "id": "ypsilanti-2026-12-17-administrative-hearings-bureau-63f3e396241807c7",
-          "title": "Administrative Hearings Bureau",
-          "date": "2026-12-17",
-          "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4831&month=12&year=2026&day=17&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        },
-        {
-          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-5ae8ec3840ab199c",
+          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-19bf37f075b2b562",
           "title": "Parks & Arts Commission Meeting",
           "date": "2026-12-21",
           "time": "6:30 PM - 8:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -6987,26 +6398,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 20,
       "events": [
-        {
-          "id": "detroit_street_filling-2026-12-17-happy-hour-rachel-arnsdorf-afe6615783a3a8a5",
-          "title": "Happy Hour: Rachel Arnsdorf",
-          "date": "2026-12-17",
-          "time": "5:30 PM",
-          "url": "https://www.nstarlounge.com/events/hhrachelarnsdorf12-17",
-          "source": "detroit_street_filling",
-          "also_listed_at": []
-        },
-        {
-          "id": "detroit_street_filling-2026-12-17-lgbtq-night-drag-bingo-e62cb54eba2e5da5",
-          "title": "LGBTQ Night: Drag Bingo",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://www.nstarlounge.com/events/dragbingo12-17",
-          "source": "detroit_street_filling",
-          "also_listed_at": []
-        },
         {
           "id": "detroit_street_filling-2026-12-18-happy-hour-our-two-cents-the-gold-standard-6150212c2cd7f23d",
           "title": "Happy Hour: Our Two Cents & the Gold Standard",
@@ -7218,17 +6611,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 20,
       "events": [
-        {
-          "id": "observer-2026-12-17-jake-reichbart-d787ee7abedf6384",
-          "title": "Jake Reichbart.",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-rick-burgess-trio-e52a30ca660f59d5",
           "title": "Rick Burgess Trio.",
@@ -7412,44 +6796,6 @@
       ]
     },
     {
-      "venue": "El Limon",
-      "address": "2709 Plymouth",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-17-street-fiction-1a374b3e80d222eb",
-          "title": "Street Fiction.",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/street-fiction-4/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Ford Hall - Ford Gallery",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "eastern_michigan-2026-12-17-gallery-reception-mfa-thesis-exhibit-ba21f4e65b37d88c",
-          "title": "Gallery Reception: MFA Thesis Exhibit",
-          "date": "2026-12-17",
-          "time": "4:30 pm",
-          "url": "https://today.emich.edu/calendar/17230",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Freighthouse",
       "address": "",
       "location_city": "",
@@ -7458,11 +6804,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-d54ba0214545d4cb",
+          "id": "ypsilanti-2026-12-19-ypsi-artisans-market-d793399e592c8bda",
           "title": "Ypsi Artisans Market",
           "date": "2026-12-19",
           "time": "8:00 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4781&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -7615,17 +6961,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "sun_times_news-2026-12-17-christmas-by-candlelight-with-r-mackenzie-lewis-friends-79502e2312e037a6",
-          "title": "Christmas by Candlelight with R MacKenzie Lewis & Friends",
-          "date": "2026-12-17",
-          "time": "19:30",
-          "url": "https://thesuntimesnews.com/event/christmas-by-candlelight-with-r-mackenzie-lewis-friends/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        },
         {
           "id": "sun_times_news-2026-12-20-winter-solstice-celebration-with-kathryn-goodson-friends-celestial-dd79e472d23b4e28",
           "title": "Winter Solstice Celebration with Kathryn Goodson & Friends: Celestial",
@@ -7699,17 +7036,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-17-building-board-of-appeals-7a4ee2855e27589a",
-          "title": "Building Board of Appeals",
-          "date": "2026-12-17",
-          "time": "1:30 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431837",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-21-city-council-7aad12210a37fdee",
           "title": "City Council",
@@ -7740,41 +7068,13 @@
       ]
     },
     {
-      "venue": "Larcom City Hall, City Council Chambers, 2nd Floor",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "city_ann_arbor-2026-12-17-monthly-clothing-swap-clothing-swap-gift-swap-and-furoshiki-workshop-a55ab1f048801767",
-          "title": "Monthly Clothing Swap: Clothing Swap, Gift Swap, and Furoshiki Workshop",
-          "date": "2026-12-17",
-          "time": "4:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D208192448",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Last Word",
       "address": "301 W. Huron, Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-17-the-pherotones-32c3196edbb6b122",
-          "title": "The Pherotones.",
-          "date": "2026-12-17",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/the-pherotones-10/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-31-the-pherotones-3e53cfe7b31fbeb2",
           "title": "The Pherotones.",
@@ -7914,26 +7214,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 33,
+      "count": 36,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-17-ink-5f47f1af817245e6",
-          "title": "Ink",
-          "date": "2026-12-17",
-          "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052782~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-fanny-and-alexander-57c6851e5bce3f34",
-          "title": "Fanny And Alexander",
-          "date": "2026-12-17",
-          "time": "8:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1047371~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-18-you-can-see-everything-aef2dea8b3f1d6f6",
           "title": "You Can See Everything",
@@ -8212,6 +7494,51 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1035499~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-17-the-garfield-movie-f489396788424238",
+          "title": "The Garfield Movie",
+          "date": "2027-01-17",
+          "time": "11:00am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051652~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-17-cameron-winter-at-carnegie-hall-a88c2807cdc395b2",
+          "title": "Cameron Winter at Carnegie Hall",
+          "date": "2027-01-17",
+          "time": "2:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1035500~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-17-cameron-winter-at-carnegie-hall-4af23606e846cba0",
+          "title": "Cameron Winter at Carnegie Hall",
+          "date": "2027-01-17",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1035501~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-17-cameron-winter-at-carnegie-hall-db34bc078a6fe926",
+          "title": "Cameron Winter at Carnegie Hall",
+          "date": "2027-01-17",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1035502~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-17-cameron-winter-at-carnegie-hall-95d0442057f8876c",
+          "title": "Cameron Winter at Carnegie Hall",
+          "date": "2027-01-17",
+          "time": "8:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053037~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -8221,17 +7548,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "observer-2026-12-17-open-mic-1d13e7e6dc9a3665",
-          "title": "Open Mic.",
-          "date": "2026-12-17",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-17/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-billy-elaine-f5027c555cc523ce",
           "title": "Billy & Elaine.",
@@ -8258,17 +7576,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "observer-2026-12-17-rachel-arnsdorf-9e82ac2c1435eac0",
-          "title": "Rachel Arnsdorf.",
-          "date": "2026-12-17",
-          "time": "5:30 PM",
-          "url": "https://annarborobserver.com/event/rachel-arnsdorf-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-pontiac-trail-blazers-duplicate-a6bfa4f6b3fce58c",
           "title": "Pontiac Trail Blazers. (DUPLICATE)",
@@ -8331,40 +7640,12 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-beyond-the-bell-3f9b5c8c2dbef970",
+          "id": "ypsilanti-2026-12-21-beyond-the-bell-f419aff4d0732b2a",
           "title": "Beyond the Bell",
           "date": "2026-12-21",
           "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=17&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=18&calType=0",
           "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Pension Office, 532 S. Maple",
-      "address": "532 S. Maple",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 2,
-      "events": [
-        {
-          "id": "city_ann_arbor-2026-12-17-employees39-retirement-system-board-of-trustees-315578bfffbb0c83",
-          "title": "Employees&#39; Retirement System Board of Trustees",
-          "date": "2026-12-17",
-          "time": "8:30 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D193704622",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
-        {
-          "id": "city_ann_arbor-2026-12-17-retiree-health-care-benefit-plan-amp-trust-board-of-trustees-veba-9001f8ef24622292",
-          "title": "Retiree Health Care Benefit Plan &amp; Trust Board of Trustees (VEBA)",
-          "date": "2026-12-17",
-          "time": "8:30 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D193704634",
-          "source": "city_ann_arbor",
           "also_listed_at": []
         }
       ]
@@ -8559,17 +7840,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "eventbrite-2026-12-17-harry-potter-themed-trivia-night-at-relish-01fcd1a71c3316c0",
-          "title": "Harry Potter Themed Trivia Night at Relish",
-          "date": "2026-12-17",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/harry-potter-themed-trivia-night-at-relish-tickets-2005797491291",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-19-coffee-conversation-cashflow-ann-arbor-4f846f6863b9dc3e",
           "title": "Coffee, Conversation, & Cashflow (Ann Arbor)",
@@ -8587,80 +7859,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 79,
+      "count": 72,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-17-wild-horse-nine-a0fe801457081000",
-          "title": "Wild Horse Nine",
-          "date": "2026-12-17",
-          "time": "4:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052712~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-behemoth-9f3af6f9bb83339f",
-          "title": "Behemoth!",
-          "date": "2026-12-17",
-          "time": "4:40pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052680~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-paper-tiger-cf7061c2d8df9768",
-          "title": "Paper Tiger",
-          "date": "2026-12-17",
-          "time": "5:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052731~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-elsinore-be7586d44f437da4",
-          "title": "Elsinore",
-          "date": "2026-12-17",
-          "time": "5:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052699~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-you-can-see-everything-78156844687a6ae4",
-          "title": "You Can See Everything",
-          "date": "2026-12-17",
-          "time": "7:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052719~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-behemoth-7f7ea91f67bbcae3",
-          "title": "Behemoth!",
-          "date": "2026-12-17",
-          "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052681~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-club-kid-02346aeab7c84c24",
-          "title": "Club Kid",
-          "date": "2026-12-17",
-          "time": "7:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052741~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-17-elsinore-4d5f3fbb41000ce3",
-          "title": "Elsinore",
-          "date": "2026-12-17",
-          "time": "8:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052700~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-18-dune-part-three-5ef551afbf4ccd57",
           "title": "Dune: Part Three",
@@ -9299,6 +8499,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052832~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-16-the-kings-warden-ca4937e1ea028937",
+          "title": "The Kings Warden",
+          "date": "2027-01-16",
+          "time": "1:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054363~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -9308,17 +8517,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-17-open-mic-6d3246cf8f75edc4",
-          "title": "Open Mic.",
-          "date": "2026-12-17",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-20/2026-12-17/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-31-open-mic-052690a7191c50f7",
           "title": "Open Mic.",
@@ -9354,23 +8554,14 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
         {
-          "id": "sun_times_news-2026-12-17-irving-berlins-holiday-inn-e9c18b55ab7cb090",
+          "id": "sun_times_news-2026-12-18-irving-berlins-holiday-inn-b5153d68c53f3d43",
           "title": "Irving Berlin’s HOLIDAY INN",
-          "date": "2026-12-17",
-          "time": "14:00",
-          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn/2026-12-17/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        },
-        {
-          "id": "sun_times_news-2026-12-17-irving-berlins-holiday-inn-cf929d0dd78cedeb",
-          "title": "Irving Berlin’s HOLIDAY INN",
-          "date": "2026-12-17",
+          "date": "2026-12-18",
           "time": "19:00",
-          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-17/",
+          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-18/",
           "source": "sun_times_news",
           "also_listed_at": []
         },
@@ -9393,17 +8584,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-12-17-kari-moore-97abd72bd1757093",
-          "title": "Kari Moore.",
-          "date": "2026-12-17",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/kari-moore-3/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-carl-pawluk-e03ad9e3738d5221",
           "title": "Carl Pawluk.",
@@ -9540,17 +8722,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 8,
+      "count": 7,
       "events": [
-        {
-          "id": "observer-2026-12-17-focus-jazz-8ec2672661c9a9b5",
-          "title": "Focus: Jazz.",
-          "date": "2026-12-17",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/focus-jazz-6/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-19-dirt-road-ramblers-4fdb0c816652d822",
           "title": "Dirt Road Ramblers.",
@@ -9622,17 +8795,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 11,
+      "count": 10,
       "events": [
-        {
-          "id": "eventbrite-2026-12-17-rickstar-financial-presents-planning-for-financial-independence-seminar-0ec73195388add07",
-          "title": "RICKSTAR Financial Presents: Planning for Financial Independence Seminar",
-          "date": "2026-12-17",
-          "time": "18:30",
-          "url": "https://www.eventbrite.com/e/rickstar-financial-presents-planning-for-financial-independence-seminar-tickets-2005474133118",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-18-coffee-with-conservatives-ypsilanti-college-edition-69197b8e3ba52669",
           "title": "Coffee with Conservatives: Ypsilanti | College Edition",
@@ -9754,15 +8918,6 @@
       "reason": "incomplete_address",
       "count": 16,
       "events": [
-        {
-          "id": "observer-2026-12-17-the-jaybees-10f245c2875417e5",
-          "title": "The Jaybees.",
-          "date": "2026-12-17",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/patrick-little-band/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-18-aint-dead-yet-2b618e5969656c38",
           "title": "Ain’t Dead Yet.",
@@ -9895,6 +9050,15 @@
           "date": "2027-01-12",
           "time": "5:00 PM",
           "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2027-01-12/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-17-phil-ogilvies-rhythm-kings-1ac9c99148edd28c",
+          "title": "Phil Ogilvie’s Rhythm Kings.",
+          "date": "2027-01-17",
+          "time": "5:00 PM",
+          "url": "https://annarborobserver.com/event/phil-ogilvies-rhythm-kings-9/2027-01-17/",
           "source": "observer",
           "also_listed_at": []
         }
