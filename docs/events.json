@@ -1,724 +1,7 @@
 {
-  "generated_at": "2026-12-21T14:41:27.560150+00:00",
-  "event_count": 629,
+  "generated_at": "2026-12-22T14:02:22.705806+00:00",
+  "event_count": 622,
   "events": [
-    {
-      "id": "ypsilanti-2026-12-21-recycling-a-week-b1019069d49048ea",
-      "title": "Recycling \"A\" Week",
-      "date": "2026-12-21",
-      "time": "12:01 AM",
-      "venue": "",
-      "address": "",
-      "category": "ypsilanti",
-      "tags": [],
-      "description": "",
-      "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=21&calType=0",
-      "source": "ypsilanti",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.077677+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "sun_times_news-2026-12-21-morning-movement-815145f1c4e74232",
-      "title": "Morning Movement",
-      "date": "2026-12-21",
-      "time": "07:00",
-      "venue": "Champion Gymnastics",
-      "address": "2362 Bishop Circle E., Dexter, M, United States",
-      "category": "community",
-      "tags": [],
-      "description": "Champion Gymnastics is committed to helping everyone stay active and healthy, even in their GOLDEN years!\u00a0 \u200bKickstart your day, with moving your body in whatever way feels best; stretching, walking, dancing, or even light weight lifting all while having fun in a supportive environment! Morning movement is for Seniors 55 and older.\u00a0 \u200bJoin us for ...",
-      "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-21/",
-      "source": "sun_times_news",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.057534+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "sun_times_news-2026-12-21-dancers-edge-holiday-day-camp-31560f495a542280",
-      "title": "Dancer\u2019s Edge Holiday Day Camp",
-      "date": "2026-12-21",
-      "time": "09:00",
-      "venue": "Dancer's Edge",
-      "address": "3115 Broad St., Dexter, MI",
-      "category": "community",
-      "tags": [],
-      "description": "December 21-23 Take advantage of some much-needed time to finish holiday shopping, wrap gifts, or run errands. Let us keep the kids entertained while you check a few more things off your holiday to-do list! Holiday-Themed Crafts! Baking! Games! & Plenty of Seasonal FUN! Pre-registration required 5 days prior the event. Ages 4/up. Must be ...",
-      "url": "https://thesuntimesnews.com/event/dancers-edge-holiday-day-camp/",
-      "source": "sun_times_news",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.058040+00:00",
-      "location_city": "Dexter",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-weekly-rehearsal-washtenaw-womens-community-chorus-6d8a00b596d9197c",
-      "title": "Weekly Rehearsal: Washtenaw Women\u2019s Community Chorus",
-      "date": "2026-12-21",
-      "time": "9:30 AM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Every Mon. All invited to join this independent local women\u2019s chorus to sing an eclectic program, including classical, folk, Broadway, pop, and jazz. Joshua Marzan directs. 9:30\u201311:30 a.m., First Presbyterian Church, rear ground level, 1432 Washtenaw Ave. Free to visitors (dues for those who join; scholarships available). annringia@gmail.com.",
-      "url": "https://annarborobserver.com/event/weekly-rehearsal-washtenaw-womens-community-chorus-4/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:29:41.917022+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "eastern_michigan-2026-12-21-open-swim-jones-pool-18155dde8e471496",
-      "title": "Open Swim \u2013 Jones Pool",
-      "date": "2026-12-21",
-      "time": "10:00 am",
-      "venue": "Jones Natatorium",
-      "address": "500 East Circle Drive, Ypsilanti, MI 48197",
-      "category": "eastern_michigan",
-      "tags": [],
-      "description": "Jump in! Open swim at Jones Pool features an Olympic 50M pool & diving platforms for all Rec/IM members. Questions? Email emurecim_aquatics@emich.edu or call 734.487.1338. Flyer: https://www.canva.com/design/DAGz7KUNspA/0c_s8AV7Jfxms5ddJCBtWg/edit",
-      "url": "https://today.emich.edu/calendar/18003",
-      "source": "eastern_michigan",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605420+00:00",
-      "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
-      "location_city": "Ypsilanti",
-      "location_status": "resolved"
-    },
-    {
-      "id": "aadl-2026-12-21-preschool-storytimes-bc5ae5da93f04c1e",
-      "title": "Preschool Storytimes",
-      "date": "2026-12-21",
-      "time": "10:30 AM",
-      "venue": "Pittsfield Branch: Program Room Age 2\u20135 Years",
-      "address": "2359 Oak Valley Dr, Ann Arbor, MI 48103",
-      "category": "community",
-      "tags": [
-        "preschool_storytimes"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/646345",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.652333+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "aadl-2026-12-21-baby-playgroups-715a7e7e19ba27f1",
-      "title": "Baby Playgroups",
-      "date": "2026-12-21",
-      "time": "10:30 AM",
-      "venue": "Malletts Creek Branch: Program Room Babies Up To 24 Months",
-      "address": "3090 East Eisenhower Parkway, Ann Arbor, MI 48108",
-      "category": "community",
-      "tags": [
-        "baby_playgroups"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/644175",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.652527+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "aadl-2026-12-21-paper-squishies-b18e3409fe7d27ac",
-      "title": "Paper Squishies",
-      "date": "2026-12-21",
-      "time": "11:00 AM",
-      "venue": "Westgate Branch: West Side Room Grade K\u20135",
-      "address": "2503 Jackson Ave, Ann Arbor, MI 48103",
-      "category": "community",
-      "tags": [
-        "crafts"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/675319",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.652700+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "aadl-2026-12-21-hip-hop-with-mr-alexis-eee6324d56252fcb",
-      "title": "Hip Hop with Mr. Alexis",
-      "date": "2026-12-21",
-      "time": "11:00 AM",
-      "venue": "Downtown Library: Lower Level Program Room Grade K\u20135",
-      "address": "343 South Fifth Ave, Ann Arbor, MI 48104",
-      "category": "community",
-      "tags": [
-        "public_event"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/675646",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.652872+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "aadl-2026-12-21-canceled-washtenaw-literacy-digital-skills-612611d79a401263",
-      "title": "CANCELED: Washtenaw Literacy Digital Skills",
-      "date": "2026-12-21",
-      "time": "12:00 PM",
-      "venue": "Downtown Library: 3rd Floor Community Room 2 Adult",
-      "address": "343 South Fifth Ave, Ann Arbor, MI 48104",
-      "category": "community",
-      "tags": [
-        "tutoring"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/674971",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.653044+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-u-m-womens-basketball-d2fc897681c64869",
-      "title": "U-M Women\u2019s Basketball",
-      "date": "2026-12-21",
-      "time": "12:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "observer_editor"
-      ],
-      "description": "Game vs. Kent State. The U-M team, off to a fantastic start this season, also has home games this month against Detroit Mercy (Dec. 21, noon) and MSU (Dec. 29, 6 p.m.). 7 p.m., Crisler Center. Tickets $8\u2013 $12 in advance at mgoblue.com & at the gate. (734) 764\u20130247.",
-      "url": "https://annarborobserver.com/event/u-m-womens-basketball-2-2/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:29:41.917213+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "ypsilanti-2026-12-21-beyond-the-bell-a6bf6531c2268abf",
-      "title": "Beyond the Bell",
-      "date": "2026-12-21",
-      "time": "4:30 PM\u2009-\u20096:30 PM",
-      "venue": "Parkridge Community Center",
-      "address": "",
-      "category": "ypsilanti",
-      "tags": [],
-      "description": "",
-      "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=21&calType=0",
-      "source": "ypsilanti",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.078127+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "aadl-2026-12-21-introductory-woodcarving-evergreen-trees-5c62c133493d5cec",
-      "title": "Introductory Woodcarving | Evergreen Trees",
-      "date": "2026-12-21",
-      "time": "5:30 PM",
-      "venue": "Downtown Library: Secret Lab Teen\u2013Adult",
-      "address": "343 South Fifth Ave, Ann Arbor, MI 48104",
-      "category": "community",
-      "tags": [
-        "crafts"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/669958",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.653218+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "eastern_michigan-2026-12-21-open-swim-jones-pool-20fa9736a2e7cc7b",
-      "title": "Open Swim \u2013 Jones Pool",
-      "date": "2026-12-21",
-      "time": "5:30 pm",
-      "venue": "Jones Natatorium",
-      "address": "500 East Circle Drive, Ypsilanti, MI 48197",
-      "category": "eastern_michigan",
-      "tags": [],
-      "description": "Jump in! Open swim at Jones Pool features an Olympic 50M pool & diving platforms for all Rec/IM members. Questions? Email emurecim_aquatics@emich.edu or call 734.487.1338. Flyer: https://www.canva.com/design/DAGz7KUNspA/0c_s8AV7Jfxms5ddJCBtWg/edit",
-      "url": "https://today.emich.edu/calendar/18004",
-      "source": "eastern_michigan",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605545+00:00",
-      "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
-      "location_city": "Ypsilanti",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-introductory-woodcarving-evergreen-trees-ann-arbor-district-library-4cc2ef5667080fce",
-      "title": "\u201cIntroductory Woodcarving: Evergreen Trees\u201d: Ann Arbor District Library",
-      "date": "2026-12-21",
-      "time": "5:30 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Dec. 8 & 21 (different times). Adults & teens invited to learn woodcarving basics, then carve a small pine tree to take home. 2\u20134 p.m. (Dec. 8) & 5:30\u20137:30 p.m. (Dec. 21), AADL Downtown, Secret Lab. Free. (734) 327\u20134200.",
-      "url": "https://annarborobserver.com/event/introductory-woodcarving-evergreen-trees-ann-arbor-district-library/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:29:41.917358+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "aadl-2026-12-21-handmade-felt-food-eggplant-d9a356289249b441",
-      "title": "Handmade Felt Food: Eggplant",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "Pittsfield Branch: Program Room",
-      "address": "2359 Oak Valley Dr, Ann Arbor, MI 48103",
-      "category": "community",
-      "tags": [
-        "crafts"
-      ],
-      "description": "",
-      "url": "https://www.aadl.org/node/674661",
-      "source": "aadl",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:20:04.653388+00:00",
-      "location_address_source": "https://aadl.org/aboutus/locations",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-winter-solstice-night-hike-washtenaw-county-parks-recreation-commission-a57f0671c75cfe84",
-      "title": "\u201cWinter Solstice Night Hike\u201d: Washtenaw County Parks & Recreation Commission",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Self-guided hike along about a mile of lantern-lit trail through the woods, followed by a campfire and treats. Dog walkers welcome. 6\u20138:30 p.m., Independence Lake County Park, 3200 Jennings, Whitmore Lake. Free, but preregistration (one per household) required at washtenaw.org/registerparks (#811009), plus $6 (nonresidents, $10) vehicle entry fee. independencelake@washtenaw.org.",
-      "url": "https://annarborobserver.com/event/winter-solstice-night-hike-washtenaw-county-parks-recreation-commission/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:29:41.917514+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-handmade-felt-food-eggplant-ann-arbor-district-library-4c5632a3c5e8f12c",
-      "title": "\u201cHandmade Felt Food: Eggplant\u201d: Ann Arbor District Library",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "A chance for adults to make colorful toy eggplants out of felt. 6\u20137:30 p.m., AADL Pittsfield. Free. (734) 327\u20134200.",
-      "url": "https://annarborobserver.com/event/handmade-felt-food-eggplant-ann-arbor-district-library/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:29:41.917647+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-fiber-arts-drop-in-dzanc-house-67e438e699e7008a",
-      "title": "Fiber Arts Drop-in: Dzanc House",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Dec. 7 & 21. All invited to join in crocheting, knitting, embroidering, and other fiber arts. 6\u20139 p.m., 402 S. Huron St., Ypsi. Free. dzanchouse.org.",
-      "url": "https://annarborobserver.com/event/fiber-arts-drop-in-dzanc-house-5/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.129807+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-drop-in-knitting-spun-d9c24c047d9e53bd",
-      "title": "Drop-in Knitting: Spun",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Every Sun.\u2013Thurs. (different times). All invited to work on their knitting, crochet, weaving, and embroidery projects. 6\u20138 p.m. (Mon.\u2013Thurs.) & 1\u20133 p.m. (Sun.), 401 N. Fourth Ave. Free. (734) 780\u20137867.",
-      "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.129980+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-group-runs-ann-arbor-running-company-db3f24bccf94b849",
-      "title": "Group Runs: Ann Arbor Running Company",
-      "date": "2026-12-21",
-      "time": "6:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Every Thurs., Sat., & Mon. (different AARC locations). Runners of all abilities invited to join a 5K mapped route (Thurs. & Mon.) or either a beginner or advanced group run (Sat.). HOMES Brewery (6 p.m. Thurs.), 2321 Jackson Ave.; Corner Brewery (6 p.m. Mon.), 720 Norris, Ypsi.; and AARC Traver Village (7 a.m. Sat.), 2621 Plymouth Rd. Free. annarborrunningcompany.com.",
-      "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.130129+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "eastern_michigan-2026-12-21-emu-mens-basketball-vs-grace-christian-holiday-hoops-3ee222cd9342db78",
-      "title": "EMU Men's Basketball vs Grace Christian - Holiday Hoops",
-      "date": "2026-12-21",
-      "time": "6:30 pm",
-      "venue": "Ypsilanti, Mich., Gervin GameAbove Center",
-      "address": "799 North Hewitt Road, Ypsilanti, MI 48197",
-      "category": "eastern_michigan",
-      "tags": [],
-      "description": "EMU Men's Basketball vs Grace Christian - Holiday Hoops",
-      "url": "https://today.emich.edu/calendar/17625",
-      "source": "eastern_michigan",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605656+00:00",
-      "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
-      "location_city": "Ypsilanti",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-emu-mens-basketball-vs-grace-christian-89f45fb27d972301",
-      "title": "EMU Men\u2019s Basketball vs. Grace Christian",
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "community_listing"
-      ],
-      "description": "Eastern Michigan University men\u2019s basketball hosts Grace Christian at the George Gervin GameAbove Center in Ypsilanti. Tickets start at $8; EMU students receive free admission through the Flight Crew program. Buy tickets at https://emueagles.com/tickets or call the EMU Ticket Office at 734-487-3669.",
-      "url": "https://annarborobserver.com/event/emu-mens-basketball-vs-grace-christian/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.130245+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-emu-mens-basketball-vs-grace-christian-university-9759cda926e4bb01",
-      "title": "EMU Men\u2019s Basketball vs Grace Christian University",
-      "date": "2026-12-21",
-      "time": "6:30 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "community_listing"
-      ],
-      "description": "Come watch and support the EMU Men\u2019s Basketball team as they take on Grace Christian University",
-      "url": "https://annarborobserver.com/event/emu-mens-basketball-vs-grace-christian-university/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.130359+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-44ad5e3315724b2c",
-      "title": "Parks & Arts Commission Meeting",
-      "date": "2026-12-21",
-      "time": "6:30 PM\u2009-\u20098:30 PM",
-      "venue": "City Hall",
-      "address": "",
-      "category": "ypsilanti",
-      "tags": [
-        "public_meeting"
-      ],
-      "description": "",
-      "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=21&calType=0",
-      "source": "ypsilanti",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.078521+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "sun_times_news-2026-12-21-murder-in-the-alley-a-saline-main-street-murder-mystery-a2600332ef7f5501",
-      "title": "Murder in the Alley: A Saline Main Street Murder Mystery",
-      "date": "2026-12-21",
-      "time": "19:00",
-      "venue": "The 109 Cultural Exchange",
-      "address": "109 W Michigan Avenue, SALINE, MI, United States",
-      "category": "community",
-      "tags": [],
-      "description": "Murder in the Alley\u00a0is an immersive murder-mystery experience presented by\u00a0Saline Main Street\u00a0in partnership with\u00a0Mind the Gap Theatre. When a well-known downtown volunteer and building owner is murdered on the eve of a major community event, suspects are pulled into a tense town-hall meeting to uncover the truth. The audience becomes part of the investigation \u2014 ...",
-      "url": "https://thesuntimesnews.com/event/murder-in-the-alley-a-saline-main-street-murder-mystery/2026-12-21/",
-      "source": "sun_times_news",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.058580+00:00",
-      "location_city": "SALINE",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-paul-keller-orchestra-b0defdb67d463a95",
-      "title": "Paul Keller Orchestra.",
-      "date": "2026-12-21",
-      "time": "7:00 PM",
-      "venue": "Zal Gaz Grotto",
-      "address": "2070 W. Stadium, Ann Arbor",
-      "category": "community",
-      "tags": [
-        "nightspot"
-      ],
-      "description": "Award-winning 14-piece big band led by bassist Keller and featuring vocalist Sarah D\u2019Angelo and occasional guest vocalists. Also, each week features a middle set by a guest college or high school student ensemble.",
-      "url": "https://annarborobserver.com/event/paul-keller-orchestra/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.130482+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-winter-solstice-sing-along-first-unitarian-universalist-church-9e2b5bb077843913",
-      "title": "\u201cWinter Solstice Sing-Along\u201d: First Unitarian Universalist Church",
-      "date": "2026-12-21",
-      "time": "7:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "All invited to celebrate the longest night of the year with a candlelit sing-along led by Jean Chorazyczewski; Lori, Eric and Mary Fithian; Tom Voiles; Linda Teaman; and friends . Kids welcome. 7\u20139 p.m., 4001 Ann Arbor\u2013Saline Rd. Free; donations for Alpha House accepted. (734) 678\u20136148, uuaa.org/solstice-sing-along.",
-      "url": "https://annarborobserver.com/event/winter-solstice-sing-along-first-unitarian-universalist-church/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.130637+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "city_ann_arbor-2026-12-21-city-council-7aad12210a37fdee",
-      "title": "City Council",
-      "date": "2026-12-21",
-      "time": "7:00 PM",
-      "venue": "Larcom City Hall, 301 E Huron St, Second floor, City Council Chambers",
-      "address": "301 E Huron St, Second floor, City Council Chambers",
-      "category": "city_ann_arbor",
-      "tags": [
-        "public_meeting"
-      ],
-      "description": "This meeting will be broadcast live on CTN Cable Channel 16, ATT Channel 99, and online at a2gov.org/watchCTN <br /><br />To sign up for public comment, call the City Clerk&#39;s Office between 8am - 5pm at 734-794-6140 on the day of the meeting.<br />Please check the <a href=\"https://www.a2gov.org/departments/communications/ctn/whats-on\" target=\"_blank\" rel=\"noopener\">CTN program schedule</a> online to find out whether this meeting will air live and/or will be available on demand at a later date. Or call CTN at 734.794.6150 for schedule details.<a href=\"http://a2gov.legistar.com/Calendar.aspx\" target=\"_blank\" rel=\"noopener\">View city council, boards and commissions meeting agendas.</a>",
-      "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431787",
-      "source": "city_ann_arbor",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380106+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-tartan-and-thistle-scottish-country-dancers-96d300a2fc611ff8",
-      "title": "Tartan and Thistle Scottish Country Dancers",
-      "date": "2026-12-21",
-      "time": "7:30 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "observer_editor"
-      ],
-      "description": "Every Mon., except Dec. 28. Learn to dance jigs, reels, and strathspeys. All dances taught. Usually with live music by Susie Lorand, Josh Burdick, and friends. On Dec. 21, dancing is preceded at 6 p.m. by a holiday potluck; bring food to share. 7:30 \u2013 9:30 p.m., Pittsfield Grange, 3337 Ann Arbor \u2013 Saline Rd. $10 suggested donation (first-timers free). ( 734) 474\u20137299, (734) 274 \u2013 0773.",
-      "url": "https://annarborobserver.com/event/tartan-and-thistle-scottish-country-dancers-13/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.140585+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "ark-2026-12-21-the-terry-farmer-band-d5266e83d5512b50",
-      "title": "The Terry Farmer Band",
-      "date": "2026-12-21",
-      "time": "8:00 PM",
-      "venue": "The Ark, 316 S. Main, Ann Arbor, MI, 48104, United States",
-      "address": "316 S. Main, Ann Arbor, MI, 48104, United States",
-      "category": "arts_culture",
-      "tags": [
-        "music"
-      ],
-      "description": "Ticket prices on our website reflect all-in pricing for purchases made online or by phone.\u00a0 This means the price you see includes the ticket price plus MUTO\u2019s ticket processing fee. Tickets may be purchased with no included fees in person at The Ark during box office hours. \nTerry Farmer brings together the big version of his band: the extraordinary musicians he has played with, laughed with, and built songs with across the last two decades of Ann Arbor music. The show falls on the winter solstice, the longest night of the year and the moment the light begins its slow return, which makes it the right night to gather the whole family. \nAt the heart of it is the Cinematic Trio, with Terry alongside pianists Dale Grisa and Neil Donato, whose latest recording, \u201cModern Miracle,\u201d came out this year. Around them are three original members of the very first Terry Farmer Band: the Harrington Brothers, Billy and Mike, and bassist Sam Collins, with Billy and Sam locking in as one of the finest rhythm sections around. The band\u2019s \u201corchestral\u201d section brings Bobby Streng on saxophones and Karen Donato on violin, adding color and lift to everything from tender ballads to full-on rock and roll. Singer-songwriter Amy Petty joins as a special guest. And our favorite and most excellent sound engineer, Kris Truzzi, will be mixing and recording the show. \nThe music covers a lot of ground, drawn from Terry\u2019s original songs and a lifetime of playing, from a childhood family band to touring with surf legends Jan & Dean. Above all, it\u2019s a night about friendship and the joy of making music together. Come be part of it. \nFeaturing: Terry Farmer, Dale Grisa, Neil Donato, Billy Harrington, Mike Harrington, Sam Collins, Bobby Streng, Karen Donato, special guest Amy Petty, and Kris Truzzi on sound.",
-      "url": "https://theark.org/event/terry-farmer-band-261221/",
-      "source": "ark",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": true,
-      "scraped_at": "2026-12-21T13:59:42.304497+00:00",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
-    {
-      "id": "observer-2026-12-21-comedy-show-the-blind-pig-d29a27f4e63d9a84",
-      "title": "Comedy Show: The Blind Pig",
-      "date": "2026-12-21",
-      "time": "8:00 PM",
-      "venue": "",
-      "address": "",
-      "category": "community",
-      "tags": [
-        "free",
-        "observer_editor"
-      ],
-      "description": "Every Mon., except Dec. 28. Performances from up to 15 aspiring stand-up comics from around the state. Local comics emcee. Age 21 & up only. Free candy. 8\u20139:30 p.m., 208 S. First St. Free. (734) 996\u20138555.",
-      "url": "https://annarborobserver.com/event/comedy-show-the-blind-pig-12/2026-12-21/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": true,
-      "scraped_at": "2026-12-20T11:39:42.140748+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "observer-2026-12-21-the-terry-farmer-band-bcfbd50f79c54d13",
-      "title": "The Terry Farmer Band.",
-      "date": "2026-12-21",
-      "time": "8:00 PM",
-      "venue": "Ark",
-      "address": "316 S. Main, Ann Arbor",
-      "category": "community",
-      "tags": [
-        "nightspot"
-      ],
-      "description": "Ensemble led by Farmer, a longtime Detroit-area singer-songwriter and guitarist who spent 2 years as lead guitarist for Jan & Dean, cofounded the chamber folk group Cairn to Cairn, and taught classical guitar at the Cleveland Institute of Music. Tonight\u2019s show features classic and folk Christmas tunes in bluesy arrangements. $35.",
-      "url": "https://annarborobserver.com/event/the-terry-farmer-band/",
-      "source": "observer",
-      "also_listed_at": [],
-      "image_url": null,
-      "possible_duplicate": true,
-      "scraped_at": "2026-12-20T11:39:42.140867+00:00",
-      "location_city": "",
-      "location_status": "needs_review"
-    },
-    {
-      "id": "blind_pig-2026-12-21-blind-pig-comedy-85204e2198b348bb",
-      "title": "Blind Pig Comedy",
-      "date": "2026-12-21",
-      "time": "8pm",
-      "venue": "The Blind Pig",
-      "address": "208 S. 1st St, Ann Arbor, MI",
-      "category": "arts_culture",
-      "tags": [
-        "music"
-      ],
-      "description": "",
-      "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-11/",
-      "source": "blind_pig",
-      "also_listed_at": [],
-      "image_url": "https://i.ticketweb.com/i/00/13/14/38/74_Original.jpg?v=3",
-      "possible_duplicate": true,
-      "scraped_at": "2026-12-21T13:59:52.024688+00:00",
-      "location_city": "Ann Arbor",
-      "location_status": "resolved"
-    },
     {
       "id": "eastern_michigan-2026-12-22-open-swim-jones-pool-58b4f2431c76e54a",
       "title": "Open Swim \u2013 Jones Pool",
@@ -734,7 +17,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605759+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084595+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -773,7 +56,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380256+00:00",
+      "scraped_at": "2026-12-22T14:00:49.998798+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -883,7 +166,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141016+00:00",
+      "scraped_at": "2026-12-22T13:20:51.215991+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -905,7 +188,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141231+00:00",
+      "scraped_at": "2026-12-22T13:20:51.216557+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -971,7 +254,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141423+00:00",
+      "scraped_at": "2026-12-22T13:20:51.216811+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -992,7 +275,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141579+00:00",
+      "scraped_at": "2026-12-22T13:20:51.217074+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1013,7 +296,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.059061+00:00",
+      "scraped_at": "2026-12-22T14:02:19.561296+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1034,7 +317,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141754+00:00",
+      "scraped_at": "2026-12-22T13:20:51.217384+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1055,7 +338,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141867+00:00",
+      "scraped_at": "2026-12-22T13:20:51.217581+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1074,7 +357,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605892+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084664+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -1097,7 +380,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.141991+00:00",
+      "scraped_at": "2026-12-22T13:20:51.217788+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1143,7 +426,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142115+00:00",
+      "scraped_at": "2026-12-22T13:20:51.218012+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1164,7 +447,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142251+00:00",
+      "scraped_at": "2026-12-22T13:20:51.218330+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1186,7 +469,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142488+00:00",
+      "scraped_at": "2026-12-22T13:20:51.218588+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1208,7 +491,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142639+00:00",
+      "scraped_at": "2026-12-22T13:20:51.218807+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1230,7 +513,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142772+00:00",
+      "scraped_at": "2026-12-22T13:20:51.219010+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1251,7 +534,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380387+00:00",
+      "scraped_at": "2026-12-22T14:00:49.998905+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1272,7 +555,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/behemoth%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053484+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673369+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1293,7 +576,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/avengers%20doomsday%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053431+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673335+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1314,7 +597,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/ink%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053632+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673458+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1333,7 +616,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.059952+00:00",
+      "scraped_at": "2026-12-22T14:02:19.561909+00:00",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
     },
@@ -1354,7 +637,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/dune3%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053584+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673429+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1375,7 +658,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/clubkid%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053534+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673399+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1396,7 +679,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/itsawonderfullife%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053680+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673487+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1415,9 +698,28 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/11/Copy-of-FB-Event-Banner-template-scaled.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717318+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166358+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
+    },
+    {
+      "id": "sun_times_news-2026-12-22-murder-in-the-alley-a-saline-main-street-murder-mystery-8e118c132ab5af79",
+      "title": "Murder in the Alley: A Saline Main Street Murder Mystery",
+      "date": "2026-12-22",
+      "time": "19:00",
+      "venue": "The 109 Cultural Exchange",
+      "address": "109 W Michigan Avenue, SALINE, MI, United States",
+      "category": "community",
+      "tags": [],
+      "description": "Murder in the Alley\u00a0is an immersive murder-mystery experience presented by\u00a0Saline Main Street\u00a0in partnership with\u00a0Mind the Gap Theatre. When a well-known downtown volunteer and building owner is murdered on the eve of a major community event, suspects are pulled into a tense town-hall meeting to uncover the truth. The audience becomes part of the investigation \u2014 ...",
+      "url": "https://thesuntimesnews.com/event/murder-in-the-alley-a-saline-main-street-murder-mystery/2026-12-22/",
+      "source": "sun_times_news",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:19.562282+00:00",
+      "location_city": "SALINE",
+      "location_status": "resolved"
     },
     {
       "id": "observer-2026-12-22-jake-reichbart-c9beb2ea9ea32a23",
@@ -1436,7 +738,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.142877+00:00",
+      "scraped_at": "2026-12-22T13:20:51.219202+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1458,7 +760,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143001+00:00",
+      "scraped_at": "2026-12-22T13:20:51.219396+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1480,7 +782,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143134+00:00",
+      "scraped_at": "2026-12-22T13:20:51.219610+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1501,7 +803,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143288+00:00",
+      "scraped_at": "2026-12-22T13:20:51.219930+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1541,7 +843,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143502+00:00",
+      "scraped_at": "2026-12-22T13:20:51.220161+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1563,7 +865,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143646+00:00",
+      "scraped_at": "2026-12-22T13:20:51.220375+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1584,7 +886,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143766+00:00",
+      "scraped_at": "2026-12-22T13:20:51.220558+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1603,7 +905,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380513+00:00",
+      "scraped_at": "2026-12-22T14:00:49.998988+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1622,7 +924,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.605988+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084719+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -1710,7 +1012,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.143927+00:00",
+      "scraped_at": "2026-12-22T13:20:51.220788+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1732,7 +1034,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144069+00:00",
+      "scraped_at": "2026-12-22T13:20:51.220992+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1754,7 +1056,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144207+00:00",
+      "scraped_at": "2026-12-22T13:20:51.221237+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1836,7 +1138,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.060479+00:00",
+      "scraped_at": "2026-12-22T14:02:19.562636+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1857,7 +1159,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144364+00:00",
+      "scraped_at": "2026-12-22T13:20:51.221572+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1898,7 +1200,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144578+00:00",
+      "scraped_at": "2026-12-22T13:20:51.221787+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1920,7 +1222,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144731+00:00",
+      "scraped_at": "2026-12-22T13:20:51.222042+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1941,7 +1243,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.144939+00:00",
+      "scraped_at": "2026-12-22T13:20:51.222424+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1963,7 +1265,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145074+00:00",
+      "scraped_at": "2026-12-22T13:20:51.222632+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -1984,7 +1286,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/behemoth%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053774+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673542+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2005,7 +1307,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/youcanseeeverything%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053992+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673643+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2026,7 +1328,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/avengers%20doomsday%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053727+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673515+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2047,7 +1349,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/ink%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053943+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673617+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2068,7 +1370,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145207+00:00",
+      "scraped_at": "2026-12-22T13:20:51.222832+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2089,7 +1391,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/dune3%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053891+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673592+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2110,7 +1412,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/clubkid%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053820+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673567+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2134,7 +1436,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038421+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615101+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2157,7 +1459,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145771+00:00",
+      "scraped_at": "2026-12-22T13:20:51.223684+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2178,7 +1480,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145315+00:00",
+      "scraped_at": "2026-12-22T13:20:51.223087+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2200,7 +1502,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145546+00:00",
+      "scraped_at": "2026-12-22T13:20:51.223347+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2221,7 +1523,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.145889+00:00",
+      "scraped_at": "2026-12-22T13:20:51.223860+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2242,7 +1544,7 @@
       "also_listed_at": [],
       "image_url": "https://i.ticketweb.com/i/00/13/66/19/33_Original.jpg?v=5",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:52.025290+00:00",
+      "scraped_at": "2026-12-22T13:20:44.643028+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -2282,7 +1584,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146013+00:00",
+      "scraped_at": "2026-12-22T13:20:51.224038+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2301,7 +1603,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.606069+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084766+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2360,7 +1662,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/avengers%20doomsday%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054041+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673668+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2381,7 +1683,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/dune3%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054195+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673749+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2402,7 +1704,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/elsinore%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054255+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673783+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2424,7 +1726,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146128+00:00",
+      "scraped_at": "2026-12-22T13:20:51.224238+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2445,7 +1747,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/wildhorse9%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054302+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673809+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2467,7 +1769,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146289+00:00",
+      "scraped_at": "2026-12-22T13:20:51.224485+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2489,7 +1791,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146482+00:00",
+      "scraped_at": "2026-12-22T13:20:51.224762+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2510,7 +1812,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/clubkid%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054147+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673724+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2532,7 +1834,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146612+00:00",
+      "scraped_at": "2026-12-22T13:20:51.224965+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2554,7 +1856,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146751+00:00",
+      "scraped_at": "2026-12-22T13:20:51.225189+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2575,7 +1877,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/avengers%20doomsday%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054053+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673676+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2596,7 +1898,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/dune3%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054209+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673758+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2618,7 +1920,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:39:42.146876+00:00",
+      "scraped_at": "2026-12-22T13:20:51.225380+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2639,7 +1941,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/behemoth%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054100+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673700+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2661,7 +1963,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.122813+00:00",
+      "scraped_at": "2026-12-22T13:20:51.225560+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2683,7 +1985,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.122976+00:00",
+      "scraped_at": "2026-12-22T13:20:51.225743+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2705,7 +2007,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123111+00:00",
+      "scraped_at": "2026-12-22T13:20:51.225932+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2727,7 +2029,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123259+00:00",
+      "scraped_at": "2026-12-22T13:20:51.226246+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2749,7 +2051,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123409+00:00",
+      "scraped_at": "2026-12-22T13:20:51.226467+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2771,7 +2073,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123552+00:00",
+      "scraped_at": "2026-12-22T13:20:51.226648+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2793,7 +2095,26 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123678+00:00",
+      "scraped_at": "2026-12-22T13:20:51.226828+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "sun_times_news-2026-12-25-morning-movement-7c065b11290c27b1",
+      "title": "Morning Movement",
+      "date": "2026-12-25",
+      "time": "07:00",
+      "venue": "Champion Gymnastics",
+      "address": "2362 Bishop Circle E., Dexter, M, United States",
+      "category": "community",
+      "tags": [],
+      "description": "Champion Gymnastics is committed to helping everyone stay active and healthy, even in their GOLDEN years!\u00a0 \u200bKickstart your day, with moving your body in whatever way feels best; stretching, walking, dancing, or even light weight lifting all while having fun in a supportive environment! Morning movement is for Seniors 55 and older.\u00a0 \u200bJoin us for ...",
+      "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-25/",
+      "source": "sun_times_news",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:19.562974+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2814,7 +2135,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/thedebut%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055021+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674294+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2833,7 +2154,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.060982+00:00",
+      "scraped_at": "2026-12-22T14:02:19.563299+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2852,7 +2173,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.061498+00:00",
+      "scraped_at": "2026-12-22T14:02:19.563633+00:00",
       "location_city": "Ann Arbor",
       "location_status": "needs_review"
     },
@@ -2874,7 +2195,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.123902+00:00",
+      "scraped_at": "2026-12-22T13:20:51.227037+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2895,7 +2216,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/werwulf%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055067+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674319+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2936,7 +2257,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124037+00:00",
+      "scraped_at": "2026-12-22T13:20:51.227253+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2955,7 +2276,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380637+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999063+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2977,7 +2298,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124170+00:00",
+      "scraped_at": "2026-12-22T13:20:51.227452+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -2996,7 +2317,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.062042+00:00",
+      "scraped_at": "2026-12-22T14:02:19.563972+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3015,7 +2336,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.062452+00:00",
+      "scraped_at": "2026-12-22T14:02:19.564239+00:00",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
     },
@@ -3037,7 +2358,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124305+00:00",
+      "scraped_at": "2026-12-22T13:30:48.251288+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3059,7 +2380,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124446+00:00",
+      "scraped_at": "2026-12-22T13:30:48.251551+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3080,7 +2401,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124667+00:00",
+      "scraped_at": "2026-12-22T13:30:48.251880+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3101,7 +2422,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.124878+00:00",
+      "scraped_at": "2026-12-22T13:30:48.252126+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3145,7 +2466,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125027+00:00",
+      "scraped_at": "2026-12-22T13:30:48.252361+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3166,7 +2487,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125205+00:00",
+      "scraped_at": "2026-12-22T13:30:48.252649+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3185,7 +2506,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:26.062872+00:00",
+      "scraped_at": "2026-12-22T14:02:19.564491+00:00",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
     },
@@ -3250,7 +2571,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125361+00:00",
+      "scraped_at": "2026-12-22T13:30:48.253239+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3272,7 +2593,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125509+00:00",
+      "scraped_at": "2026-12-22T13:30:48.253457+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3293,7 +2614,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125654+00:00",
+      "scraped_at": "2026-12-22T13:30:48.253673+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3314,7 +2635,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.125786+00:00",
+      "scraped_at": "2026-12-22T13:30:48.253870+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3335,7 +2656,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.126063+00:00",
+      "scraped_at": "2026-12-22T13:30:48.254190+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3358,7 +2679,7 @@
       ],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1793123823943-WGMHYHKIJST94LDDII1D/for+sara+dont+delete+%29+%2826%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009390+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980266+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3379,7 +2700,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.126297+00:00",
+      "scraped_at": "2026-12-22T13:30:48.265626+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3400,7 +2721,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/werwulf%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.056289+00:00",
+      "scraped_at": "2026-12-22T13:20:35.675019+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3424,7 +2745,26 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038512+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615178+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "sun_times_news-2026-12-26-irving-berlins-holiday-inn-577c89f329b4bb08",
+      "title": "Irving Berlin\u2019s HOLIDAY INN",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "venue": "The Encore Musical Theatre",
+      "address": "7714 Ann Arbor St., Dexter, M, United States",
+      "category": "community",
+      "tags": [],
+      "description": "Celebrate the magic of the season with Holiday Inn, a charming musical filled with timeless songs from Irving Berlin. Centered around a farmhouse that transforms with each holiday, this joyful story features romance, laughter, and classics like \u201cWhite Christmas\u201d, \"Blue Skies\", and \"Happy Holidays\". \u00a0It\u2019s a warm, nostalgic escape that captures the spirit of the ...",
+      "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-26/",
+      "source": "sun_times_news",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:20.946020+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3445,7 +2785,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.126418+00:00",
+      "scraped_at": "2026-12-22T13:30:48.265915+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3466,7 +2806,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.126588+00:00",
+      "scraped_at": "2026-12-22T13:30:48.266190+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3487,7 +2827,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.126727+00:00",
+      "scraped_at": "2026-12-22T13:30:48.266448+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3508,7 +2848,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127020+00:00",
+      "scraped_at": "2026-12-22T13:30:48.266802+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3548,7 +2888,7 @@
       "also_listed_at": [],
       "image_url": "https://i.ticketweb.com/i/00/13/68/15/83_Original.jpg?v=7",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:52.025846+00:00",
+      "scraped_at": "2026-12-22T13:20:44.643466+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -3569,7 +2909,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127167+00:00",
+      "scraped_at": "2026-12-22T13:30:48.267029+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3590,7 +2930,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127322+00:00",
+      "scraped_at": "2026-12-22T13:30:48.267365+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3611,7 +2951,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127442+00:00",
+      "scraped_at": "2026-12-22T13:30:48.267553+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3632,7 +2972,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127573+00:00",
+      "scraped_at": "2026-12-22T13:30:48.267734+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3653,7 +2993,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1791574921988-2WJ75GV1NPRMLK3V5680/ISAAC_05222026+-14.jpeg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009457+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980310+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3674,7 +3014,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127725+00:00",
+      "scraped_at": "2026-12-22T13:30:48.267959+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3695,7 +3035,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.127836+00:00",
+      "scraped_at": "2026-12-22T13:30:48.268137+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3716,7 +3056,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128169+00:00",
+      "scraped_at": "2026-12-22T13:30:48.268323+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3737,7 +3077,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128281+00:00",
+      "scraped_at": "2026-12-22T13:30:48.268480+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3758,7 +3098,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128429+00:00",
+      "scraped_at": "2026-12-22T13:30:48.268789+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3780,7 +3120,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128572+00:00",
+      "scraped_at": "2026-12-22T13:30:48.268983+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3820,7 +3160,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128706+00:00",
+      "scraped_at": "2026-12-22T13:30:48.269193+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3841,7 +3181,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/thelegomovie%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055419+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674529+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3863,7 +3203,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128854+00:00",
+      "scraped_at": "2026-12-22T13:30:48.269415+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3885,7 +3225,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.128990+00:00",
+      "scraped_at": "2026-12-22T13:30:48.269617+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3907,7 +3247,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129220+00:00",
+      "scraped_at": "2026-12-22T13:30:48.269858+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3950,7 +3290,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129427+00:00",
+      "scraped_at": "2026-12-22T13:30:48.270263+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -3971,7 +3311,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129583+00:00",
+      "scraped_at": "2026-12-22T13:30:48.270496+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4059,7 +3399,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129713+00:00",
+      "scraped_at": "2026-12-22T13:30:48.270686+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4081,7 +3421,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129834+00:00",
+      "scraped_at": "2026-12-22T13:30:48.270865+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4103,7 +3443,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.129967+00:00",
+      "scraped_at": "2026-12-22T13:30:48.271054+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4125,7 +3465,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.130170+00:00",
+      "scraped_at": "2026-12-22T13:30:48.271270+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4146,7 +3486,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.130354+00:00",
+      "scraped_at": "2026-12-22T13:30:48.271526+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4167,7 +3507,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:49:42.130528+00:00",
+      "scraped_at": "2026-12-22T13:30:48.271837+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4188,7 +3528,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.615627+00:00",
+      "scraped_at": "2026-12-22T13:30:48.272041+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4228,7 +3568,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.615827+00:00",
+      "scraped_at": "2026-12-22T13:30:48.272286+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4249,7 +3589,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.615945+00:00",
+      "scraped_at": "2026-12-22T13:30:48.272442+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4270,7 +3610,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616062+00:00",
+      "scraped_at": "2026-12-22T13:30:48.272599+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4294,7 +3634,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038591+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615228+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4315,7 +3655,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616338+00:00",
+      "scraped_at": "2026-12-22T13:30:48.272964+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4336,7 +3676,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/werwulf%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055463+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674555+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4357,7 +3697,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616511+00:00",
+      "scraped_at": "2026-12-22T13:30:48.273308+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4379,7 +3719,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616739+00:00",
+      "scraped_at": "2026-12-22T13:30:48.273509+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4400,7 +3740,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616874+00:00",
+      "scraped_at": "2026-12-22T13:30:48.273704+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4421,7 +3761,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.616999+00:00",
+      "scraped_at": "2026-12-22T13:30:48.273881+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4442,7 +3782,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617163+00:00",
+      "scraped_at": "2026-12-22T13:40:50.607069+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4463,7 +3803,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617272+00:00",
+      "scraped_at": "2026-12-22T13:40:50.607297+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4482,12 +3822,12 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.606147+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084821+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
     {
-      "id": "ypsilanti-2026-12-28-recycling-b-week-b0deb6125843cb2a",
+      "id": "ypsilanti-2026-12-28-recycling-b-week-afbdc6941b6a17c0",
       "title": "Recycling \"B\" Week",
       "date": "2026-12-28",
       "time": "12:01 AM",
@@ -4496,12 +3836,12 @@
       "category": "ypsilanti",
       "tags": [],
       "description": "",
-      "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=21&calType=0",
+      "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=22&calType=0",
       "source": "ypsilanti",
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:58.078998+00:00",
+      "scraped_at": "2026-12-22T14:00:51.546251+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4523,7 +3863,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617408+00:00",
+      "scraped_at": "2026-12-22T13:40:50.607518+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4654,7 +3994,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380758+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999151+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4698,7 +4038,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617677+00:00",
+      "scraped_at": "2026-12-22T13:40:50.607811+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4720,7 +4060,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617816+00:00",
+      "scraped_at": "2026-12-22T13:40:50.608026+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4742,7 +4082,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.617950+00:00",
+      "scraped_at": "2026-12-22T13:40:50.608257+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4763,7 +4103,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618058+00:00",
+      "scraped_at": "2026-12-22T13:40:50.608570+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4785,9 +4125,28 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618189+00:00",
+      "scraped_at": "2026-12-22T13:40:50.608777+00:00",
       "location_city": "",
       "location_status": "needs_review"
+    },
+    {
+      "id": "sun_times_news-2026-12-29-michigan-job-fair-december-29-2026-a5d807e5f81e75bd",
+      "title": "Michigan Job Fair \u2014 December 29, 2026",
+      "date": "2026-12-29",
+      "time": "10:00",
+      "venue": "Radisson Hotel Southfield",
+      "address": "26555 Telegraph Road, Southfield, MI, United States",
+      "category": "community",
+      "tags": [],
+      "description": "Michigan Job Fair \u2014 Tuesday, December 29, 2026, 10:00 AM\u20132:00 PM, Radisson Hotel Southfield-Detroit, 26555 Telegraph Road, Southfield, MI. Free for job seekers. Register at JobFairGiant.com. Employers hiring for 2027 across manufacturing, healthcare, skilled trades, logistics, IT, customer service and more. Apply for jobs at MichiganHired.com. Info: 734-956-4550.",
+      "url": "https://thesuntimesnews.com/event/michigan-job-fair-december-29-2026/",
+      "source": "sun_times_news",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:20.946344+00:00",
+      "location_city": "Southfield",
+      "location_status": "resolved"
     },
     {
       "id": "city_ann_arbor-2026-12-29-toddler-time-at-veterans-memorial-park-4d3d24d5884373c7",
@@ -4804,7 +4163,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.380912+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999227+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4892,7 +4251,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618327+00:00",
+      "scraped_at": "2026-12-22T13:40:50.608986+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4914,7 +4273,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618445+00:00",
+      "scraped_at": "2026-12-22T13:40:50.609182+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -4979,7 +4338,26 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618566+00:00",
+      "scraped_at": "2026-12-22T13:40:50.609358+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "sun_times_news-2026-12-29-washtenaw-meats-monthly-community-dinner-7669050b1d38ce4c",
+      "title": "Washtenaw Meats monthly community dinner",
+      "date": "2026-12-29",
+      "time": "18:00",
+      "venue": "Jolly Pumpkin Artisan Ales & Kitchen",
+      "address": "2319 Bishop Circle E, Dexter, M, United States",
+      "category": "community",
+      "tags": [],
+      "description": "This monthly community dinner takes place at Jolly Pumpkin Kitchen in Dexter on the last Tuesday of each month. Come enjoy dishes packed with local meats and produce, created by Chef Maggie Long, and eat together at our community table.",
+      "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2026-12-29/",
+      "source": "sun_times_news",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:20.946676+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5023,7 +4401,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618755+00:00",
+      "scraped_at": "2026-12-22T13:40:50.609550+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5045,7 +4423,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.618922+00:00",
+      "scraped_at": "2026-12-22T13:40:50.609798+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5067,7 +4445,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619067+00:00",
+      "scraped_at": "2026-12-22T13:40:50.610118+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5089,7 +4467,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619201+00:00",
+      "scraped_at": "2026-12-22T13:40:50.610335+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5110,7 +4488,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619399+00:00",
+      "scraped_at": "2026-12-22T13:40:50.610616+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5129,7 +4507,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:59.875069+00:00",
+      "scraped_at": "2026-12-22T14:00:52.084872+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -5151,7 +4529,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619519+00:00",
+      "scraped_at": "2026-12-22T13:40:50.610776+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5172,7 +4550,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/grandbudapesthotel%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055320+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674473+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5193,7 +4571,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619693+00:00",
+      "scraped_at": "2026-12-22T13:40:50.610940+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5214,7 +4592,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619824+00:00",
+      "scraped_at": "2026-12-22T13:40:50.611174+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5235,7 +4613,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.619983+00:00",
+      "scraped_at": "2026-12-22T13:40:50.611420+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5257,7 +4635,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620122+00:00",
+      "scraped_at": "2026-12-22T13:40:50.611725+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5367,7 +4745,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620269+00:00",
+      "scraped_at": "2026-12-22T13:40:50.611939+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5389,7 +4767,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620406+00:00",
+      "scraped_at": "2026-12-22T13:40:50.612160+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5454,7 +4832,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620574+00:00",
+      "scraped_at": "2026-12-22T13:40:50.612395+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5476,7 +4854,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620768+00:00",
+      "scraped_at": "2026-12-22T13:40:50.612579+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5498,7 +4876,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.620924+00:00",
+      "scraped_at": "2026-12-22T13:40:50.612801+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5519,7 +4897,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.621131+00:00",
+      "scraped_at": "2026-12-22T13:40:50.613128+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5563,7 +4941,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.621266+00:00",
+      "scraped_at": "2026-12-22T13:40:50.613435+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5585,7 +4963,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.621399+00:00",
+      "scraped_at": "2026-12-22T13:40:50.613637+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5606,7 +4984,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.621691+00:00",
+      "scraped_at": "2026-12-22T13:40:50.614037+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5647,7 +5025,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038667+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615275+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5668,7 +5046,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.621871+00:00",
+      "scraped_at": "2026-12-22T13:40:50.614218+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5690,7 +5068,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622007+00:00",
+      "scraped_at": "2026-12-22T13:40:50.614418+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5712,7 +5090,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622163+00:00",
+      "scraped_at": "2026-12-22T13:40:50.614656+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5733,7 +5111,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622271+00:00",
+      "scraped_at": "2026-12-22T13:40:50.614908+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5754,7 +5132,7 @@
       "also_listed_at": [],
       "image_url": "https://i.ticketweb.com/i/00/13/67/47/83_Original.jpg?v=3",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:52.026400+00:00",
+      "scraped_at": "2026-12-22T13:20:44.643829+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -5775,7 +5153,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622405+00:00",
+      "scraped_at": "2026-12-22T13:40:50.615120+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5796,7 +5174,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622573+00:00",
+      "scraped_at": "2026-12-22T13:40:50.615358+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5817,7 +5195,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622694+00:00",
+      "scraped_at": "2026-12-22T13:40:50.615534+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5836,7 +5214,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:59.875194+00:00",
+      "scraped_at": "2026-12-22T14:00:53.338642+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -5980,7 +5358,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.622913+00:00",
+      "scraped_at": "2026-12-22T13:40:50.615757+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6001,7 +5379,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.623072+00:00",
+      "scraped_at": "2026-12-22T13:40:50.615984+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6061,7 +5439,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-21T13:59:53.038742+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615319+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6082,7 +5460,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T11:59:42.623180+00:00",
+      "scraped_at": "2026-12-22T13:40:50.616163+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6103,7 +5481,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.990075+00:00",
+      "scraped_at": "2026-12-22T13:40:50.616745+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6124,7 +5502,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-20T12:09:42.990242+00:00",
+      "scraped_at": "2026-12-22T13:40:50.616927+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6145,7 +5523,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.990369+00:00",
+      "scraped_at": "2026-12-22T13:40:50.617097+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6204,7 +5582,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.990552+00:00",
+      "scraped_at": "2026-12-22T13:40:50.617351+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6225,7 +5603,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.990686+00:00",
+      "scraped_at": "2026-12-22T13:40:50.617536+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6246,7 +5624,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.990860+00:00",
+      "scraped_at": "2026-12-22T13:40:50.617772+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6267,7 +5645,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991246+00:00",
+      "scraped_at": "2026-12-22T13:40:50.617995+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6288,7 +5666,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991380+00:00",
+      "scraped_at": "2026-12-22T13:40:50.618298+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6347,7 +5725,7 @@
       "also_listed_at": [],
       "image_url": "https://i.ticketweb.com/i/00/13/14/53/04_Original.jpg?v=4",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:52.026926+00:00",
+      "scraped_at": "2026-12-22T13:20:44.644193+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -6366,7 +5744,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:27.334146+00:00",
+      "scraped_at": "2026-12-22T14:02:20.946968+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6387,7 +5765,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991533+00:00",
+      "scraped_at": "2026-12-22T13:40:50.618505+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6408,7 +5786,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991645+00:00",
+      "scraped_at": "2026-12-22T13:40:50.618673+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6449,7 +5827,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038816+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615361+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6470,7 +5848,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991765+00:00",
+      "scraped_at": "2026-12-22T13:50:47.959946+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6491,7 +5869,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.991875+00:00",
+      "scraped_at": "2026-12-22T13:50:47.960174+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6512,7 +5890,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-20T12:09:42.992039+00:00",
+      "scraped_at": "2026-12-22T13:50:47.960437+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6533,7 +5911,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.992178+00:00",
+      "scraped_at": "2026-12-22T13:50:47.960646+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6554,7 +5932,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.992373+00:00",
+      "scraped_at": "2026-12-22T13:50:47.960840+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6575,7 +5953,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.992599+00:00",
+      "scraped_at": "2026-12-22T13:50:47.961172+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6615,7 +5993,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.992732+00:00",
+      "scraped_at": "2026-12-22T13:50:47.961507+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6634,7 +6012,29 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:59.875300+00:00",
+      "scraped_at": "2026-12-22T14:00:53.338715+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-01-new-years-day-auction-schmidts-antiques-222486130a6fc0a0",
+      "title": "New Year\u2019s Day Auction: Schmidt\u2019s Antiques",
+      "date": "2027-01-01",
+      "time": "11:00 AM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "free",
+        "observer_editor"
+      ],
+      "description": "Auction of a wide variety of fine art, decorative art, vintage and estate jewelry, mid-century modern, and antique furniture. Preview runs 9 a.m.-5 p.m. Dec. 26-27 & 29-31. 5138 W. Michigan Ave., Ypsi. Preview and bidding also available online at schmidtsantiques.com. info@schmidtsantiques.com. 11 a.m.",
+      "url": "https://annarborobserver.com/event/new-years-day-auction-schmidts-antiques/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:50:47.961716+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6674,7 +6074,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.992890+00:00",
+      "scraped_at": "2026-12-22T13:50:47.961959+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6695,7 +6095,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993012+00:00",
+      "scraped_at": "2026-12-22T13:50:47.962170+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6716,7 +6116,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993165+00:00",
+      "scraped_at": "2026-12-22T13:50:47.962412+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6756,7 +6156,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993376+00:00",
+      "scraped_at": "2026-12-22T13:50:47.962627+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6775,7 +6175,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2022/11/Swings-quarter-sheet-1.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717436+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166447+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -6881,7 +6281,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993549+00:00",
+      "scraped_at": "2026-12-22T13:50:47.962859+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6924,7 +6324,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.304615+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784324+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -6967,7 +6367,28 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993691+00:00",
+      "scraped_at": "2026-12-22T13:50:47.963185+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-02-movie-night-at-the-barn-900852df4b6a0417",
+      "title": "Movie Night at the Barn",
+      "date": "2027-01-02",
+      "time": "5:30 PM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "community_listing"
+      ],
+      "description": "Pajamas, popcorn and a horse movie on the big screen. Sage & Saddle turns its heated indoor arena into a movie theater for one night. Come in your pajamas, say goodnight to the horses, mini donkeys and bunnies, then roll out your blankets for a G-rated horse movie (about 1 hour 23 minutes). 5:30 Say goodnight to the animals. 6:15 Popcorn and hot cocoa (included). 6:30 Lights down, movie on. 8:00 Home to bed. $15 a person, or any 4 for $50. Kids 2 and under are free on a lap. Only 80 seats. Grown-ups stay with their group (not a drop-off night). No riding this time. Bring blankets and pillows.",
+      "url": "https://annarborobserver.com/event/movie-night-at-the-barn/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:50:47.963380+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -6988,7 +6409,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1794437472090-2A4RB5EYIBW8U3XD8MWT/for+sara+dont+delete+_%29+%283%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009525+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980357+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7009,7 +6430,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993812+00:00",
+      "scraped_at": "2026-12-22T13:50:47.963549+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7030,7 +6451,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.993966+00:00",
+      "scraped_at": "2026-12-22T13:50:47.963776+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7051,7 +6472,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994105+00:00",
+      "scraped_at": "2026-12-22T13:50:47.963985+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7070,7 +6491,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:27.334625+00:00",
+      "scraped_at": "2026-12-22T14:02:20.947274+00:00",
       "location_city": "Chelsea",
       "location_status": "resolved"
     },
@@ -7179,7 +6600,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994255+00:00",
+      "scraped_at": "2026-12-22T13:50:47.964243+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7200,7 +6621,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994456+00:00",
+      "scraped_at": "2026-12-22T13:50:47.964463+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7221,7 +6642,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994579+00:00",
+      "scraped_at": "2026-12-22T13:50:47.964724+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7242,7 +6663,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.304710+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784411+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -7263,7 +6684,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994687+00:00",
+      "scraped_at": "2026-12-22T13:50:47.964888+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7282,7 +6703,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717546+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166522+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -7367,7 +6788,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717647+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166587+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -7411,7 +6832,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994827+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965077+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7473,7 +6894,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.994937+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965258+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7494,7 +6915,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381142+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999358+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7513,7 +6934,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381028+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999291+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7532,7 +6953,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381264+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999427+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7682,7 +7103,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995044+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965420+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7703,7 +7124,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/99thbirthday%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055725+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674702+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7790,7 +7211,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995150+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965574+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -7830,7 +7251,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.304798+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784474+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -7852,7 +7273,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995255+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965728+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8000,7 +7421,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2023/04/Ypsi-Fine-Arts-Club-Options.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717757+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166660+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -8043,7 +7464,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1792176453350-QN79NHHQRVKJ0SQMXTG5/for+sara+dont+delete+%29+%2822%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009589+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980394+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8084,7 +7505,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359275+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845435+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -8106,7 +7527,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995423+00:00",
+      "scraped_at": "2026-12-22T13:50:47.965885+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8128,7 +7549,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038920+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615401+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8149,7 +7570,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1772832059971-7Y2YNTFPN2NX114F3HMX/Screenshot+2026-03-06+at+4.20.20%E2%80%AFPM.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009659+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980437+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8170,7 +7591,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:57.096392+00:00",
+      "scraped_at": "2026-12-22T14:00:50.782848+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -8191,7 +7612,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995540+00:00",
+      "scraped_at": "2026-12-22T13:50:47.966145+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8250,7 +7671,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.304902+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784528+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -8271,7 +7692,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/astearsgoby%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.053256+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673282+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8358,7 +7779,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1796141055123-0GH2LUVIQ0Q3JA9Y7ZA0/for+sara+dont+delete+_%29+%2813%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009723+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980472+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8377,7 +7798,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717872+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166724+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -8421,7 +7842,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995677+00:00",
+      "scraped_at": "2026-12-22T13:50:47.966353+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8443,7 +7864,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.038996+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615440+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8464,7 +7885,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1733354458406-L2676JK9DL25YR0XLI8Q/Screen+Shot+2024-12-04+at+6.20.15+PM.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009790+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980512+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8485,7 +7906,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995785+00:00",
+      "scraped_at": "2026-12-22T13:50:47.966514+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8506,7 +7927,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.304985+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784578+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -8527,7 +7948,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/ntbts-s1-1-4%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055832+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674777+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8548,7 +7969,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.995905+00:00",
+      "scraped_at": "2026-12-22T13:50:47.966685+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8569,7 +7990,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996011+00:00",
+      "scraped_at": "2026-12-22T13:50:47.966841+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8635,7 +8056,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039071+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615479+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8678,7 +8099,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1762453184680-UE5LCRH24V8VIAUBJRO6/Widdershins_picture.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009868+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980547+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8700,7 +8121,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996117+00:00",
+      "scraped_at": "2026-12-22T13:50:47.967001+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8741,7 +8162,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039145+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615517+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8762,7 +8183,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1796416267911-GAVYKKCJF8WKJM49B6RK/for+sara+dont+delete+_%29+%2817%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009937+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980583+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8783,7 +8204,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996233+00:00",
+      "scraped_at": "2026-12-22T13:50:47.967188+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8804,7 +8225,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305067+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784625+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -8823,7 +8244,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2022/11/Swings-quarter-sheet-1.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.717982+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166788+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -8844,7 +8265,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996430+00:00",
+      "scraped_at": "2026-12-22T13:50:47.967400+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8865,7 +8286,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996758+00:00",
+      "scraped_at": "2026-12-22T13:50:47.967978+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -8905,7 +8326,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359363+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845508+00:00",
       "location_city": "Ann Arbor",
       "location_status": "needs_review"
     },
@@ -9034,7 +8455,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359529+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845613+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -9056,7 +8477,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.996940+00:00",
+      "scraped_at": "2026-12-22T13:50:47.968191+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9138,7 +8559,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359618+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845668+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -9160,7 +8581,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.997101+00:00",
+      "scraped_at": "2026-12-22T13:50:47.968367+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9203,7 +8624,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1782684799198-ATZCYAQF1TZ12X435H8P/ADSC_0276.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.009995+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980614+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9225,7 +8646,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039216+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615553+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9246,7 +8667,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.997236+00:00",
+      "scraped_at": "2026-12-22T13:50:47.968552+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9286,7 +8707,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305188+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784675+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -9307,7 +8728,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1780520873482-5HR6F8L27IOSZ3EKCZBT/Screenshot+2026-06-03+at+5.07.43%E2%80%AFPM.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010059+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980646+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9329,7 +8750,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.997365+00:00",
+      "scraped_at": "2026-12-22T13:50:47.968735+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9370,7 +8791,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:09:42.997526+00:00",
+      "scraped_at": "2026-12-22T13:50:47.968930+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9389,7 +8810,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359698+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845716+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -9539,7 +8960,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.821743+00:00",
+      "scraped_at": "2026-12-22T13:50:47.969094+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9561,7 +8982,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039287+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615590+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9582,7 +9003,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305274+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784755+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -9603,7 +9024,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.821887+00:00",
+      "scraped_at": "2026-12-22T13:50:47.969277+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9622,7 +9043,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:01.359773+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845764+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9660,7 +9081,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:27.335159+00:00",
+      "scraped_at": "2026-12-22T14:02:20.947599+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9767,7 +9188,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.718086+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166856+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -9833,7 +9254,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822042+00:00",
+      "scraped_at": "2026-12-22T13:50:47.969570+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9873,7 +9294,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822164+00:00",
+      "scraped_at": "2026-12-22T13:50:47.969732+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -9930,7 +9351,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381383+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999497+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10037,7 +9458,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865051+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845811+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10102,7 +9523,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:57.096540+00:00",
+      "scraped_at": "2026-12-22T14:00:50.782950+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -10123,7 +9544,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/mystery%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055672+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674673+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10142,7 +9563,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865150+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845857+00:00",
       "location_city": "",
       "location_status": "online"
     },
@@ -10163,7 +9584,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822281+00:00",
+      "scraped_at": "2026-12-22T13:50:47.969888+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10184,7 +9605,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381502+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999560+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10247,7 +9668,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865240+00:00",
+      "scraped_at": "2026-12-22T14:00:54.845906+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -10269,7 +9690,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822391+00:00",
+      "scraped_at": "2026-12-22T13:50:47.970043+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10290,7 +9711,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/mccabe&mrsmiller%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055617+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674646+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10309,7 +9730,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/11/Copy-of-FB-Event-Banner-template-scaled.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.718181+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166914+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -10330,7 +9751,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822511+00:00",
+      "scraped_at": "2026-12-22T13:50:47.970236+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10351,7 +9772,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305350+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784808+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -10373,7 +9794,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822712+00:00",
+      "scraped_at": "2026-12-22T13:50:47.970395+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10394,7 +9815,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:57.096675+00:00",
+      "scraped_at": "2026-12-22T14:00:50.783034+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -10481,7 +9902,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865319+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420646+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10500,7 +9921,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865398+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420719+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10521,7 +9942,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1794938832421-86CZ75MEESEDHHP74JOC/IMG_4396.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010117+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980676+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10540,7 +9961,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-21T14:41:27.335607+00:00",
+      "scraped_at": "2026-12-22T14:02:20.947885+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -10625,7 +10046,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865475+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420769+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -10648,7 +10069,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039360+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615630+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10669,7 +10090,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822827+00:00",
+      "scraped_at": "2026-12-22T14:00:48.937420+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10688,7 +10109,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:27.336070+00:00",
+      "scraped_at": "2026-12-22T14:02:20.948169+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10819,7 +10240,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1793225944360-ZW4XIHKFPRA66O1CWYES/Lily+Bowen+Promo+Pic.PNG",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010176+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980706+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10838,7 +10259,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.718276+00:00",
+      "scraped_at": "2026-12-22T14:02:19.166971+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -10882,7 +10303,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.822962+00:00",
+      "scraped_at": "2026-12-22T14:00:48.937673+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10926,7 +10347,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039431+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615670+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10968,7 +10389,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1777321651265-6EH2YWOO7PKBI0N5B0UI/Screenshot+2025-06-06+at+12.31.20%E2%80%AFPM.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010234+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980735+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -10989,7 +10410,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823067+00:00",
+      "scraped_at": "2026-12-22T14:00:48.937847+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11010,7 +10431,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/ntbts-s1-5-8%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.055903+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674805+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11031,7 +10452,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823190+00:00",
+      "scraped_at": "2026-12-22T14:00:48.938036+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11052,7 +10473,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823297+00:00",
+      "scraped_at": "2026-12-22T14:00:48.938222+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11073,7 +10494,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:57.096810+00:00",
+      "scraped_at": "2026-12-22T14:00:50.783127+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -11158,7 +10579,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865628+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420861+00:00",
       "location_address_source": "https://www.emich.edu/map/_site/js/get-local-api-json.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -11200,7 +10621,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865704+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420904+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11221,7 +10642,28 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/childrenofbloodandbone%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054555+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673951+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "michigan_theater-2027-01-15-jane-elliot-against-the-world-6b0ac2979b28704e",
+      "title": "Jane Elliot Against The World",
+      "date": "2027-01-15",
+      "time": "12:00pm",
+      "venue": "Michigan Theater",
+      "address": "",
+      "category": "arts_culture",
+      "tags": [
+        "film"
+      ],
+      "description": "",
+      "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054723~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+      "source": "michigan_theater",
+      "also_listed_at": [],
+      "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/janeelliot%201080x450_thumb.jpg",
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:35.673980+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11240,7 +10682,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865781+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420946+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -11284,7 +10726,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054469+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673897+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11327,7 +10769,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1794941225283-AOVIQXHTXB4UIVLA22J1/for+sara+dont+delete+_%29+%2810%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010296+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980767+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11370,7 +10812,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054483+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673906+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11392,7 +10834,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039504+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615714+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11413,7 +10855,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1796158563250-EJ3TWDNSLOX6GM0TJLGT/for+sara+dont+delete+%29+%2829%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010358+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980801+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11434,7 +10876,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823414+00:00",
+      "scraped_at": "2026-12-22T14:00:48.938403+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11455,7 +10897,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305425+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784857+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -11474,7 +10916,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2022/11/Swings-quarter-sheet-1.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.718366+00:00",
+      "scraped_at": "2026-12-22T14:02:19.167022+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -11495,7 +10937,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054495+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673915+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11516,7 +10958,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054507+00:00",
+      "scraped_at": "2026-12-22T13:20:35.673923+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11535,7 +10977,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.865877+00:00",
+      "scraped_at": "2026-12-22T14:00:56.420988+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -11557,7 +10999,7 @@
       ],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.866039+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421073+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -11578,7 +11020,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823568+00:00",
+      "scraped_at": "2026-12-22T14:00:48.938612+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11643,7 +11085,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054705+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674076+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11730,7 +11172,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823812+00:00",
+      "scraped_at": "2026-12-22T14:00:48.938981+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11751,7 +11193,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054605+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674009+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11794,7 +11236,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054619+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674019+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11815,7 +11257,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1796852693269-52ZC4RP1KC1GHH92YL5H/for+sara+dont+delete+_%29+%2820%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010422+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980835+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11836,7 +11278,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054632+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674028+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11858,7 +11300,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039575+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615753+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11879,7 +11321,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.823937+00:00",
+      "scraped_at": "2026-12-22T14:00:48.939182+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11900,7 +11342,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305499+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784907+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -11921,7 +11363,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054643+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674038+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11942,7 +11384,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1714239363971-NWL16SFSNL22Q615IQ5G/Ani+Mari+2.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010478+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980865+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -11963,7 +11405,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054655+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674047+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12006,7 +11448,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/thegarfieldmovie%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054863+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674201+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12093,7 +11535,7 @@
       ],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-21T14:40:02.866411+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421294+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12113,7 +11555,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": true,
-      "scraped_at": "2026-12-21T14:40:02.866493+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421336+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12201,7 +11643,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054755+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674128+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12244,7 +11686,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054769+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674144+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12265,7 +11707,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824047+00:00",
+      "scraped_at": "2026-12-22T14:00:48.939350+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12287,7 +11729,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039646+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615791+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12308,7 +11750,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054787+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674153+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12329,7 +11771,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305570+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784951+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -12350,7 +11792,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/cameronwinter%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054799+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674162+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12371,7 +11813,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824157+00:00",
+      "scraped_at": "2026-12-22T14:00:48.939505+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12390,7 +11832,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.866568+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421379+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12410,7 +11852,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:02.866644+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421424+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12542,7 +11984,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824294+00:00",
+      "scraped_at": "2026-12-22T14:00:48.939701+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12585,7 +12027,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824402+00:00",
+      "scraped_at": "2026-12-22T14:00:48.939856+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12606,7 +12048,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305640+00:00",
+      "scraped_at": "2026-12-22T13:20:34.784992+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -12625,7 +12067,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:56.381620+00:00",
+      "scraped_at": "2026-12-22T14:00:49.999624+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12710,7 +12152,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412486+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421464+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12730,7 +12172,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412586+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421507+00:00",
       "location_city": "",
       "location_status": "online"
     },
@@ -12749,7 +12191,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412673+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421548+00:00",
       "location_address_source": "https://www.emich.edu/map/_site/js/get-local-api-json.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12793,7 +12235,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824518+00:00",
+      "scraped_at": "2026-12-22T14:00:48.940009+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12878,7 +12320,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412755+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421593+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12897,7 +12339,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412841+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421637+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12919,7 +12361,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824686+00:00",
+      "scraped_at": "2026-12-22T14:00:48.940274+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12940,7 +12382,7 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/theshining%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.056060+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674903+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -12959,7 +12401,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.412953+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421684+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -12979,7 +12421,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413042+00:00",
+      "scraped_at": "2026-12-22T14:00:56.421726+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13000,7 +12442,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824793+00:00",
+      "scraped_at": "2026-12-22T14:00:48.940440+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13022,7 +12464,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-20T12:19:41.824902+00:00",
+      "scraped_at": "2026-12-22T14:00:48.940602+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13043,9 +12485,31 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:39:57.096967+00:00",
+      "scraped_at": "2026-12-22T14:00:50.783206+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
+    },
+    {
+      "id": "observer-2027-01-20-volunteer-event-woody-invasive-species-removal-6e0bdef7feebb4e4",
+      "title": "Volunteer Event \u2013 Woody Invasive Species Removal",
+      "date": "2027-01-20",
+      "time": "9:00 AM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "community_listing",
+        "free"
+      ],
+      "description": "Join us to remove woody invasive species from an ongoing restoration site! We will be clearing and treating woody invasive species with a goal to eradicate existing populations. This site is undergoing active restoration, and we need your help with invasive species removal!",
+      "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-11/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.940760+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
     },
     {
       "id": "eastern_michigan-2027-01-20-performance-circle-pop-up-1895e7a8a92a184e",
@@ -13062,7 +12526,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413124+00:00",
+      "scraped_at": "2026-12-22T14:00:57.973391+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -13082,7 +12546,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413204+00:00",
+      "scraped_at": "2026-12-22T14:00:57.973461+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13101,7 +12565,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413279+00:00",
+      "scraped_at": "2026-12-22T14:00:57.973509+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -13121,7 +12585,7 @@
       "also_listed_at": [],
       "image_url": "https://www.riversidearts.org/wp-content/uploads/2023/04/Ypsi-Fine-Arts-Club-Options.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:41:25.718463+00:00",
+      "scraped_at": "2026-12-22T14:02:19.167083+00:00",
       "location_city": "Ypsilanti",
       "location_status": "needs_review"
     },
@@ -13142,7 +12606,7 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1795551837238-K05EQMPC79JOJ1KFYOF0/Jess4.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010535+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980895+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13160,8 +12624,8 @@
       "source": "eastern_michigan",
       "also_listed_at": [],
       "image_url": null,
-      "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413358+00:00",
+      "possible_duplicate": true,
+      "scraped_at": "2026-12-22T14:00:57.973557+00:00",
       "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
@@ -13181,10 +12645,53 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T14:40:04.413434+00:00",
+      "scraped_at": "2026-12-22T14:00:57.973603+00:00",
       "location_address_source": "https://emueagles.com/facilities/jones-natatorium-/9",
       "location_city": "Ypsilanti",
       "location_status": "resolved"
+    },
+    {
+      "id": "observer-2027-01-20-emu-womens-basketball-vs-bowling-green-3c0dec94a8fb9f8e",
+      "title": "EMU Women\u2019s Basketball vs. Bowling Green",
+      "date": "2027-01-20",
+      "time": "6:30 PM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "community_listing"
+      ],
+      "description": "Eastern Michigan University women\u2019s basketball hosts Bowling Green at the George Gervin GameAbove Center in Ypsilanti. Martin Luther King Jr. Day game. Tickets start at $8; EMU students receive free admission through the Flight Crew program. Buy tickets at https://emueagles.com/tickets or call the EMU Ticket Office at 734-487-3669.",
+      "url": "https://annarborobserver.com/event/emu-womens-basketball-vs-bowling-green/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.940913+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-20-information-meeting-e8484d15d5b563c9",
+      "title": "Information Meeting",
+      "date": "2027-01-20",
+      "time": "6:30 PM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "community_listing",
+        "free"
+      ],
+      "description": "All interested parents, students, and families are welcome to attend to learn more about the great educational opportunities at the ECA. Current 8th, 9th, and 10th grade students are eligible to enroll for the 2027-2028 academic year. ECA & ECA Academy\u2019s Enrollment Cycle for the 2027-2028 school year has begun! For information about Shadow Days and Information Meetings, and to APPLY, visit our website (earlycollegealliance.info)!",
+      "url": "https://annarborobserver.com/event/information-meeting-2/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": true,
+      "scraped_at": "2026-12-22T14:00:48.941077+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
     },
     {
       "id": "blue_llama-2027-01-20-piano-wednesdays-aris-chalin-piano-duo-1ab528303e936a49",
@@ -13204,7 +12711,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:53.039719+00:00",
+      "scraped_at": "2026-12-22T13:20:45.615832+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13225,7 +12732,28 @@
       "also_listed_at": [],
       "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1795025922509-LFYSALJZGL4H65FP4QHV/for+sara+dont+delete+_%29+%2812%29.png",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:54.010609+00:00",
+      "scraped_at": "2026-12-22T13:20:45.980940+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-20-jake-reichbart-17547057209b57ec",
+      "title": "Jake Reichbart.",
+      "date": "2027-01-20",
+      "time": "7:00 PM",
+      "venue": "Earle",
+      "address": "121 W. Washington, Ann Arbor",
+      "category": "community",
+      "tags": [
+        "nightspot"
+      ],
+      "description": "Solo jazz guitarist. Solo jazz pianists TBA occasionally substitute.",
+      "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-20/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.941250+00:00",
       "location_city": "",
       "location_status": "needs_review"
     },
@@ -13246,7 +12774,7 @@
       "also_listed_at": [],
       "image_url": null,
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:42.305709+00:00",
+      "scraped_at": "2026-12-22T13:20:34.785032+00:00",
       "location_city": "Ann Arbor",
       "location_status": "resolved"
     },
@@ -13267,7 +12795,321 @@
       "also_listed_at": [],
       "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/chungking%20express%201080x450_thumb.jpg",
       "possible_duplicate": false,
-      "scraped_at": "2026-12-21T13:59:43.054947+00:00",
+      "scraped_at": "2026-12-22T13:20:35.674252+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "eastern_michigan-2027-01-21-cpr-aed-and-first-aid-training-581925973462dc0f",
+      "title": "CPR, AED and First Aid Training",
+      "date": "2027-01-21",
+      "time": "1:30 am",
+      "venue": "Halle Library - 300",
+      "address": "955 West Circle Drive, Ypsilanti, MI 48197",
+      "category": "eastern_michigan",
+      "tags": [],
+      "description": "As part of the EMU Automated External Defibrillator (AED) Program, CPR, AED and first aid training is available to faculty and staff free of charge.",
+      "url": "https://today.emich.edu/calendar/18051",
+      "source": "eastern_michigan",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:57.973646+00:00",
+      "location_address_source": "https://www.emich.edu/library/about/directions",
+      "location_city": "Ypsilanti",
+      "location_status": "resolved"
+    },
+    {
+      "id": "city_ann_arbor-2027-01-21-employees39-retirement-system-board-of-trustees-cfd250664a4efa4c",
+      "title": "Employees&#39; Retirement System Board of Trustees",
+      "date": "2027-01-21",
+      "time": "8:30 AM",
+      "venue": "Pension Office, 532 S. Maple",
+      "address": "532 S. Maple",
+      "category": "city_ann_arbor",
+      "tags": [
+        "public_meeting"
+      ],
+      "description": "<a href=\"http://a2gov.legistar.com/Calendar.aspx\" target=\"_blank\" rel=\"noopener\">View city council, boards and commissions meeting agendas.</a>",
+      "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214118325",
+      "source": "city_ann_arbor",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": true,
+      "scraped_at": "2026-12-22T14:00:49.999689+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "city_ann_arbor-2027-01-21-retiree-health-care-benefit-plan-amp-trust-board-of-trustees-veba-c3d480c1d33c53cb",
+      "title": "Retiree Health Care Benefit Plan &amp; Trust Board of Trustees (VEBA)",
+      "date": "2027-01-21",
+      "time": "8:30 AM",
+      "venue": "Pension Office, 532 S. Maple",
+      "address": "532 S. Maple",
+      "category": "city_ann_arbor",
+      "tags": [
+        "public_meeting"
+      ],
+      "description": "<a href=\"http://a2gov.legistar.com/Calendar.aspx\" target=\"_blank\" rel=\"noopener\">View city council, boards and commissions meeting agendas.</a>",
+      "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214118337",
+      "source": "city_ann_arbor",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": true,
+      "scraped_at": "2026-12-22T14:00:49.999755+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "eastern_michigan-2027-01-21-mlk-jr-week-movie-screening-b2610998de45b3e8",
+      "title": "MLK Jr Week Movie Screening",
+      "date": "2027-01-21",
+      "time": "4:30 pm",
+      "venue": "Student Center - auditorium",
+      "address": "900 Oakwood Street, Ypsilanti, MI 48197",
+      "category": "eastern_michigan",
+      "tags": [],
+      "description": "Mlk Surprise movie screening",
+      "url": "https://today.emich.edu/calendar/18012",
+      "source": "eastern_michigan",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:57.973690+00:00",
+      "location_address_source": "https://www.emich.edu/studentcenter/about/index.php",
+      "location_city": "Ypsilanti",
+      "location_status": "resolved"
+    },
+    {
+      "id": "detroit_street_filling-2027-01-21-happy-hour-hannah-boike-53a5358e6b6e244a",
+      "title": "Happy Hour: Hannah Boike",
+      "date": "2027-01-21",
+      "time": "5:30 PM",
+      "venue": "Detroit Street Filling Station / North Star Lounge",
+      "address": "",
+      "category": "arts_culture",
+      "tags": [
+        "music"
+      ],
+      "description": "",
+      "url": "https://www.nstarlounge.com/events/hhhannahboike1-21",
+      "source": "detroit_street_filling",
+      "also_listed_at": [],
+      "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1796156070934-SE8X8OL3JAUYGPC16PVO/DSC05019.jpeg",
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:45.980972+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "riverside-2027-01-21-rentalsriverside-violin-bootcamp-with-lea-detlefs-0f29a0c78365ef7d",
+      "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+      "date": "2027-01-21",
+      "time": "6:00 PM",
+      "venue": "Riverside Arts Center",
+      "address": "76 North Huron, Ypsilanti, MI, 48197",
+      "category": "arts_culture",
+      "tags": [],
+      "description": "",
+      "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-21/",
+      "source": "riverside",
+      "also_listed_at": [],
+      "image_url": "https://www.riversidearts.org/wp-content/uploads/2025/01/rentals-at-riverside-wide.png",
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:02:19.167161+00:00",
+      "location_city": "Ypsilanti",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-21-group-runs-ann-arbor-running-company-be083fe7bfd4da56",
+      "title": "Group Runs: Ann Arbor Running Company",
+      "date": "2027-01-21",
+      "time": "6:00 PM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "free",
+        "observer_editor"
+      ],
+      "description": "Every Thurs., Sat., & Mon. (different AARC locations). Runners of all abilities invited to join a 5K mapped route (Thurs. & Mon.) or either a beginner or advanced group run (Sat.). HOMES Brewery (6 p.m. Thurs.), 2321 Jackson Ave.; Corner Brewery (6 p.m. Mon.), 720 Norris, Ypsi.; and AARC Traver Village (7 a.m. Sat.), 2621 Plymouth Rd. Free. annarborrunningcompany.com.",
+      "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2027-01-21/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.941444+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-21-reception-vibrant-faces-serene-spaces-a-global-journey-fran-lewy-berg-photo-exhibit-868efef2ddcd241b",
+      "title": "Reception: \u201cVibrant Faces, Serene Spaces: A Global Journey\u201d Fran Lewy Berg Photo Exhibit",
+      "date": "2027-01-21",
+      "time": "6:00 PM",
+      "venue": "",
+      "address": "",
+      "category": "community",
+      "tags": [
+        "community_listing",
+        "free"
+      ],
+      "description": "Join Ann Arbor fine art photographer and recently retired clinical psychologist Fran Lewy Berg for the free opening reception of her solo exhibition, Vibrant Faces, Serene Spaces: A Global Journey, in the JCC\u2019s Amster Gallery and Newman Lounge. Featuring 42 framed color photographs spanning four continents and Michigan\u2014curated by color and mood rather than by country\u2014the show weaves together expressive human portraits with playful wildlife, tranquil waterscapes, and vibrant botanical studies. Can\u2019t make the reception? The exhibition remains on view January 21 through February 24, 2027 (regular viewing hours: Monday\u2013Friday, 9:00 a.m.\u20135:00 p.m.). Admission is free.",
+      "url": "https://annarborobserver.com/event/reception-vibrant-faces-serene-spaces-a-global-journey-fran-lewy-berg-photo-exhibit/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.941872+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "blue_llama-2027-01-21-wemu-third-thursday-kenji-lee-quartet-a34e779c25b26888",
+      "title": "WEMU Third Thursday: Kenji Lee Quartet",
+      "date": "2027-01-21",
+      "time": "7:00 PM",
+      "venue": "Blue Llama Jazz Club",
+      "address": "",
+      "category": "arts_culture",
+      "tags": [
+        "music",
+        "jazz"
+      ],
+      "description": "Thur | Jan 21\t\n\n\tSets at 7pm and 8:30pm | $25 Cover \nRESERVE TABLE\n\t\t\t\n\n\t\t\tAbout the Artist\t\n\tKenji Lee is a Japanese-American multi-instrumentalist, composer-improviser, arts advocate, and educator merging the intersections of art, community, and equity. Lee \u201chas quickly become a mainstay in the local jazz and improvisational music scene, while also making a name for himself nationally.\u201d (A2 Pulp). \nAs a saxophonist and double-bassist, Lee has performed with many of the leading forces in Jazz and Creative Music including Wayne Horvitz, Pete Siers, Robert Hurst, Dr. Prof. Leonard King, Marion Hayden, Kayvon Gordon, Mr. B, Lex Korten, RJ Spangler and the Planet D Nonet, Jeff Pedraz, and Andy Milne. \nLee\u2019s debut full-length album, \u201cKyudo\u201d, inspired by the Japanese martial art of archery, features his Fortune Teller Trio (Lee on saxophones, Andy Peck on double bass and Jonathan Barahal Taylor on percussion) with special guest, vocalist Estar Cohen. The album was released to critical acclaim and the ensemble was subsequently selected as a featured artist at both the 2023 Detroit International Jazz Festival and Edgefest 28 in Ann Arbor. \n\n\t\t\t\t\t\n\t\nRESERVE TABLE",
+      "url": "https://bluellamaclub.com/event/kenji-lee-quartet-jan/",
+      "source": "blue_llama",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:45.615873+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "detroit_street_filling-2027-01-21-lgbtq-night-drag-bingo-3c782b944fe025a3",
+      "title": "LGBTQ Night: Drag Bingo",
+      "date": "2027-01-21",
+      "time": "7:00 PM",
+      "venue": "Detroit Street Filling Station / North Star Lounge",
+      "address": "",
+      "category": "arts_culture",
+      "tags": [
+        "music"
+      ],
+      "description": "",
+      "url": "https://www.nstarlounge.com/events/dragbingo1-21",
+      "source": "detroit_street_filling",
+      "also_listed_at": [],
+      "image_url": "https://images.squarespace-cdn.com/content/v1/62fd75cb471e0713728b1b71/1764629320276-2D880HDMGP1SKW9TW0HI/drag+bingo.jpg",
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:45.981002+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-21-jake-reichbart-f6498db3baa90da5",
+      "title": "Jake Reichbart.",
+      "date": "2027-01-21",
+      "time": "7:00 PM",
+      "venue": "Earle",
+      "address": "121 W. Washington, Ann Arbor",
+      "category": "community",
+      "tags": [
+        "nightspot"
+      ],
+      "description": "Solo jazz guitarist. Solo jazz pianists TBA occasionally substitute.",
+      "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-21/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.942040+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "ark-2027-01-21-don-was-and-the-pan-detroit-ensemble-f0aa861c46bc9988",
+      "title": "Don Was and the Pan-Detroit Ensemble",
+      "date": "2027-01-21",
+      "time": "8:00 PM",
+      "venue": "The Ark, 316 S. Main, Ann Arbor, MI, 48104, United States",
+      "address": "316 S. Main, Ann Arbor, MI, 48104, United States",
+      "category": "arts_culture",
+      "tags": [
+        "music"
+      ],
+      "description": "Ticket prices on our website reflect all-in pricing for purchases made online or by phone.\u00a0 This means the price you see includes the ticket price plus MUTO\u2019s ticket processing fee. Tickets may be purchased with no included fees in person at The Ark during box office hours. \nDrawing on the wide-ranging influences of his five-decade career, Don Was brings his Pan-Detroit Ensemble to the stage to celebrate the 50th anniversary of the Grateful Dead\u2019s landmark album Terrapin Station, presenting the album in its entirety. Building on Don\u2019s long musical association with Bobby Weir, the Ensemble brings its own musical personality to the Dead\u2019s music, offering a fresh interpretation through its distinctive blend of steamy jazz, juke-joint blues, and loose-limbed funk. The concert will also feature music from the band\u2019s debut album, Groove in the Face of Adversity, which channels the soul of the Motor City through a sound both timeless and deeply personal.",
+      "url": "https://theark.org/event/don-was-and-the-pan-detroit-ensemble-270121/",
+      "source": "ark",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:34.785072+00:00",
+      "location_city": "Ann Arbor",
+      "location_status": "resolved"
+    },
+    {
+      "id": "michigan_theater-2027-01-21-nirvanna-the-band-the-show-season-2-episode-1-4-90021433d00b689a",
+      "title": "Nirvanna The Band The Show: Season 2 Episode 1 - 4",
+      "date": "2027-01-21",
+      "time": "8:00pm",
+      "venue": "Michigan Theater",
+      "address": "",
+      "category": "arts_culture",
+      "tags": [
+        "film"
+      ],
+      "description": "",
+      "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046216~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+      "source": "michigan_theater",
+      "also_listed_at": [],
+      "image_url": "https://prod3.agileticketing.net/images/user/mt_3768/ntbts-s2-1-4%201080x450_thumb.jpg",
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T13:20:35.674832+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-21-the-pherotones-a72c17fcd8a0f984",
+      "title": "The Pherotones.",
+      "date": "2027-01-21",
+      "time": "9:00 PM",
+      "venue": "Last Word",
+      "address": "301 W. Huron, Ann Arbor",
+      "category": "community",
+      "tags": [
+        "nightspot"
+      ],
+      "description": "A wide range of jazz and jazzed-up popular music, from the 1920s to the present, by this all-star local quintet. With trumpeter Ross Huff, pianist Giancarlo Aversa, bassist Brennan Andes, violinist Jordan Adema, and drummer Wes Fritzemeier.",
+      "url": "https://annarborobserver.com/event/the-pherotones-10/2027-01-21/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.942233+00:00",
+      "location_city": "",
+      "location_status": "needs_review"
+    },
+    {
+      "id": "observer-2027-01-21-open-mic-3fe6dbcb34e0569e",
+      "title": "Open Mic.",
+      "date": "2027-01-21",
+      "time": "9:00 PM",
+      "venue": "Tap Room",
+      "address": "201 W. Michigan, Ypsilanti, Ypsilanti",
+      "category": "community",
+      "tags": [
+        "nightspot"
+      ],
+      "description": "All musicians invited. Hosted by singer-guitarist Brian Brickley.",
+      "url": "https://annarborobserver.com/event/open-mic-20/2027-01-21/",
+      "source": "observer",
+      "also_listed_at": [],
+      "image_url": null,
+      "possible_duplicate": false,
+      "scraped_at": "2026-12-22T14:00:48.942395+00:00",
       "location_city": "",
       "location_status": "needs_review"
     }

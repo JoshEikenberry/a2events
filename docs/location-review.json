@@ -1,272 +1,6 @@
 {
-  "count": 217,
+  "count": 209,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-u-m-womens-basketball-d2fc897681c64869",
-          "title": "U-M Women’s Basketball",
-          "date": "2026-12-21",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/u-m-womens-basketball-2-2/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-21-recycling-a-week-b1019069d49048ea",
-          "title": "Recycling \"A\" Week",
-          "date": "2026-12-21",
-          "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4341&month=12&year=2026&day=21&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-introductory-woodcarving-evergreen-trees-ann-arbor-district-library-4cc2ef5667080fce",
-          "title": "“Introductory Woodcarving: Evergreen Trees”: Ann Arbor District Library",
-          "date": "2026-12-21",
-          "time": "5:30 PM",
-          "url": "https://annarborobserver.com/event/introductory-woodcarving-evergreen-trees-ann-arbor-district-library/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-drop-in-knitting-spun-d9c24c047d9e53bd",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-fiber-arts-drop-in-dzanc-house-67e438e699e7008a",
-          "title": "Fiber Arts Drop-in: Dzanc House",
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/fiber-arts-drop-in-dzanc-house-5/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-group-runs-ann-arbor-running-company-db3f24bccf94b849",
-          "title": "Group Runs: Ann Arbor Running Company",
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-handmade-felt-food-eggplant-ann-arbor-district-library-4c5632a3c5e8f12c",
-          "title": "“Handmade Felt Food: Eggplant”: Ann Arbor District Library",
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/handmade-felt-food-eggplant-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-winter-solstice-night-hike-washtenaw-county-parks-recreation-commission-a57f0671c75cfe84",
-          "title": "“Winter Solstice Night Hike”: Washtenaw County Parks & Recreation Commission",
-          "date": "2026-12-21",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/winter-solstice-night-hike-washtenaw-county-parks-recreation-commission/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-emu-mens-basketball-vs-grace-christian-89f45fb27d972301",
-          "title": "EMU Men’s Basketball vs. Grace Christian",
-          "date": "2026-12-21",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/emu-mens-basketball-vs-grace-christian/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-emu-mens-basketball-vs-grace-christian-university-9759cda926e4bb01",
-          "title": "EMU Men’s Basketball vs Grace Christian University",
-          "date": "2026-12-21",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/emu-mens-basketball-vs-grace-christian-university/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-winter-solstice-sing-along-first-unitarian-universalist-church-9e2b5bb077843913",
-          "title": "“Winter Solstice Sing-Along”: First Unitarian Universalist Church",
-          "date": "2026-12-21",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/winter-solstice-sing-along-first-unitarian-universalist-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-tartan-and-thistle-scottish-country-dancers-96d300a2fc611ff8",
-          "title": "Tartan and Thistle Scottish Country Dancers",
-          "date": "2026-12-21",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/tartan-and-thistle-scottish-country-dancers-13/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-comedy-show-the-blind-pig-d29a27f4e63d9a84",
-          "title": "Comedy Show: The Blind Pig",
-          "date": "2026-12-21",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/comedy-show-the-blind-pig-12/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-weekly-rehearsal-washtenaw-womens-community-chorus-6d8a00b596d9197c",
-          "title": "Weekly Rehearsal: Washtenaw Women’s Community Chorus",
-          "date": "2026-12-21",
-          "time": "9:30 AM",
-          "url": "https://annarborobserver.com/event/weekly-rehearsal-washtenaw-womens-community-chorus-4/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -1834,11 +1568,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-b0deb6125843cb2a",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-afbdc6941b6a17c0",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=21&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=22&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2575,6 +2309,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-01-new-years-day-auction-schmidts-antiques-222486130a6fc0a0",
+          "title": "New Year’s Day Auction: Schmidt’s Antiques",
+          "date": "2027-01-01",
+          "time": "11:00 AM",
+          "url": "https://annarborobserver.com/event/new-years-day-auction-schmidts-antiques/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "eventbrite-2027-01-01-argentine-tango-practica-first-fridays-of-the-month-3337-ann-arbor-saline-f11a4f32ea1cb4cb",
           "title": "Argentine Tango practica: First Fridays of the month @3337 Ann Arbor-Saline",
           "date": "2027-01-01",
@@ -2675,6 +2428,25 @@
           "date": "2027-01-02",
           "time": "3:00 PM",
           "url": "https://annarborobserver.com/event/grumpelstiltskin-theatre-nova/2027-01-02/1/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-02-movie-night-at-the-barn-900852df4b6a0417",
+          "title": "Movie Night at the Barn",
+          "date": "2027-01-02",
+          "time": "5:30 PM",
+          "url": "https://annarborobserver.com/event/movie-night-at-the-barn/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3213,6 +2985,101 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-20-emu-womens-basketball-vs-bowling-green-3c0dec94a8fb9f8e",
+          "title": "EMU Women’s Basketball vs. Bowling Green",
+          "date": "2027-01-20",
+          "time": "6:30 PM",
+          "url": "https://annarborobserver.com/event/emu-womens-basketball-vs-bowling-green/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-20-information-meeting-e8484d15d5b563c9",
+          "title": "Information Meeting",
+          "date": "2027-01-20",
+          "time": "6:30 PM",
+          "url": "https://annarborobserver.com/event/information-meeting-2/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-20-volunteer-event-woody-invasive-species-removal-6e0bdef7feebb4e4",
+          "title": "Volunteer Event – Woody Invasive Species Removal",
+          "date": "2027-01-20",
+          "time": "9:00 AM",
+          "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-11/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-21-group-runs-ann-arbor-running-company-be083fe7bfd4da56",
+          "title": "Group Runs: Ann Arbor Running Company",
+          "date": "2027-01-21",
+          "time": "6:00 PM",
+          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2027-01-21/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-21-reception-vibrant-faces-serene-spaces-a-global-journey-fran-lewy-berg-photo-exhibit-868efef2ddcd241b",
+          "title": "Reception: “Vibrant Faces, Serene Spaces: A Global Journey” Fran Lewy Berg Photo Exhibit",
+          "date": "2027-01-21",
+          "time": "6:00 PM",
+          "url": "https://annarborobserver.com/event/reception-vibrant-faces-serene-spaces-a-global-journey-fran-lewy-berg-photo-exhibit/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Ann Arbor",
       "address": "Ann Arbor",
       "location_city": "",
@@ -3597,25 +3464,6 @@
       ]
     },
     {
-      "venue": "Ark",
-      "address": "316 S. Main, Ann Arbor",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-21-the-terry-farmer-band-bcfbd50f79c54d13",
-          "title": "The Terry Farmer Band.",
-          "date": "2026-12-21",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/the-terry-farmer-band/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Blind Pig",
       "address": "208 S. First St., Ann Arbor",
       "location_city": "",
@@ -3677,7 +3525,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 18,
+      "count": 19,
       "events": [
         {
           "id": "blue_llama-2026-12-23-noah-hogan-quartet-451b5fcd0bb4a9c4",
@@ -3846,6 +3694,15 @@
           "url": "https://bluellamaclub.com/event/aris-chalin-piano-duo-jan-2/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-21-wemu-third-thursday-kenji-lee-quartet-a34e779c25b26888",
+          "title": "WEMU Third Thursday: Kenji Lee Quartet",
+          "date": "2027-01-21",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/kenji-lee-quartet-jan/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -3922,11 +3779,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-21-morning-movement-815145f1c4e74232",
+          "id": "sun_times_news-2026-12-25-morning-movement-7c065b11290c27b1",
           "title": "Morning Movement",
-          "date": "2026-12-21",
+          "date": "2026-12-25",
           "time": "07:00",
-          "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-21/",
+          "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-25/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -3961,31 +3818,12 @@
       ]
     },
     {
-      "venue": "City Hall",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-21-parks-arts-commission-meeting-44ad5e3315724b2c",
-          "title": "Parks & Arts Commission Meeting",
-          "date": "2026-12-21",
-          "time": "6:30 PM - 8:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4276&month=12&year=2026&day=21&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Detroit Street Filling Station / North Star Lounge",
       "address": "",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 22,
       "events": [
         {
           "id": "detroit_street_filling-2026-12-26-dirk-kroll-band-27710bc5fa99387d",
@@ -4168,6 +4006,24 @@
           "url": "https://www.nstarlounge.com/events/earthwork1-20",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-21-happy-hour-hannah-boike-53a5358e6b6e244a",
+          "title": "Happy Hour: Hannah Boike",
+          "date": "2027-01-21",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhhannahboike1-21",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-21-lgbtq-night-drag-bingo-3c782b944fe025a3",
+          "title": "LGBTQ Night: Drag Bingo",
+          "date": "2027-01-21",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/dragbingo1-21",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -4224,7 +4080,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 19,
+      "count": 21,
       "events": [
         {
           "id": "observer-2026-12-22-jake-reichbart-c9beb2ea9ea32a23",
@@ -4396,6 +4252,24 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-19/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-20-jake-reichbart-17547057209b57ec",
+          "title": "Jake Reichbart.",
+          "date": "2027-01-20",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-20/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-21-jake-reichbart-f6498db3baa90da5",
+          "title": "Jake Reichbart.",
+          "date": "2027-01-21",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-21/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -4495,6 +4369,25 @@
       ]
     },
     {
+      "venue": "Jolly Pumpkin Artisan Ales & Kitchen",
+      "address": "2319 Bishop Circle E, Dexter, M, United States",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2026-12-29-washtenaw-meats-monthly-community-dinner-7669050b1d38ce4c",
+          "title": "Washtenaw Meats monthly community dinner",
+          "date": "2026-12-29",
+          "time": "18:00",
+          "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2026-12-29/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Kerrytown Concert House",
       "address": "415 N Fourth Ave, Ann Arbor, M, United States",
       "location_city": "",
@@ -4566,17 +4459,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-21-city-council-7aad12210a37fdee",
-          "title": "City Council",
-          "date": "2026-12-21",
-          "time": "7:00 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431787",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-22-independent-community-police-oversight-commission-29cb90af27538f63",
           "title": "Independent Community Police Oversight Commission",
@@ -4603,7 +4487,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "observer-2026-12-31-the-pherotones-3e53cfe7b31fbeb2",
@@ -4629,6 +4513,15 @@
           "date": "2027-01-14",
           "time": "9:00 PM",
           "url": "https://annarborobserver.com/event/the-pherotones-10/2027-01-14/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-21-the-pherotones-a72c17fcd8a0f984",
+          "title": "The Pherotones.",
+          "date": "2027-01-21",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/the-pherotones-10/2027-01-21/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -4697,7 +4590,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 28,
+      "count": 30,
       "events": [
         {
           "id": "michigan_theater-2026-12-22-ink-09a0fb12b03bbfc8",
@@ -4813,6 +4706,15 @@
           "date": "2027-01-15",
           "time": "10:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053035~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-15-jane-elliot-against-the-world-6b0ac2979b28704e",
+          "title": "Jane Elliot Against The World",
+          "date": "2027-01-15",
+          "time": "12:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054723~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -4950,6 +4852,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051563~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-21-nirvanna-the-band-the-show-season-2-episode-1-4-90021433d00b689a",
+          "title": "Nirvanna The Band The Show: Season 2 Episode 1 - 4",
+          "date": "2027-01-21",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046216~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -4984,20 +4895,29 @@
       ]
     },
     {
-      "venue": "Parkridge Community Center",
-      "address": "",
+      "venue": "Pension Office, 532 S. Maple",
+      "address": "532 S. Maple",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 2,
       "events": [
         {
-          "id": "ypsilanti-2026-12-21-beyond-the-bell-a6bf6531c2268abf",
-          "title": "Beyond the Bell",
-          "date": "2026-12-21",
-          "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4883&month=12&year=2026&day=21&calType=0",
-          "source": "ypsilanti",
+          "id": "city_ann_arbor-2027-01-21-employees39-retirement-system-board-of-trustees-cfd250664a4efa4c",
+          "title": "Employees&#39; Retirement System Board of Trustees",
+          "date": "2027-01-21",
+          "time": "8:30 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214118325",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-21-retiree-health-care-benefit-plan-amp-trust-board-of-trustees-veba-c3d480c1d33c53cb",
+          "title": "Retiree Health Care Benefit Plan &amp; Trust Board of Trustees (VEBA)",
+          "date": "2027-01-21",
+          "time": "8:30 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214118337",
+          "source": "city_ann_arbor",
           "also_listed_at": []
         }
       ]
@@ -5046,7 +4966,7 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 10,
+      "count": 11,
       "events": [
         {
           "id": "riverside-2026-12-22-shape-note-singing-ypsilanti-3cefc86ed452969d",
@@ -5135,6 +5055,15 @@
           "date": "2027-01-15",
           "time": "8:00 PM",
           "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-15/",
+          "source": "riverside",
+          "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-21-rentalsriverside-violin-bootcamp-with-lea-detlefs-0f29a0c78365ef7d",
+          "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+          "date": "2027-01-21",
+          "time": "6:00 PM",
+          "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-21/",
           "source": "riverside",
           "also_listed_at": []
         }
@@ -5420,7 +5349,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 4,
       "events": [
         {
           "id": "observer-2026-12-31-open-mic-052690a7191c50f7",
@@ -5448,6 +5377,15 @@
           "url": "https://annarborobserver.com/event/open-mic-20/2027-01-14/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-21-open-mic-3fe6dbcb34e0569e",
+          "title": "Open Mic.",
+          "date": "2027-01-21",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/open-mic-20/2027-01-21/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -5457,7 +5395,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 3,
       "events": [
         {
           "id": "sun_times_news-2026-12-22-sensory-friendly-performance-holiday-inn-09596c21f2fb677a",
@@ -5476,6 +5414,15 @@
           "date": "2026-12-23",
           "time": "14:00",
           "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn/2026-12-23/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-26-irving-berlins-holiday-inn-577c89f329b4bb08",
+          "title": "Irving Berlin’s HOLIDAY INN",
+          "date": "2026-12-26",
+          "time": "19:00",
+          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-26/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -5692,17 +5639,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 16,
+      "count": 15,
       "events": [
-        {
-          "id": "observer-2026-12-21-paul-keller-orchestra-b0defdb67d463a95",
-          "title": "Paul Keller Orchestra.",
-          "date": "2026-12-21",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/paul-keller-orchestra/2026-12-21/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-22-easy-street-jazz-band-205caac32394340f",
           "title": "Easy Street Jazz Band.",
