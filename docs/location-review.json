@@ -1,215 +1,6 @@
 {
-  "count": 204,
+  "count": 203,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-investigate-labs-u-m-museum-of-natural-history-7ad15b8967d4b825",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-12-23",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-30/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-the-guild-of-artists-artisans-holiday-artist-market-23e04e4bd9bc7e63",
-          "title": "The Guild of Artists & Artisans Holiday Artist Market",
-          "date": "2026-12-23",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/the-guild-of-artists-artisans-holiday-artist-market/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-chime-concert-kerrytown-market-shops-dfbdb854f815612f",
-          "title": "Chime Concert: Kerrytown Market & Shops",
-          "date": "2026-12-23",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/chime-concert-kerrytown-market-shops-31/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-12-23-argentine-tango-the-grange-3337-ann-arbor-saline-rd-ann-arbor-mi-4654e95ad12d0890",
-          "title": "Argentine Tango @the Grange 3337 Ann Arbor Saline Rd.  Ann Arbor, Mi",
-          "date": "2026-12-23",
-          "time": "14:00",
-          "url": "https://www.eventbrite.com/e/argentine-tango-the-grange-3337-ann-arbor-saline-rd-ann-arbor-mi-tickets-1715975592189",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-irving-berlins-holiday-inn-the-encore-musical-theatre-company-3039f7ae84365808",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-12-23",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-board-game-night-argus-farm-stop-0efa1161ca8e706b",
-          "title": "Board Game Night: Argus Farm Stop",
-          "date": "2026-12-23",
-          "time": "4:00 PM",
-          "url": "https://annarborobserver.com/event/board-game-night-argus-farm-stop-5/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-board-game-night-bløm-mead-cider-d19ff9b3e15fa002",
-          "title": "Board Game Night: Bløm Mead + Cider",
-          "date": "2026-12-23",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/board-game-night-blom-mead-cider-13/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-magic-the-gathering-sylvan-factory-a00b8d610b064464",
-          "title": "Magic: The Gathering: Sylvan Factory",
-          "date": "2026-12-23",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/magic-the-gathering-sylvan-factory-2/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-drop-in-knitting-spun-b4d5ee3c76707283",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-23",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-figure-drawing-dzanc-house-3965f9cabffe7ff0",
-          "title": "Figure Drawing: Dzanc House",
-          "date": "2026-12-23",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/figure-drawing-dzanc-house-4/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-23-ann-arbor-group-runs-fleet-feet-18792c32c1a579de",
-          "title": "Ann Arbor Group Runs: Fleet Feet",
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ann-arbor-group-runs-fleet-feet-30/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -1264,11 +1055,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-7473bb229500b36f",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-db682c2422ab43cf",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=23&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=24&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2043,11 +1834,11 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2027-01-01-day-one-elemental-ecstatic-dance-60ef3dd1f9b28349",
-          "title": "“Day One”: Elemental Ecstatic Dance",
+          "id": "observer-2027-01-01-new-years-day-event-zen-buddhist-temple-004516ee2a8a7460",
+          "title": "New Year’s Day Event: Zen Buddhist Temple",
           "date": "2027-01-01",
           "time": "11:30 AM",
-          "url": "https://annarborobserver.com/event/day-one-elemental-ecstatic-dance/",
+          "url": "https://annarborobserver.com/event/new-years-day-event-zen-buddhist-temple/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -2062,11 +1853,11 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2027-01-01-new-years-day-event-zen-buddhist-temple-004516ee2a8a7460",
-          "title": "New Year’s Day Event: Zen Buddhist Temple",
+          "id": "observer-2027-01-01-sold-out-day-one-elemental-ecstatic-dance-9b7324d76e802473",
+          "title": "SOLD OUT: “Day One”: Elemental Ecstatic Dance",
           "date": "2027-01-01",
           "time": "11:30 AM",
-          "url": "https://annarborobserver.com/event/new-years-day-event-zen-buddhist-temple/",
+          "url": "https://annarborobserver.com/event/day-one-elemental-ecstatic-dance/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -2442,6 +2233,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-06-not-meeting-wednesday-night-swing-swing-ann-arbor-9b0a28456ebac099",
+          "title": "Not Meeting: “Wednesday Night Swing”: Swing Ann Arbor",
+          "date": "2027-01-06",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/not-today-wednesday-night-swing-swing-ann-arbor/2027-01-06/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-06-volunteer-event-woody-invasive-species-removal-c236466c6ebf486a",
           "title": "Volunteer Event – Woody Invasive Species Removal",
           "date": "2027-01-06",
@@ -2708,6 +2518,25 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-13-not-meeting-wednesday-night-swing-swing-ann-arbor-26c7c84bb832dbfe",
+          "title": "Not Meeting: “Wednesday Night Swing”: Swing Ann Arbor",
+          "date": "2027-01-13",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/not-today-wednesday-night-swing-swing-ann-arbor/2027-01-13/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-13-volunteer-event-woody-invasive-species-removal-1d90ab6e9ddc58fb",
           "title": "Volunteer Event – Woody Invasive Species Removal",
           "date": "2027-01-13",
@@ -2917,11 +2746,49 @@
       "count": 1,
       "events": [
         {
+          "id": "observer-2027-01-20-wednesday-night-swing-swing-ann-arbor-4b0241f7d600da9b",
+          "title": "“Wednesday Night Swing”: Swing Ann Arbor",
+          "date": "2027-01-20",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/wednesday-night-swing-swing-ann-arbor-14/2027-01-20/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-20-volunteer-event-woody-invasive-species-removal-6e0bdef7feebb4e4",
           "title": "Volunteer Event – Woody Invasive Species Removal",
           "date": "2027-01-20",
           "time": "9:00 AM",
           "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-11/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-21-not-meeting-ikebana-international-89064d120d1dfcbb",
+          "title": "Not Meeting: Ikebana International",
+          "date": "2027-01-21",
+          "time": "1:00 PM",
+          "url": "https://annarborobserver.com/event/not-meeting-ikebana-international/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -2966,31 +2833,89 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-23-emu-womens-basketball-vs-akron-b5588e396d31856c",
+          "title": "EMU Women’s Basketball vs. Akron",
+          "date": "2027-01-23",
+          "time": "1:00 PM",
+          "url": "https://annarborobserver.com/event/emu-womens-basketball-vs-akron/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-23-rain-garden-crochet-clatch-d680e5fa7a426bcf",
+          "title": "Rain Garden Crochet Clatch",
+          "date": "2027-01-23",
+          "time": "1:00 PM",
+          "url": "https://annarborobserver.com/event/rain-garden-crochet-clatch/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-23-emu-mens-basketball-vs-ball-state-e751f0b14692ab82",
+          "title": "EMU Men’s Basketball vs. Ball State",
+          "date": "2027-01-23",
+          "time": "3:30 PM",
+          "url": "https://annarborobserver.com/event/emu-mens-basketball-vs-ball-state/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-23-set-to-spiral-album-release-party-for-place-unknown-534fe484be9b5b0e",
+          "title": "Set to Spiral Album Release Party for Place Unknown",
+          "date": "2027-01-23",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/set-to-spiral-album-release-party-for-place-unknown/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Ann Arbor",
       "address": "Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 27,
+      "count": 25,
       "events": [
-        {
-          "id": "eventbrite-2026-12-23-ann-arbor-sip-chat-8a83ab86a8085610",
-          "title": "Ann Arbor Sip & Chat",
-          "date": "2026-12-23",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-sip-chat-tickets-2004297721439",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-23-galen-bundy-jonathan-hammonds-present-a-very-krampus-christmas-special-eb604fad8e1f949f",
-          "title": "Galen Bundy & Jonathan Hammonds present A Very Krampus Christmas Special",
-          "date": "2026-12-23",
-          "time": "20:00",
-          "url": "https://www.eventbrite.com/e/galen-bundy-jonathan-hammonds-present-a-very-krampus-christmas-special-tickets-2005641130612",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-24-ricewood-holiday-brisket-2026-0cbe49064e464a60",
           "title": "Ricewood Holiday Brisket 2026",
@@ -3224,17 +3149,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-23-ann-arbor-farmers-market-wednesday-market-d82d6e069e936df2",
-          "title": "Ann Arbor Farmers Market Wednesday Market",
-          "date": "2026-12-23",
-          "time": "7:00 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D194454772",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2026-12-26-ann-arbor-farmers-market-saturday-market-regular-hours-540f81cfcf4ef7c0",
           "title": "Ann Arbor Farmers Market Saturday Market Regular Hours",
@@ -3252,17 +3168,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "observer-2026-12-23-krampus-christmas-0f02840567d0d884",
-          "title": "“Krampus Christmas.”",
-          "date": "2026-12-23",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/krampus-christmas/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-27-jazz-jam-session-eb05cd8a2c618296",
           "title": "Jazz Jam Session.",
@@ -3316,7 +3223,7 @@
       "location_city": "Ann Arbor",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "id": "eastern_michigan-2027-01-09-emu-womens-track-field-at-wolverine-invitational-f595de87e25346cb",
@@ -3327,6 +3234,17 @@
           "source": "eastern_michigan",
           "also_listed_at": [
             "https://today.emich.edu/calendar/17907"
+          ]
+        },
+        {
+          "id": "eastern_michigan-2027-01-23-emu-womens-track-field-at-simmons-harvey-invitational-f26f0790c95dd627",
+          "title": "EMU Women's Track & Field at Simmons-Harvey Invitational",
+          "date": "2027-01-23",
+          "time": "10:30 am",
+          "url": "https://today.emich.edu/calendar/17910",
+          "source": "eastern_michigan",
+          "also_listed_at": [
+            "https://today.emich.edu/calendar/17911"
           ]
         }
       ]
@@ -3395,17 +3313,6 @@
       "reason": "incomplete_address",
       "count": 20,
       "events": [
-        {
-          "id": "blue_llama-2026-12-23-noah-hogan-quartet-451b5fcd0bb4a9c4",
-          "title": "Noah Hogan Quartet",
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "url": "https://bluellamaclub.com/event/noah-hogan-quartet/",
-          "source": "blue_llama",
-          "also_listed_at": [
-            "https://annarborobserver.com/event/noah-hogan-quartet-2/"
-          ]
-        },
         {
           "id": "blue_llama-2026-12-26-sean-dobbins-soulful-holidays-e1e2d1a7e3e344cb",
           "title": "Sean Dobbins Soulful Holidays",
@@ -3580,6 +3487,15 @@
           "url": "https://bluellamaclub.com/event/alyssa-allgood-kzoo-jazz-project/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-23-russ-macklem-detroit-quintet-bbdf50fdf349c29f",
+          "title": "Russ Macklem Detroit Quintet",
+          "date": "2027-01-23",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/russ-macklem-detroit-quintet-5/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -3700,7 +3616,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 24,
+      "count": 25,
       "events": [
         {
           "id": "detroit_street_filling-2026-12-26-dirk-kroll-band-27710bc5fa99387d",
@@ -3919,6 +3835,15 @@
           "url": "https://www.nstarlounge.com/events/bluegrass1-22-27",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-23-shadows-light-the-music-of-joni-mitchell-d6fb44a7f99ae079",
+          "title": "Shadows & Light: The Music of Joni Mitchell",
+          "date": "2027-01-23",
+          "time": "6:30 PM",
+          "url": "https://www.nstarlounge.com/events/shadowsandlight1-23",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -3977,15 +3902,6 @@
       "reason": "incomplete_address",
       "count": 21,
       "events": [
-        {
-          "id": "observer-2026-12-23-jake-reichbart-14d781da36f0d1c0",
-          "title": "Jake Reichbart.",
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-23/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-26-rick-burgess-trio-68ba2b064fc90cb7",
           "title": "Rick Burgess Trio.",
@@ -4165,6 +4081,15 @@
           "url": "https://annarborobserver.com/event/rick-burgess-trio/2027-01-22/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-23-rick-burgess-trio-4d7a0b9000d8cb81",
+          "title": "Rick Burgess Trio.",
+          "date": "2027-01-23",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/rick-burgess-trio/2027-01-23/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -4240,6 +4165,25 @@
           "time": "3:00 PM",
           "url": "https://annarborobserver.com/event/irish-ish-6/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "Hudson Mills Metropark",
+      "address": "8801 North Territorial Road, Dexter, United States",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "sun_times_news-2027-01-23-wild-for-woodpeckers-in-winter-e139bb57c01ed6e7",
+          "title": "Wild for Woodpeckers in Winter",
+          "date": "2027-01-23",
+          "time": "10:00",
+          "url": "https://thesuntimesnews.com/event/wild-for-woodpeckers-in-winter/",
+          "source": "sun_times_news",
           "also_listed_at": []
         }
       ]
@@ -4368,6 +4312,34 @@
       ]
     },
     {
+      "venue": "Las Vegas, Nev.",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 2,
+      "events": [
+        {
+          "id": "eastern_michigan-2027-01-23-emu-flag-football-vs-nebraska-95cc1647058b8d06",
+          "title": "EMU Flag Football vs Nebraska",
+          "date": "2027-01-23",
+          "time": "12:00 pm",
+          "url": "https://today.emich.edu/calendar/17869",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        },
+        {
+          "id": "eastern_michigan-2027-01-23-emu-flag-football-vs-ut-arlington-d92a9872bbf735ed",
+          "title": "EMU Flag Football vs UT Arlington",
+          "date": "2027-01-23",
+          "time": "1:00 pm",
+          "url": "https://today.emich.edu/calendar/17870",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Last Word",
       "address": "301 W. Huron, Ann Arbor",
       "location_city": "",
@@ -4476,26 +4448,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 46,
+      "count": 62,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-23-you-can-see-everything-bb9417d1d5fb6241",
-          "title": "You Can See Everything",
-          "date": "2026-12-23",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053637~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-23-ink-db10baa4dcb11e92",
-          "title": "Ink",
-          "date": "2026-12-23",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053807~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-25-you-can-see-everything-c710da14031ff8f1",
           "title": "You Can See Everything",
@@ -4673,6 +4627,159 @@
           "date": "2026-12-31",
           "time": "6:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055241~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-minotaur-feca4084c01cd608",
+          "title": "Minotaur",
+          "date": "2027-01-01",
+          "time": "3:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055624~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-nuisance-bear-b8622f0d73d6fcfc",
+          "title": "Nuisance Bear",
+          "date": "2027-01-01",
+          "time": "3:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055632~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-minotaur-c9a582943a215ed3",
+          "title": "Minotaur",
+          "date": "2027-01-01",
+          "time": "6:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055625~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-nuisance-bear-dc16ff8388371acb",
+          "title": "Nuisance Bear",
+          "date": "2027-01-01",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055633~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-minotaur-c430f22ea4e46fb5",
+          "title": "Minotaur",
+          "date": "2027-01-01",
+          "time": "8:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055626~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-nuisance-bear-0bc19267f142d691",
+          "title": "Nuisance Bear",
+          "date": "2027-01-01",
+          "time": "9:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055634~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-minotaur-c8271f91656550d5",
+          "title": "Minotaur",
+          "date": "2027-01-02",
+          "time": "1:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055627~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-nuisance-bear-3adfd7b8c18db92c",
+          "title": "Nuisance Bear",
+          "date": "2027-01-02",
+          "time": "1:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055635~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-minotaur-c89d74f5526a9e16",
+          "title": "Minotaur",
+          "date": "2027-01-02",
+          "time": "4:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055628~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-nuisance-bear-d06886709d4bc902",
+          "title": "Nuisance Bear",
+          "date": "2027-01-02",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055636~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-nuisance-bear-0f65f5e1737022f1",
+          "title": "Nuisance Bear",
+          "date": "2027-01-02",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055637~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-minotaur-27b668291d0fb5b6",
+          "title": "Minotaur",
+          "date": "2027-01-03",
+          "time": "1:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055629~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-nuisance-bear-4e352e2a908d4a0c",
+          "title": "Nuisance Bear",
+          "date": "2027-01-03",
+          "time": "1:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055638~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-minotaur-11971f31f34a65fd",
+          "title": "Minotaur",
+          "date": "2027-01-03",
+          "time": "4:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055630~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-nuisance-bear-0afe734bf647ed0f",
+          "title": "Nuisance Bear",
+          "date": "2027-01-03",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055639~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-minotaur-ad2ed17ee4d33b29",
+          "title": "Minotaur",
+          "date": "2027-01-03",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055631~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-nuisance-bear-0b07cf4994cedfa7",
+          "title": "Nuisance Bear",
+          "date": "2027-01-03",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055640~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -4891,6 +4998,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046216~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-23-arab-xpressions-2027-جذورنا-our-roots-b5f1dd18225beb99",
+          "title": "Arab Xpressions 2027: جذورنا (Our Roots)",
+          "date": "2027-01-23",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046380~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -4900,19 +5016,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "observer-2026-12-23-a-very-gingersmack-christmas-223cdce486e05bfc",
-          "title": "“A Very Gingersmack Christmas.”",
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/a-very-gingersmack-christmas/",
-          "source": "observer",
-          "also_listed_at": [
-            "https://www.nstarlounge.com/events/gingersmack12-23"
-          ]
-        },
         {
           "id": "observer-2026-12-26-isaac-roughton-7f26608a7a99d20e",
           "title": "Isaac Roughton.",
@@ -5171,44 +5276,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 66,
+      "count": 63,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-23-behemoth-8ae61220b382bb46",
-          "title": "Behemoth!",
-          "date": "2026-12-23",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053863~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-23-avengers-doomsday-2e38e0a28db29649",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-23",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053818~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-23-dune-part-three-626f909e60cc90b0",
-          "title": "Dune: Part Three",
-          "date": "2026-12-23",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053839~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-23-club-kid-9fe436f50d9a5816",
-          "title": "Club Kid",
-          "date": "2026-12-23",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053870~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-24-avengers-doomsday-f3632b3d0f37b95b",
           "title": "Avengers: Doomsday",
@@ -5766,6 +5835,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054363~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-23-the-assassins-17ede1fe43c21d5a",
+          "title": "The Assassin(s)",
+          "date": "2027-01-23",
+          "time": "1:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054373~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -5824,20 +5902,20 @@
       "count": 2,
       "events": [
         {
-          "id": "sun_times_news-2026-12-23-irving-berlins-holiday-inn-f98109031af439b2",
-          "title": "Irving Berlin’s HOLIDAY INN",
-          "date": "2026-12-23",
-          "time": "14:00",
-          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn/2026-12-23/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        },
-        {
           "id": "sun_times_news-2026-12-26-irving-berlins-holiday-inn-577c89f329b4bb08",
           "title": "Irving Berlin’s HOLIDAY INN",
           "date": "2026-12-26",
           "time": "19:00",
           "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2026-12-26/",
+          "source": "sun_times_news",
+          "also_listed_at": []
+        },
+        {
+          "id": "sun_times_news-2026-12-30-irving-berlins-holiday-inn-a11474a1d95b03c9",
+          "title": "Irving Berlin’s HOLIDAY INN",
+          "date": "2026-12-30",
+          "time": "14:00",
+          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn/2026-12-30/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -5914,17 +5992,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-23-runnin-on-blues-ec71b5055c0e2bcb",
-          "title": "Runnin’ on Blues.",
-          "date": "2026-12-23",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/runnin-on-blues-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-26-bekka-madeleine-7466cd6621c9109b",
           "title": "Bekka Madeleine.",
