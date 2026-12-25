@@ -1,253 +1,6 @@
 {
-  "count": 203,
+  "count": 191,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candelight-lessons-carols-first-presbyterian-church-f7bca3f8cbbc3629",
-          "title": "Candelight Lessons & Carols: First Presbyterian Church",
-          "date": "2026-12-24",
-          "time": "11:00 PM",
-          "url": "https://annarborobserver.com/event/candelight-lessons-carols-first-presbyterian-church/2026-12-24/3/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-christmas-eve-at-fbca2-the-nativity-service-f31e7d4bd67a1314",
-          "title": "Christmas Eve at FBCA2: The Nativity Service",
-          "date": "2026-12-24",
-          "time": "3:30 PM",
-          "url": "https://annarborobserver.com/event/christmas-eve-at-fbca2-the-nativity-service/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-living-nativity-first-congregational-church-b0c0b4b79273f66e",
-          "title": "Living Nativity: First Congregational Church",
-          "date": "2026-12-24",
-          "time": "4:00 PM",
-          "url": "https://annarborobserver.com/event/living-nativity-first-congregational-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candelight-lessons-carols-first-presbyterian-church-32d61e5aa25e4a24",
-          "title": "Candelight Lessons & Carols: First Presbyterian Church",
-          "date": "2026-12-24",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/candelight-lessons-carols-first-presbyterian-church/2026-12-24/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candlelight-carols-first-unitarian-universalist-congregation-1648e5f0d64d3d93",
-          "title": "Candlelight & Carols: First Unitarian Universalist Congregation",
-          "date": "2026-12-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/candlelight-carols-first-unitarian-universalist-congregation/2026-12-24/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candlelight-lessons-carols-northside-community-church-6b6ed3c0b1e558bf",
-          "title": "Candlelight Lessons & Carols: Northside Community Church",
-          "date": "2026-12-24",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/candlelight-lessons-carols-northside-community-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-lessons-carols-st-paul-lutheran-church-36a4b32fd85a9e03",
-          "title": "Lessons & Carols: St. Paul Lutheran Church",
-          "date": "2026-12-24",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/lessons-carols-st-paul-lutheran-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candlelight-carol-service-ann-arbor-baptist-church-3c15ad300d2c8418",
-          "title": "Candlelight Carol Service: Ann Arbor Baptist Church",
-          "date": "2026-12-24",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/candlelight-carol-service-ann-arbor-baptist-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-57th-festival-of-lessons-carols-first-baptist-church-of-ann-arbor-58b87a0b84925175",
-          "title": "57th Festival of Lessons & Carols: First Baptist Church of Ann Arbor",
-          "date": "2026-12-24",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/57th-festival-of-lessons-carols-first-baptist-church-of-ann-arbor/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candelight-lessons-carols-first-presbyterian-church-691d4b11e9acab55",
-          "title": "Candelight Lessons & Carols: First Presbyterian Church",
-          "date": "2026-12-24",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/candelight-lessons-carols-first-presbyterian-church/2026-12-24/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-candlelight-carols-first-unitarian-universalist-congregation-361279e32cac8d53",
-          "title": "Candlelight & Carols: First Unitarian Universalist Congregation",
-          "date": "2026-12-24",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/candlelight-carols-first-unitarian-universalist-congregation/2026-12-24/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-christmas-eve-music-st-andrews-episcopal-church-de8cbeda987c08e8",
-          "title": "Christmas Eve Music: St. Andrew’s Episcopal Church",
-          "date": "2026-12-24",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/christmas-eve-music-st-andrews-episcopal-church/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-24-lessons-carols-first-presbyterian-church-of-ypsilanti-12d977db104cd988",
-          "title": "Lessons & Carols: First Presbyterian Church of Ypsilanti",
-          "date": "2026-12-24",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/lessons-carols-first-presbyterian-church-of-ypsilanti/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -1055,11 +808,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-db682c2422ab43cf",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-fd226808f87c69ad",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=24&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=25&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2914,26 +2667,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 25,
+      "count": 23,
       "events": [
-        {
-          "id": "eventbrite-2026-12-24-ricewood-holiday-brisket-2026-0cbe49064e464a60",
-          "title": "Ricewood Holiday Brisket 2026",
-          "date": "2026-12-24",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/ricewood-holiday-brisket-2026-tickets-2006010444239",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-24-ann-arbor-michigan-empower-your-finances-dadfbcdf59e49795",
-          "title": "Ann Arbor, Michigan:  Empower Your Finances",
-          "date": "2026-12-24",
-          "time": "13:30",
-          "url": "https://www.eventbrite.com/e/ann-arbor-michigan-empower-your-finances-tickets-1987826570784",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-26-foodies-new-friends-ann-arbor-dinner-benefits-for-the-water-project-a20189d4223e0662",
           "title": "Foodies + New Friends: Ann Arbor | Dinner Benefits for The Water Project",
@@ -3168,7 +2903,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 6,
       "events": [
         {
           "id": "observer-2026-12-27-jazz-jam-session-eb05cd8a2c618296",
@@ -3212,6 +2947,15 @@
           "date": "2027-01-17",
           "time": "9:00 PM",
           "url": "https://annarborobserver.com/event/jazz-jam-session-10/2027-01-17/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-24-jazz-jam-session-7ebf92f3e240e64a",
+          "title": "Jazz Jam Session.",
+          "date": "2027-01-24",
+          "time": "9:00 PM",
+          "url": "https://annarborobserver.com/event/jazz-jam-session-10/2027-01-24/",
           "source": "observer",
           "also_listed_at": []
         }
@@ -3311,7 +3055,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 21,
       "events": [
         {
           "id": "blue_llama-2026-12-26-sean-dobbins-soulful-holidays-e1e2d1a7e3e344cb",
@@ -3496,6 +3240,15 @@
           "url": "https://bluellamaclub.com/event/russ-macklem-detroit-quintet-5/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-24-joaquin-moore-there-and-back-again-7d9a0389c9fb98c6",
+          "title": "Joaquin Moore: There and Back Again",
+          "date": "2027-01-24",
+          "time": "6:00 PM",
+          "url": "https://bluellamaclub.com/event/joaquin-moore-there-and-back-again-2/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -3505,17 +3258,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "eastern_michigan-2026-12-24-university-closed-winter-holiday-f7b1be2a418bd830",
-          "title": "University Closed: Winter Holiday",
-          "date": "2026-12-24",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/17166",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2026-12-28-university-closed-seasonal-day-cafb7f5ec4a1e08c",
           "title": "University Closed: Seasonal Day",
@@ -4113,6 +3857,25 @@
       ]
     },
     {
+      "venue": "Frog Island Park",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-41a0db107e63915b",
+          "title": "Recycling and Christmas Tree Drop-off",
+          "date": "2026-12-28",
+          "time": "12:00 PM - 6:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=25&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Grass Lake",
       "address": "Grass Lake",
       "location_city": "",
@@ -4317,7 +4080,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 4,
       "events": [
         {
           "id": "eastern_michigan-2027-01-23-emu-flag-football-vs-nebraska-95cc1647058b8d06",
@@ -4334,6 +4097,24 @@
           "date": "2027-01-23",
           "time": "1:00 pm",
           "url": "https://today.emich.edu/calendar/17870",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        },
+        {
+          "id": "eastern_michigan-2027-01-24-emu-flag-football-vs-cfp-flag-football-showcase-semifinal-a494413826d8d68e",
+          "title": "EMU Flag Football vs CFP Flag Football Showcase (Semifinal)",
+          "date": "2027-01-24",
+          "time": "12:00 pm",
+          "url": "https://today.emich.edu/calendar/17871",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        },
+        {
+          "id": "eastern_michigan-2027-01-24-emu-flag-football-vs-cfp-flag-football-showcase-final-3f73c72e604712b7",
+          "title": "EMU Flag Football vs CFP Flag Football Showcase (Final)",
+          "date": "2027-01-24",
+          "time": "3:00 pm",
+          "url": "https://today.emich.edu/calendar/18045",
           "source": "eastern_michigan",
           "also_listed_at": []
         }
@@ -5276,80 +5057,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 63,
+      "count": 55,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-24-avengers-doomsday-f3632b3d0f37b95b",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-24",
-          "time": "3:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053821~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-dune-part-three-b96c39749e9fab79",
-          "title": "Dune: Part Three",
-          "date": "2026-12-24",
-          "time": "3:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053840~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-elsinore-caf65609ca1590f3",
-          "title": "Elsinore",
-          "date": "2026-12-24",
-          "time": "3:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053856~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-wild-horse-nine-de77a1f279a86f46",
-          "title": "Wild Horse Nine",
-          "date": "2026-12-24",
-          "time": "3:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053847~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-club-kid-48b0b72d9ad2d89c",
-          "title": "Club Kid",
-          "date": "2026-12-24",
-          "time": "6:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053871~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-avengers-doomsday-1917b14b5f6a93a2",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-24",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053822~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-dune-part-three-811b9dda1277af07",
-          "title": "Dune: Part Three",
-          "date": "2026-12-24",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053841~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-24-behemoth-eb179cde7490a70e",
-          "title": "Behemoth!",
-          "date": "2026-12-24",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1053864~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-25-dune-part-three-253fc9995b33893e",
           "title": "Dune: Part Three",
@@ -6114,7 +5823,7 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 2,
       "events": [
         {
           "id": "eastern_michigan-2027-01-22-emu-tennis-vs-eastern-kentucky-21f1694bb9e9fa15",
@@ -6122,6 +5831,15 @@
           "date": "2027-01-22",
           "time": "1:00 pm",
           "url": "https://today.emich.edu/calendar/17645",
+          "source": "eastern_michigan",
+          "also_listed_at": []
+        },
+        {
+          "id": "eastern_michigan-2027-01-24-emu-tennis-vs-ferris-state-5f5920475fe0536f",
+          "title": "EMU Tennis vs Ferris State",
+          "date": "2027-01-24",
+          "time": "1:00 pm",
+          "url": "https://today.emich.edu/calendar/17649",
           "source": "eastern_michigan",
           "also_listed_at": []
         }
@@ -6133,7 +5851,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 14,
+      "count": 15,
       "events": [
         {
           "id": "observer-2026-12-26-lady-sunshine-the-x-band-836f93db38224025",
@@ -6258,6 +5976,15 @@
           "date": "2027-01-19",
           "time": "5:00 PM",
           "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2027-01-19/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-24-phil-ogilvies-rhythm-kings-05091fd624d02a9c",
+          "title": "Phil Ogilvie’s Rhythm Kings.",
+          "date": "2027-01-24",
+          "time": "5:00 PM",
+          "url": "https://annarborobserver.com/event/phil-ogilvies-rhythm-kings-9/2027-01-24/",
           "source": "observer",
           "also_listed_at": []
         }

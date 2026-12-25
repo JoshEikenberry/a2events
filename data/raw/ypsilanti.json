@@ -1,6 +1,6 @@
 [
   {
-    "id": "ypsilanti-2026-12-28-recycling-b-week-db682c2422ab43cf",
+    "id": "ypsilanti-2026-12-28-recycling-b-week-fd226808f87c69ad",
     "title": "Recycling \"B\" Week",
     "date": "2026-12-28",
     "time": "12:01 AM",
@@ -9,11 +9,28 @@
     "category": "ypsilanti",
     "tags": [],
     "description": "",
-    "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=24&calType=0",
+    "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=25&calType=0",
     "source": "ypsilanti",
     "also_listed_at": [],
     "image_url": null,
     "possible_duplicate": false,
-    "scraped_at": "2026-12-24T13:45:37.652992+00:00"
+    "scraped_at": "2026-12-25T13:37:01.610897+00:00"
+  },
+  {
+    "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-41a0db107e63915b",
+    "title": "Recycling and Christmas Tree Drop-off",
+    "date": "2026-12-28",
+    "time": "12:00 PM\u2009-\u20096:00 PM",
+    "venue": "Frog Island Park",
+    "address": "",
+    "category": "ypsilanti",
+    "tags": [],
+    "description": "",
+    "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=25&calType=0",
+    "source": "ypsilanti",
+    "also_listed_at": [],
+    "image_url": null,
+    "possible_duplicate": false,
+    "scraped_at": "2026-12-25T13:37:01.611201+00:00"
   }
 ]
