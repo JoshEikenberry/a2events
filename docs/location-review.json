@@ -1,25 +1,6 @@
 {
-  "count": 191,
+  "count": 192,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-25-friday-game-night-sweetwaters-ca27b8958535af50",
-          "title": "Friday Game Night: Sweetwaters",
-          "date": "2026-12-25",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/friday-game-night-sweetwaters/2026-12-25/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -808,11 +789,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-fd226808f87c69ad",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-02d372ae673fdd25",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=25&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=26&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2662,6 +2643,44 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-25-group-runs-ann-arbor-running-company-f4372f601fe22127",
+          "title": "Group Runs: Ann Arbor Running Company",
+          "date": "2027-01-25",
+          "time": "6:00 PM",
+          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2027-01-25/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-25-live-trivia-stubborn-brother-pizza-bar-1a5bf8a46f573548",
+          "title": "Live Trivia: Stubborn Brother Pizza Bar.",
+          "date": "2027-01-25",
+          "time": "6:30 PM",
+          "url": "https://annarborobserver.com/event/live-trivia-stubborn-brother-pizza-bar/2027-01-25/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Ann Arbor",
       "address": "Ann Arbor",
       "location_city": "",
@@ -3316,11 +3335,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-25-morning-movement-7c065b11290c27b1",
+          "id": "sun_times_news-2026-12-28-morning-movement-aa7e020b019cf117",
           "title": "Morning Movement",
-          "date": "2026-12-25",
+          "date": "2026-12-28",
           "time": "07:00",
-          "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-25/",
+          "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-28/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -3600,11 +3619,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-25-opening-of-the-dexter-area-museum-909d31232fe11f78",
+          "id": "sun_times_news-2026-12-26-opening-of-the-dexter-area-museum-830914c096abf76a",
           "title": "Opening Of The Dexter Area Museum",
-          "date": "2026-12-25",
+          "date": "2026-12-26",
           "time": "13:00",
-          "url": "https://thesuntimesnews.com/event/opening-of-the-dexter-area-museum/2026-12-25/",
+          "url": "https://thesuntimesnews.com/event/opening-of-the-dexter-area-museum/2026-12-26/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -3865,11 +3884,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-41a0db107e63915b",
+          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-e89d46e4f00369f1",
           "title": "Recycling and Christmas Tree Drop-off",
           "date": "2026-12-28",
           "time": "12:00 PM - 6:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=25&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=26&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -4229,26 +4248,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 62,
+      "count": 60,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-25-you-can-see-everything-c710da14031ff8f1",
-          "title": "You Can See Everything",
-          "date": "2026-12-25",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055242~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-elsinore-bc37ab72a8ea1b0e",
-          "title": "Elsinore",
-          "date": "2026-12-25",
-          "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055233~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-26-you-can-see-everything-1ef0aa4a9e4e77cc",
           "title": "You Can See Everything",
@@ -4882,7 +4883,7 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 11,
+      "count": 12,
       "events": [
         {
           "id": "riverside-2027-01-01-riverside-swings-0fee6657c038214b",
@@ -4982,6 +4983,15 @@
           "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-22/",
           "source": "riverside",
           "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-25-rentalsriverside-violin-bootcamp-with-lea-detlefs-e41e0acdd73137de",
+          "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+          "date": "2027-01-25",
+          "time": "6:00 PM",
+          "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-25/",
+          "source": "riverside",
+          "also_listed_at": []
         }
       ]
     },
@@ -5022,11 +5032,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-25-qigong-and-tai-chi-fridays-837792f1ea21b28b",
+          "id": "sun_times_news-2027-01-01-qigong-and-tai-chi-fridays-f80b6e3e7f1b6ce3",
           "title": "Qigong and Tai Chi Fridays",
-          "date": "2026-12-25",
+          "date": "2027-01-01",
           "time": "16:30",
-          "url": "https://thesuntimesnews.com/event/qigong-and-tai-chi-fridays/2026-12-25/",
+          "url": "https://thesuntimesnews.com/event/qigong-and-tai-chi-fridays/2027-01-01/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -5057,80 +5067,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 55,
+      "count": 47,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-25-dune-part-three-253fc9995b33893e",
-          "title": "Dune: Part Three",
-          "date": "2026-12-25",
-          "time": "3:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055280~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-avengers-doomsday-f814f1e3a7160f3f",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-25",
-          "time": "3:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055304~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-the-debut-4fe53edbcdaba3e5",
-          "title": "The Debut",
-          "date": "2026-12-25",
-          "time": "4:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055263~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-werwulf-92e1e5077468ee2b",
-          "title": "Werwulf",
-          "date": "2026-12-25",
-          "time": "4:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055251~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-dune-part-three-554ef9f338d5c4f3",
-          "title": "Dune: Part Three",
-          "date": "2026-12-25",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055281~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-the-debut-b141e86c5c53e1e0",
-          "title": "The Debut",
-          "date": "2026-12-25",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055264~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-avengers-doomsday-64153047ae29581f",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-25",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055306~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-25-werwulf-452f98b7cfcd9d35",
-          "title": "Werwulf",
-          "date": "2026-12-25",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048714~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-26-avengers-doomsday-fbd34774cbfef960",
           "title": "Avengers: Doomsday",
@@ -5851,7 +5789,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 15,
+      "count": 16,
       "events": [
         {
           "id": "observer-2026-12-26-lady-sunshine-the-x-band-836f93db38224025",
@@ -5985,6 +5923,15 @@
           "date": "2027-01-24",
           "time": "5:00 PM",
           "url": "https://annarborobserver.com/event/phil-ogilvies-rhythm-kings-9/2027-01-24/",
+          "source": "observer",
+          "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-25-paul-keller-orchestra-ff7ade3d8c8ef204",
+          "title": "Paul Keller Orchestra.",
+          "date": "2027-01-25",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/paul-keller-orchestra/2027-01-25/",
           "source": "observer",
           "also_listed_at": []
         }
