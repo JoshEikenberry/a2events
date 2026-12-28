@@ -1,5 +1,5 @@
 {
-  "count": 170,
+  "count": 155,
   "locations": [
     {
       "venue": "",
@@ -10,391 +10,11 @@
       "count": 1,
       "events": [
         {
-          "id": "observer-2026-12-27-elemental-ecstatic-dance-5a0d77079199a64c",
-          "title": "Elemental Ecstatic Dance",
-          "date": "2026-12-27",
-          "time": "10:45 AM",
-          "url": "https://annarborobserver.com/event/elemental-ecstatic-dance-12/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-hac-ultimate-644be4df7c16eef1",
-          "title": "H.A.C. Ultimate",
-          "date": "2026-12-27",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/h-a-c-ultimate-13/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-investigate-labs-u-m-museum-of-natural-history-8ac15c758f4817c8",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-12-27",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-30/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-the-lego-movie-michigan-theater-46b5b60cf6d899b5",
-          "title": "“The Lego Movie”: Michigan Theater",
-          "date": "2026-12-27",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/the-lego-movie-michigan-theater/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-adult-open-hours-creature-encounters-the-creature-conservancy-2e8054760c2404e2",
-          "title": "“Adult Open Hours & Creature Encounters”: The Creature Conservancy",
-          "date": "2026-12-27",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/adult-open-hours-creature-encounters-the-creature-conservancy/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-critter-house-open-hours-leslie-science-nature-center-cab090b5aadb1b8c",
-          "title": "Critter House Open Hours: Leslie Science & Nature Center",
-          "date": "2026-12-27",
-          "time": "12:00 PM",
-          "url": "https://annarborobserver.com/event/critter-house-open-hours-leslie-science-nature-center-21/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-drag-bingo-ann-arbor-district-library-1068067e2b11aa9a",
-          "title": "“Drag Bingo”: Ann Arbor District Library",
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/drag-bingo-ann-arbor-district-library-4/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-drop-in-knitting-spun-7d72a2c16cb11c38",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-ecological-restoration-workday-washtenaw-bird-nature-alliance-75d8a528511e5111",
-          "title": "“Ecological Restoration Workday”: Washtenaw Bird & Nature Alliance",
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/ecological-restoration-workday-washtenaw-bird-nature-alliance-6/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-star-jars-ann-arbor-district-library-a37da38343cdc9c9",
-          "title": "“Star Jars!”: Ann Arbor District Library",
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/star-jars-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-u-m-museum-of-natural-history-planetarium-dome-theater-c85c90bed8890f44",
-          "title": "U-M Museum of Natural History Planetarium & Dome Theater",
-          "date": "2026-12-27",
-          "time": "1:00 PM",
-          "url": "https://annarborobserver.com/event/u-m-museum-of-natural-history-planetarium-dome-theater-30/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-grumpelstiltskin-theatre-nova-d1a5c1262eb9c6de",
-          "title": "“Grumpelstiltskin”: Theatre Nova",
-          "date": "2026-12-27",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/grumpelstiltskin-theatre-nova/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-irving-berlins-holiday-inn-the-encore-musical-theatre-company-9dd0248ed12625c9",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-12-27",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-1a3a1693128b6264",
-          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
-          "date": "2026-12-27",
-          "time": "3:00 PM",
-          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-27/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-mic-drop-hearsay-brewing-theater-d276b78c5f32057e",
-          "title": "“Mic Drop”: Hear.Say Brewing + Theater",
-          "date": "2026-12-27",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/mic-drop-hear-say-brewing-theater-6/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-ballroom-dance-club-at-the-u-m-0a9d61f538de547f",
-          "title": "Ballroom Dance Club at the U-M",
-          "date": "2026-12-27",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ballroom-dance-club-at-the-u-m-13/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-nate-armbruster-ann-arbor-comedy-showcase-ef9b098bb761169e",
-          "title": "Nate Armbruster: Ann Arbor Comedy Showcase",
-          "date": "2026-12-27",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/nate-armbruster-ann-arbor-comedy-showcase/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-traditional-irish-session-conor-oneills-8c167db6e40a88ff",
-          "title": "Traditional Irish Session: Conor O’Neill’s",
-          "date": "2026-12-27",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/traditional-irish-session-conor-oneills-13/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-7e969efeca4629a0",
-          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
-          "date": "2026-12-27",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-27/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-roast-runners-run-club-homes-campus-e40ed9db8d15f911",
-          "title": "Roast Runners Run Club: HOMES Campus",
-          "date": "2026-12-27",
-          "time": "8:00 AM",
-          "url": "https://annarborobserver.com/event/roast-runners-run-club-homes-campus/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-0eeb4221db12b5e0",
+          "id": "ypsilanti-2026-12-28-recycling-b-week-5986e6e1fab53990",
           "title": "Recycling \"B\" Week",
           "date": "2026-12-28",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=27&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=28&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -2301,22 +1921,89 @@
       ]
     },
     {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "washtenaw_county-2027-01-27-continuum-of-care-board-january-meeting-d3356b23d19e88d6",
+          "title": "Continuum of Care Board January Meeting",
+          "date": "2027-01-27",
+          "time": "",
+          "url": "https://washtenawcomi.portal.civicclerk.com/event/4254",
+          "source": "washtenaw_county",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "city_ann_arbor-2027-01-27-sustainability-forum-new-year-new-sustainability-resolutions-0c574cdbea35855b",
+          "title": "Sustainability Forum: New Year, New Sustainability Resolutions",
+          "date": "2027-01-27",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D215220483",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-27-wednesday-night-swing-swing-ann-arbor-6cd97914b5cd00a4",
+          "title": "“Wednesday Night Swing”: Swing Ann Arbor",
+          "date": "2027-01-27",
+          "time": "7:30 PM",
+          "url": "https://annarborobserver.com/event/wednesday-night-swing-swing-ann-arbor-14/2027-01-27/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "observer-2027-01-27-volunteer-event-woody-invasive-species-removal-8de099307dd956d9",
+          "title": "Volunteer Event – Woody Invasive Species Removal",
+          "date": "2027-01-27",
+          "time": "9:00 AM",
+          "url": "https://annarborobserver.com/event/volunteer-event-woody-invasive-species-removal-12/",
+          "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Ann Arbor",
       "address": "Ann Arbor",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 21,
       "events": [
-        {
-          "id": "eventbrite-2026-12-27-sculpt-into-2027-pure-barre-x-lululemon-pop-up-0b47c2f1d4654cbe",
-          "title": "SCULPT INTO 2027: Pure Barre X lululemon Pop-Up",
-          "date": "2026-12-27",
-          "time": "09:00",
-          "url": "https://www.eventbrite.com/e/sculpt-into-2027-pure-barre-x-lululemon-pop-up-tickets-2006026829247",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-31-new-years-eve-early-celebration-big-ypsi-292996ae0d7d02f0",
           "title": "New Year's Eve EARLY Celebration | BIG Ypsi",
@@ -2560,17 +2247,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "observer-2026-12-27-jazz-jam-session-eb05cd8a2c618296",
-          "title": "Jazz Jam Session.",
-          "date": "2026-12-27",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/jazz-jam-session-10/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-31-new-years-eve-party-86c8b4b750498e2f",
           "title": "“New Year’s Eve Party.”",
@@ -2714,17 +2392,6 @@
       "reason": "incomplete_address",
       "count": 20,
       "events": [
-        {
-          "id": "blue_llama-2026-12-27-dave-sharp-worlds-quartet-a2b5d665ad9fe435",
-          "title": "Dave Sharp Worlds Quartet",
-          "date": "2026-12-27",
-          "time": "6:00 PM",
-          "url": "https://bluellamaclub.com/event/dave-sharp-worlds-quartet-dec/",
-          "source": "blue_llama",
-          "also_listed_at": [
-            "https://annarborobserver.com/event/dave-sharp-worlds-quartet-2/"
-          ]
-        },
         {
           "id": "blue_llama-2026-12-30-nye-eve-with-april-varner-nonet-0088c7383019f659",
           "title": "NYE Eve with April Varner Nonet",
@@ -2895,6 +2562,15 @@
           "url": "https://bluellamaclub.com/event/joaquin-moore-there-and-back-again-2/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-27-piano-wednesdays-jacob-hart-piano-duo-8be79cc3255892e4",
+          "title": "Piano Wednesdays: Jacob Hart Piano Duo",
+          "date": "2027-01-27",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/jacob-hart-piano-jan-2/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -2997,7 +2673,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 24,
+      "count": 26,
       "events": [
         {
           "id": "detroit_street_filling-2027-01-02-pontiac-trail-blazers-new-grass-blue-years-party-wsg-jordan-hamilton-c23cd6ec50c7f0d6",
@@ -3214,6 +2890,24 @@
           "url": "https://www.nstarlounge.com/events/shadowsandlight1-23",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-27-happy-hour-saahnjoo-d46c9429971bcdda",
+          "title": "Happy Hour: saahnjoo",
+          "date": "2027-01-27",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhsaahnjoo1-27",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-27-open-mic-wednesday-w-annie-bacon-forrest-hejkal-91a4d22945c45de9",
+          "title": "Open Mic Wednesday w/ Annie Bacon & Forrest Hejkal",
+          "date": "2027-01-27",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/openmic1-27",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -3270,7 +2964,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 22,
       "events": [
         {
           "id": "observer-2026-12-29-jake-reichbart-0890003929e29cf8",
@@ -3460,6 +3154,15 @@
           "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-26/",
           "source": "observer",
           "also_listed_at": []
+        },
+        {
+          "id": "observer-2027-01-27-jake-reichbart-f66358bab23f20d5",
+          "title": "Jake Reichbart.",
+          "date": "2027-01-27",
+          "time": "7:00 PM",
+          "url": "https://annarborobserver.com/event/jake-reichbart/2027-01-27/",
+          "source": "observer",
+          "also_listed_at": []
         }
       ]
     },
@@ -3491,11 +3194,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-ca9918e6636ccd3b",
+          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-c1065f2b949fba55",
           "title": "Recycling and Christmas Tree Drop-off",
           "date": "2026-12-28",
           "time": "12:00 PM - 6:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=27&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=28&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -3516,25 +3219,6 @@
           "time": "19:00",
           "url": "https://www.eventbrite.com/e/grass-lake-mi-roaming-rootz-game-night-win-houseplants-tickets-2006401068607",
           "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Hear.Say Brewing + Theater.",
-      "address": "2350 W. Liberty.",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-irish-ish-05febcbb76fa59b7",
-          "title": "Irish-ish.",
-          "date": "2026-12-27",
-          "time": "3:00 PM",
-          "url": "https://annarborobserver.com/event/irish-ish-6/",
-          "source": "observer",
           "also_listed_at": []
         }
       ]
@@ -3643,20 +3327,39 @@
       "count": 2,
       "events": [
         {
-          "id": "city_ann_arbor-2026-12-28-council-policy-agenda-committee-4a21c7498efccaa8",
-          "title": "Council Policy Agenda Committee",
-          "date": "2026-12-28",
-          "time": "4:30 PM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D195431824",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
-        {
           "id": "city_ann_arbor-2027-01-12-council-administration-committee-6ab28997643fed94",
           "title": "Council Administration Committee",
           "date": "2027-01-12",
           "time": "5:00 PM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D210571593",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-21-public-market-advisory-commission-9378faa729d6a0b4",
+          "title": "Public Market Advisory Commission",
+          "date": "2027-01-21",
+          "time": "6:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632208",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "Larcom City Hall, 301 E Huron St, Basement, conference room",
+      "address": "301 E Huron St, Basement, conference room",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "city_ann_arbor-2027-01-13-human-rights-commission-c98e556ab03ca7a6",
+          "title": "Human Rights Commission",
+          "date": "2027-01-13",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632209",
           "source": "city_ann_arbor",
           "also_listed_at": []
         }
@@ -3668,7 +3371,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 1,
+      "count": 9,
       "events": [
         {
           "id": "city_ann_arbor-2027-01-04-city-council-5e8802b90f622dbe",
@@ -3676,6 +3379,97 @@
           "date": "2027-01-04",
           "time": "7:00 PM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214352975",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-05-city-planning-commission-032b6e354ffdd530",
+          "title": "City Planning Commission",
+          "date": "2027-01-05",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632154",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-11-city-council-8ab828cdeee4732e",
+          "title": "City Council",
+          "date": "2027-01-11",
+          "time": "4:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632159",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-13-ann-arbor-public-art-commission-1e21a1adfe3a68f3",
+          "title": "Ann Arbor Public Art Commission",
+          "date": "2027-01-13",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632260",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-14-historic-district-commission-de9d48a4bb05591e",
+          "title": "Historic District Commission",
+          "date": "2027-01-14",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632196",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-19-city-council-b1b8a554887b0437",
+          "title": "City Council",
+          "date": "2027-01-19",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632157",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-20-city-planning-commission-279394f774953a21",
+          "title": "City Planning Commission",
+          "date": "2027-01-20",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632195",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-26-independent-community-police-oversight-commission-8bd3019816109572",
+          "title": "Independent Community Police Oversight Commission",
+          "date": "2027-01-26",
+          "time": "6:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632222",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-01-27-zoning-board-of-appeals-484e855110b0fa73",
+          "title": "Zoning Board of Appeals",
+          "date": "2027-01-27",
+          "time": "6:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632134",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "Larcom City Hall, 301 E. Huron, City Council Chambers, 2nd Floor",
+      "address": "301 E. Huron, City Council Chambers, 2nd Floor",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "city_ann_arbor-2027-01-06-downtown-development-authority-82e8ef157c3b7fbd",
+          "title": "Downtown Development Authority",
+          "date": "2027-01-06",
+          "time": "11:00 AM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632257",
           "source": "city_ann_arbor",
           "also_listed_at": []
         }
@@ -3836,62 +3630,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 55,
+      "count": 51,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-27-the-lego-movie-9582eeb6d0fb5f79",
-          "title": "The Lego Movie",
-          "date": "2026-12-27",
-          "time": "11:00am",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1015734~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-you-can-see-everything-b74285eb4ac9c0e2",
-          "title": "You Can See Everything",
-          "date": "2026-12-27",
-          "time": "11:30am",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055246~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-you-can-see-everything-9b769223f0fecb4c",
-          "title": "You Can See Everything",
-          "date": "2026-12-27",
-          "time": "2:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055247~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-elsinore-a691181a1da21bcf",
-          "title": "Elsinore",
-          "date": "2026-12-27",
-          "time": "3:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055237~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-you-can-see-everything-e992ca72ece6cb68",
-          "title": "You Can See Everything",
-          "date": "2026-12-27",
-          "time": "6:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055248~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-elsinore-9a7ed3b2ad9834c1",
-          "title": "Elsinore",
-          "date": "2026-12-27",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055238~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-29-elsinore-738b1403a512f632",
           "title": "Elsinore",
@@ -4033,6 +3773,15 @@
           "date": "2027-01-02",
           "time": "4:30pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055636~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-a-fistful-of-dollars-9dbe82321a87f219",
+          "title": "A Fistful of Dollars",
+          "date": "2027-01-02",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055717~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -4332,6 +4081,15 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051650~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-27-fallen-angels-f19e479c28585be3",
+          "title": "Fallen Angels",
+          "date": "2027-01-27",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051649~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -4341,8 +4099,17 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 3,
       "events": [
+        {
+          "id": "city_ann_arbor-2027-01-05-employees39-retirement-system-board-of-trustees-2cf249342097a3b4",
+          "title": "Employees&#39; Retirement System Board of Trustees",
+          "date": "2027-01-05",
+          "time": "3:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632259",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
         {
           "id": "city_ann_arbor-2027-01-21-employees39-retirement-system-board-of-trustees-cfd250664a4efa4c",
           "title": "Employees&#39; Retirement System Board of Trustees",
@@ -4600,116 +4367,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 31,
+      "count": 19,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-27-dune-part-three-866baea9e9eb58fd",
-          "title": "Dune: Part Three",
-          "date": "2026-12-27",
-          "time": "11:45am",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055291~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-avengers-doomsday-b667aad4947af8d1",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-27",
-          "time": "12:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055313~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-werwulf-2dc3ec4ea7acdf58",
-          "title": "Werwulf",
-          "date": "2026-12-27",
-          "time": "1:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055255~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-the-debut-80ba930878ee3c17",
-          "title": "The Debut",
-          "date": "2026-12-27",
-          "time": "1:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055272~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-dune-part-three-b54ed86b095bcbf7",
-          "title": "Dune: Part Three",
-          "date": "2026-12-27",
-          "time": "3:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055292~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-avengers-doomsday-6a8caa6e9c33a6d1",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-27",
-          "time": "3:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055314~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-the-debut-21f38f315be61c22",
-          "title": "The Debut",
-          "date": "2026-12-27",
-          "time": "4:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055273~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-werwulf-b8a8ab94d4c25985",
-          "title": "Werwulf",
-          "date": "2026-12-27",
-          "time": "4:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055256~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-dune-part-three-c3cdc831d26dcc89",
-          "title": "Dune: Part Three",
-          "date": "2026-12-27",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055293~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-the-debut-38c36547e11540c7",
-          "title": "The Debut",
-          "date": "2026-12-27",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055274~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-avengers-doomsday-277458ef1622582d",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-27",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055315~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-27-werwulf-545261b4b2a3117d",
-          "title": "Werwulf",
-          "date": "2026-12-27",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1048716~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-29-dune-part-three-bd0f0fbeaa5d53f2",
           "title": "Dune: Part Three",
@@ -4958,6 +4617,25 @@
       ]
     },
     {
+      "venue": "This meeting will be broadcast live on CTN Cable Channel 16, ATT Channel 99. To Dial in, call (833) 548 0282 and enter the webinar ID: 966 2488 9458. To join the webinar, click the following link and enter passcode 253455: a2gov.zoom.us",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 1,
+      "events": [
+        {
+          "id": "city_ann_arbor-2027-01-20-transportation-commission-00ef22849456c85a",
+          "title": "Transportation Commission",
+          "date": "2027-01-20",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632221",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Veterans Memorial Park, Veterans Memorial Park-Meeting room",
       "address": "",
       "location_city": "",
@@ -5013,25 +4691,6 @@
       ]
     },
     {
-      "venue": "Water Tower Distilling Co.",
-      "address": "23 N. Washington,, Ypsilanti",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-27-ii-v-i-orchestra-a30daf51d3af04a5",
-          "title": "II-V-I Orchestra.",
-          "date": "2026-12-27",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/ii-v-i-orchestra-6/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Ypsi Alehouse",
       "address": "124 Pearl, #100, Ypsilanti, Ypsilanti",
       "location_city": "",
@@ -5056,17 +4715,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 6,
+      "count": 5,
       "events": [
-        {
-          "id": "eventbrite-2026-12-27-vision-board-party-92d11f5ed97b90d4",
-          "title": "Vision Board Party",
-          "date": "2026-12-27",
-          "time": "14:00",
-          "url": "https://www.eventbrite.com/e/vision-board-party-tickets-1978925687001",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-31-kids-noon-years-eve-party-d99b1898d515905c",
           "title": "Kids Noon Year’s Eve Party",
@@ -5169,17 +4819,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 16,
+      "count": 15,
       "events": [
-        {
-          "id": "observer-2026-12-27-phil-ogilvies-rhythm-kings-6d3e235293c09da9",
-          "title": "Phil Ogilvie’s Rhythm Kings.",
-          "date": "2026-12-27",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/phil-ogilvies-rhythm-kings-9/2026-12-27/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-28-paul-keller-orchestra-e9c30ba2452cc594",
           "title": "Paul Keller Orchestra.",
