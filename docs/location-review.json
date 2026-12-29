@@ -1,120 +1,6 @@
 {
-  "count": 155,
+  "count": 162,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-28-recycling-b-week-5986e6e1fab53990",
-          "title": "Recycling \"B\" Week",
-          "date": "2026-12-28",
-          "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4441&month=12&year=2026&day=28&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-28-jurassic-park-ann-arbor-district-library-7a2a1cfd0200acf1",
-          "title": "“Jurassic Park”: Ann Arbor District Library",
-          "date": "2026-12-28",
-          "time": "5:30 PM",
-          "url": "https://annarborobserver.com/event/jurassic-park-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-28-drop-in-knitting-spun-f4e2fe37cd7274ff",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-28",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-28/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-28-group-runs-ann-arbor-running-company-dbf1062636c677bc",
-          "title": "Group Runs: Ann Arbor Running Company",
-          "date": "2026-12-28",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/group-runs-ann-arbor-running-company-2/2026-12-28/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-28-scandinavian-music-jam-01ee1382c6778553",
-          "title": "Scandinavian Music Jam",
-          "date": "2026-12-28",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/scandinavian-music-jam-8/2026-12-28/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-28-weekly-rehearsal-washtenaw-womens-community-chorus-710b0f676418f271",
-          "title": "Weekly Rehearsal: Washtenaw Women’s Community Chorus",
-          "date": "2026-12-28",
-          "time": "9:30 AM",
-          "url": "https://annarborobserver.com/event/weekly-rehearsal-washtenaw-womens-community-chorus-4/2026-12-28/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -586,6 +472,25 @@
           "time": "10:30 PM",
           "url": "https://annarborobserver.com/event/mike-lebovitz-ann-arbor-comedy-showcase/2026-12-31/2/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2026-12-31-new-years-eve-party-827d023569f77bf5",
+          "title": "New Years Eve Party",
+          "date": "2026-12-31",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/new-years-eve-party-tickets-2007682475329",
+          "source": "eventbrite",
           "also_listed_at": []
         }
       ]
@@ -1302,6 +1207,25 @@
       "count": 1,
       "events": [
         {
+          "id": "eventbrite-2027-01-09-ann-arbor-ski-snowboard-swap-january-9-10-2027-f8c018b24c797b1e",
+          "title": "Ann Arbor Ski & Snowboard Swap | January 9-10, 2027",
+          "date": "2027-01-09",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-ski-snowboard-swap-january-9-10-2027-tickets-2000665430158",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-09-emu-womens-basketball-vs-ohio-4b74c7cb57f995ab",
           "title": "EMU Women’s Basketball vs. Ohio",
           "date": "2027-01-09",
@@ -1492,6 +1416,44 @@
       "count": 1,
       "events": [
         {
+          "id": "eventbrite-2027-01-13-volunteer-event-woody-invasive-species-removal-1ecc5480a11f5f6d",
+          "title": "Volunteer Event - Woody Invasive Species Removal",
+          "date": "2027-01-13",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/volunteer-event-woody-invasive-species-removal-tickets-2003206097362",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-13-ring-in-the-new-year-2027-d0dd9c8c6cd3a62f",
+          "title": "Ring In The New Year 2027",
+          "date": "2027-01-13",
+          "time": "15:00",
+          "url": "https://www.eventbrite.com/e/ring-in-the-new-year-2027-tickets-2006736924160",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-13-not-meeting-wednesday-night-swing-swing-ann-arbor-26c7c84bb832dbfe",
           "title": "Not Meeting: “Wednesday Night Swing”: Swing Ann Arbor",
           "date": "2027-01-13",
@@ -1568,12 +1530,69 @@
       "count": 1,
       "events": [
         {
+          "id": "eventbrite-2027-01-15-trivia-night-at-robin-hills-farm-e91a1b259d09ec15",
+          "title": "Trivia Night at Robin Hills Farm",
+          "date": "2027-01-15",
+          "time": "18:30",
+          "url": "https://www.eventbrite.com/e/trivia-night-at-robin-hills-farm-tickets-2006239232551",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-16-seeds-to-community-winter-sowing-workshop-january-16th-17th-2027-34143e9fbf79f34f",
+          "title": "Seeds to Community - Winter Sowing Workshop - January 16th & 17th, 2027",
+          "date": "2027-01-16",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/seeds-to-community-winter-sowing-workshop-january-16th-17th-2027-tickets-2006680584647",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-16-2027-new-home-planning-2ff80e38064ab26b",
           "title": "2027 New Home Planning",
           "date": "2027-01-16",
           "time": "10:00 AM",
           "url": "https://annarborobserver.com/event/2027-new-home-planning/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-16-join-something-community-kickoff-831d4570d32ee568",
+          "title": "Join Something! Community Kickoff",
+          "date": "2027-01-16",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/join-something-community-kickoff-tickets-2006993393266",
+          "source": "eventbrite",
           "also_listed_at": []
         }
       ]
@@ -1682,6 +1701,25 @@
       "count": 1,
       "events": [
         {
+          "id": "eventbrite-2027-01-20-volunteer-event-woody-invasive-species-removal-34d04171412206ad",
+          "title": "Volunteer Event - Woody Invasive Species Removal",
+          "date": "2027-01-20",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/volunteer-event-woody-invasive-species-removal-tickets-2003206367169",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-20-emu-womens-basketball-vs-bowling-green-3c0dec94a8fb9f8e",
           "title": "EMU Women’s Basketball vs. Bowling Green",
           "date": "2027-01-20",
@@ -1758,6 +1796,25 @@
       "count": 1,
       "events": [
         {
+          "id": "eventbrite-2027-01-21-washtenaw-countys-special-education-inclusion-coffee-conversation-898e3fd86e5e54a0",
+          "title": "Washtenaw County's Special Education Inclusion Coffee & Conversation",
+          "date": "2027-01-21",
+          "time": "09:30",
+          "url": "https://www.eventbrite.com/e/washtenaw-countys-special-education-inclusion-coffee-conversation-tickets-1990500502586",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-21-not-meeting-ikebana-international-89064d120d1dfcbb",
           "title": "Not Meeting: Ikebana International",
           "date": "2027-01-21",
@@ -1802,6 +1859,120 @@
           "time": "6:00 PM",
           "url": "https://annarborobserver.com/event/reception-vibrant-faces-serene-spaces-a-global-journey-fran-lewy-berg-photo-exhibit/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-22-community-table-wet-felting-basic-9706d2b30031c24c",
+          "title": "Community Table: Wet Felting Basic",
+          "date": "2027-01-22",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/community-table-wet-felting-basic-tickets-2006093787521",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-23-taste-local-sffm-beeswax-barrn-22e71d7cd99856ad",
+          "title": "Taste Local @ SFFM : ​Beeswax BARRN",
+          "date": "2027-01-23",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/taste-local-sffm-beeswax-barrn-tickets-2006092608996",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-23-winter-birding-at-pinckney-recreation-area-5877bbe152d17756",
+          "title": "Winter Birding at Pinckney Recreation Area",
+          "date": "2027-01-23",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/winter-birding-at-pinckney-recreation-area-tickets-2004443626846",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-23-taproom-yoga-5409e8e65b5e58cb",
+          "title": "Taproom Yoga",
+          "date": "2027-01-23",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/taproom-yoga-tickets-2004590764940",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-23-argentine-tango-the-grange-3337-ann-arbor-saline-rd-ann-arbor-mi-5b87e7b1d16d3d44",
+          "title": "Argentine Tango @the Grange 3337 Ann Arbor Saline Rd.  Ann Arbor, Mi",
+          "date": "2027-01-23",
+          "time": "14:00",
+          "url": "https://www.eventbrite.com/e/argentine-tango-the-grange-3337-ann-arbor-saline-rd-ann-arbor-mi-tickets-1715975602219",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-23-43rd-annual-mlk-holiday-celebration-presented-by-nanbpwc-inc-ann-arbor-51a1009689094ca0",
+          "title": "43rd Annual MLK Holiday Celebration Presented by NANBPWC, Inc., Ann Arbor",
+          "date": "2027-01-23",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/43rd-annual-mlk-holiday-celebration-presented-by-nanbpwc-inc-ann-arbor-tickets-2004920983633",
+          "source": "eventbrite",
           "also_listed_at": []
         }
       ]
@@ -2002,8 +2173,53 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 76,
       "events": [
+        {
+          "id": "eventbrite-2026-12-29-tabe-at-mwse-washtenaw-beff431dbd1d9214",
+          "title": "TABE at MWSE-Washtenaw",
+          "date": "2026-12-29",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/tabe-at-mwse-washtenaw-registration-2007027274606",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2026-12-29-amazing-ann-arbor-scavenger-hunt-4d6f1e64897493ce",
+          "title": "Amazing Ann Arbor Scavenger Hunt",
+          "date": "2026-12-29",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/amazing-ann-arbor-scavenger-hunt-tickets-1994031900091",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2026-12-29-mindful-wellness-walk-in-ann-arbor-18d704b0618ab94a",
+          "title": "⁠Mindful Wellness Walk in Ann Arbor",
+          "date": "2026-12-29",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/mindful-wellness-walk-in-ann-arbor-tickets-1997001812178",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2026-12-30-yinrestorative-yoga-in-ann-arbor-deep-stretch-stress-relief-c2dc28fd753714c5",
+          "title": "Yin/Restorative Yoga in Ann Arbor: Deep Stretch & Stress Relief",
+          "date": "2026-12-30",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/yinrestorative-yoga-in-ann-arbor-deep-stretch-stress-relief-tickets-2005598708727",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2026-12-31-ann-arbor-professional-networking-5f1b85d09b60471a",
+          "title": "Ann Arbor Professional Networking",
+          "date": "2026-12-31",
+          "time": "07:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-professional-networking-tickets-2001881482403",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
         {
           "id": "eventbrite-2026-12-31-new-years-eve-early-celebration-big-ypsi-292996ae0d7d02f0",
           "title": "New Year's Eve EARLY Celebration | BIG Ypsi",
@@ -2021,6 +2237,17 @@
           "url": "https://www.eventbrite.com/e/noon-years-eve-tickets-2004390381588",
           "source": "eventbrite",
           "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2026-12-31-the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymeal-3d8eada89e69349b",
+          "title": "The Benefits of Herbs and Spices - Cooking Class in Ann Arbor | Cozymeal™",
+          "date": "2026-12-31",
+          "time": "17:00",
+          "url": "https://www.eventbrite.com/e/the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymealtm-tickets-2002849776597",
+          "source": "eventbrite",
+          "also_listed_at": [
+            "https://www.eventbrite.com/e/authentic-and-flaky-parisian-pastries-cooking-class-in-ann-arbor-cozymealtm-tickets-2002849775594"
+          ]
         },
         {
           "id": "eventbrite-2026-12-31-ann-arbor-new-years-eve-bar-crawl-2027-ef7e08f67e990362",
@@ -2050,15 +2277,6 @@
           "also_listed_at": []
         },
         {
-          "id": "eventbrite-2026-12-31-rabbit-holes-2027-nye-disco-below-455a02959cbfd5a8",
-          "title": "Rabbit Hole's 2027 NYE - Disco Below",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "url": "https://www.eventbrite.com/e/rabbit-holes-2027-nye-disco-below-tickets-2006441377171",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
           "id": "eventbrite-2026-12-31-the-circ-bars-2027-nye-party-6659250d8e217252",
           "title": "The Circ Bar's 2027 NYE Party",
           "date": "2026-12-31",
@@ -2073,6 +2291,60 @@
           "date": "2026-12-31",
           "time": "21:00",
           "url": "https://www.eventbrite.com/e/new-years-eve-party-big-ypsi-tickets-2005294535938",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-01-womens-sound-bowl-yoga-in-ann-arbor-yoga-sound-healing-18a4aaa5abe72d23",
+          "title": "Women's Sound Bowl Yoga in Ann Arbor: Yoga & Sound Healing",
+          "date": "2027-01-01",
+          "time": "17:45",
+          "url": "https://www.eventbrite.com/e/womens-sound-bowl-yoga-in-ann-arbor-yoga-sound-healing-tickets-2005598794985",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-01-live-jazz-at-webers-the-ultimate-date-night-96f275b4b4fb1db5",
+          "title": "Live Jazz at Weber’s: The Ultimate Date Night",
+          "date": "2027-01-01",
+          "time": "21:00",
+          "url": "https://www.eventbrite.com/e/live-jazz-at-webers-the-ultimate-date-night-tickets-1131305297599",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-01-ann-arbor-latin-fridays-74b248281e5dc351",
+          "title": "Ann Arbor, Latin Fridays",
+          "date": "2027-01-01",
+          "time": "21:30",
+          "url": "https://www.eventbrite.com/e/ann-arbor-latin-fridays-tickets-2004873247854",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-02-donation-morning-yoga-in-ann-arbor-all-levels-weekend-yoga-dab3a293adc454e1",
+          "title": "Donation Morning Yoga in Ann Arbor: All-Levels Weekend Yoga",
+          "date": "2027-01-02",
+          "time": "09:45",
+          "url": "https://www.eventbrite.com/e/donation-morning-yoga-in-ann-arbor-all-levels-weekend-yoga-tickets-2005599127981",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-02-self-care-saturdays-womens-hip-pelvic-health-yoga-in-ann-arbor-47bc0c8c0234636c",
+          "title": "Self Care Saturdays: Women's Hip & Pelvic Health Yoga in Ann Arbor",
+          "date": "2027-01-02",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/self-care-saturdays-womens-hip-pelvic-health-yoga-in-ann-arbor-tickets-2005598291479",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-04-womens-follow-the-yogi-heated-womens-yoga-in-ann-arbor-4706a6c99a667aa8",
+          "title": "Women's Follow the Yogi: Heated Women's Yoga in Ann Arbor",
+          "date": "2027-01-04",
+          "time": "17:45",
+          "url": "https://www.eventbrite.com/e/womens-follow-the-yogi-heated-womens-yoga-in-ann-arbor-tickets-2005598534205",
           "source": "eventbrite",
           "also_listed_at": []
         },
@@ -2095,11 +2367,38 @@
           "also_listed_at": []
         },
         {
+          "id": "eventbrite-2027-01-05-coffee-comedy-showcase-22da35f64298a1ea",
+          "title": "Coffee Comedy Showcase",
+          "date": "2027-01-05",
+          "time": "19:30",
+          "url": "https://www.eventbrite.com/e/coffee-comedy-showcase-tickets-2005567208509",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-06-chess-meetup-in-ann-arbor-the-circ-bar-fe889e64f803f33f",
+          "title": "Chess Meetup in Ann Arbor · The Circ Bar",
+          "date": "2027-01-06",
+          "time": "18:00",
+          "url": "https://www.eventbrite.fr/e/chess-meetup-in-ann-arbor-the-circ-bar-tickets-2007786299871",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
           "id": "eventbrite-2027-01-06-community-poetry-open-mic-27a32e996d02e150",
           "title": "Community Poetry Open Mic",
           "date": "2027-01-06",
           "time": "19:00",
           "url": "https://www.eventbrite.com/e/community-poetry-open-mic-tickets-2003915885357",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-08-whats-your-spiritual-new-years-resolution-free-event-0f92b7a946868b34",
+          "title": "What's Your Spiritual New Year's Resolution? (Free Event)",
+          "date": "2027-01-08",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/whats-your-spiritual-new-years-resolution-free-event-tickets-2006597481082",
           "source": "eventbrite",
           "also_listed_at": []
         },
@@ -2113,11 +2412,38 @@
           "also_listed_at": []
         },
         {
+          "id": "eventbrite-2027-01-09-saturday-january-9th-chakra-meditation-sound-bath-immersion-4bcc5a29e5528ae2",
+          "title": "Saturday - January 9th  *  Chakra Meditation & Sound Bath Immersion",
+          "date": "2027-01-09",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/saturday-january-9th-chakra-meditation-sound-bath-immersion-tickets-2007186307277",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
           "id": "eventbrite-2027-01-09-ann-arbor-speed-dating-ages-24-39-8ae13dc32f0be8ba",
           "title": "Ann Arbor Speed Dating — Ages 24-39",
           "date": "2027-01-09",
           "time": "14:00",
           "url": "https://www.eventbrite.com/e/ann-arbor-speed-dating-ages-24-39-tickets-2006525898978",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-09-chess-meetup-in-ann-arbor-lowertown-bar-cafe-c0d5bced1657a7bd",
+          "title": "Chess Meetup in Ann Arbor · Lowertown Bar & Cafe",
+          "date": "2027-01-09",
+          "time": "14:00",
+          "url": "https://www.eventbrite.fr/e/chess-meetup-in-ann-arbor-lowertown-bar-cafe-tickets-2007932718814",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-09-cocktails-convo-ann-arbor-a-night-out-with-new-friends-4f8b375c346ce45d",
+          "title": "Cocktails + Convo: Ann Arbor | A Night Out with New Friends",
+          "date": "2027-01-09",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/cocktails-convo-ann-arbor-a-night-out-with-new-friends-tickets-1990653728890",
           "source": "eventbrite",
           "also_listed_at": []
         },
@@ -2167,6 +2493,15 @@
           "also_listed_at": []
         },
         {
+          "id": "eventbrite-2027-01-11-monday-momentum-79123a56887f77d2",
+          "title": "Monday Momentum",
+          "date": "2027-01-11",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/monday-momentum-tickets-1995479161890",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
           "id": "eventbrite-2027-01-11-grassroots-bookclub-667d528093601c1c",
           "title": "Grassroots Bookclub",
           "date": "2027-01-11",
@@ -2190,6 +2525,341 @@
           "date": "2027-01-11",
           "time": "22:30",
           "url": "https://www.eventbrite.com/e/midnight-maas-a-midnight-release-party-tickets-2005043497074",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-13-welcome-back-breakfast-543f6b66344a2bde",
+          "title": "Welcome (Back) Breakfast",
+          "date": "2027-01-13",
+          "time": "08:00",
+          "url": "https://www.eventbrite.com/e/welcome-back-breakfast-registration-2006128797236",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-13-ann-arbor-job-fair-ann-arbor-career-fair-6ec83641073c34dc",
+          "title": "Ann Arbor Job Fair - Ann Arbor Career Fair",
+          "date": "2027-01-13",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-job-fair-ann-arbor-career-fair-registration-2006101812524",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-13-ann-arbor-sip-chat-3ef51ea500e78e33",
+          "title": "Ann Arbor Sip & Chat",
+          "date": "2027-01-13",
+          "time": "12:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-sip-chat-tickets-2004315761397",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-15-michigan-engineering-north-campus-tour-1a08222ab8b3576f",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-15",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006439955920",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-15-finding-the-roots-of-unity-free-event-d71b49296a4e75e9",
+          "title": "Finding the Roots of Unity (Free Event)",
+          "date": "2027-01-15",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/finding-the-roots-of-unity-free-event-tickets-2006767650062",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-15-kesha-petras-a-kesha-x-kim-petras-dance-party-presented-by-shyboy-a2-593a1a1cee5c1d36",
+          "title": "KESHA PETRAS: a Kesha x Kim Petras dance party (presented by ShyBoy®) • A2",
+          "date": "2027-01-15",
+          "time": "21:00",
+          "url": "https://www.eventbrite.com/e/kesha-petras-a-kesha-x-kim-petras-dance-party-presented-by-shyboy-a2-tickets-2006240889507",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-16-afro-fusion-dance-class-9df768b6536bf757",
+          "title": "Afro Fusion Dance Class",
+          "date": "2027-01-16",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/afro-fusion-dance-class-tickets-2007334907745",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-16-your-dream-home-starts-here-new-home-major-remodel-planning-workshop-dcff521e7819f6a2",
+          "title": "Your Dream Home Starts Here: New Home & Major Remodel Planning Workshop",
+          "date": "2027-01-16",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/your-dream-home-starts-here-new-home-major-remodel-planning-workshop-tickets-2006736013436",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-16-ann-arbor-coffee-club-foodies-new-friends-19b8e53b303a43d8",
+          "title": "Ann Arbor Coffee Club | Foodies + New Friends",
+          "date": "2027-01-16",
+          "time": "13:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-coffee-club-foodies-new-friends-tickets-1992696450726",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-30th-annual-mlk-jr-children-youth-program-at-u-m-marsal-education-78d7d7a05fd2ddce",
+          "title": "30th Annual MLK Jr Children & Youth Program at U-M Marsal Education",
+          "date": "2027-01-18",
+          "time": "08:00",
+          "url": "https://www.eventbrite.com/e/30th-annual-mlk-jr-children-youth-program-at-u-m-marsal-education-tickets-2004954450734",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-michigan-engineering-north-campus-tour-060d38e5aa59b842",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-18",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440132448",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-mlk-day-big-ypsilanti-dc3e5feb05ba3956",
+          "title": "MLK Day | BIG Ypsilanti",
+          "date": "2027-01-18",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/mlk-day-big-ypsilanti-tickets-2006468308724",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-mlk-day-family-swim-8f59e42a7fb3d07b",
+          "title": "MLK Day Family Swim!",
+          "date": "2027-01-18",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/mlk-day-family-swim-tickets-2007019108180",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-michigan-engineering-north-campus-tour-1e6f981f1afcb8fe",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-18",
+          "time": "12:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440161535",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-michigan-engineering-north-campus-tour-6932c7e5f9715829",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-18",
+          "time": "14:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440192628",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-18-eco-book-club-5843e7c0795f32cb",
+          "title": "Eco Book Club",
+          "date": "2027-01-18",
+          "time": "18:30",
+          "url": "https://www.eventbrite.com/e/eco-book-club-tickets-2006901581655",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-20-brightworks-bagels-d8d62536e0ea8757",
+          "title": "BrightWorks & Bagels",
+          "date": "2027-01-20",
+          "time": "08:00",
+          "url": "https://www.eventbrite.com/e/brightworks-bagels-tickets-1994723849731",
+          "source": "eventbrite",
+          "also_listed_at": [
+            "https://www.eventbrite.com/e/brightworks-bagels-tickets-1994720980148"
+          ]
+        },
+        {
+          "id": "eventbrite-2027-01-20-effective-team-leadership-training-ann-arbor-mi-10d555cfbfeed1c1",
+          "title": "Effective Team Leadership Training | Ann Arbor, MI",
+          "date": "2027-01-20",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/effective-team-leadership-training-ann-arbor-mi-tickets-2004764679122",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-21-michigan-engineering-north-campus-tour-8afb504c7eee8b83",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-21",
+          "time": "14:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440641972",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-21-january-at-nef-showcase-presentation-and-pitch-pit-8fc162f708056081",
+          "title": "January at NEF: Showcase Presentation and Pitch Pit",
+          "date": "2027-01-21",
+          "time": "17:00",
+          "url": "https://www.eventbrite.com/e/january-at-nef-showcase-presentation-and-pitch-pit-tickets-2005716308471",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-21-gandy-dancer-austin-hope-vineyards-wine-dinner-5a0e805a691d647f",
+          "title": "Gandy Dancer & Austin Hope Vineyards Wine Dinner",
+          "date": "2027-01-21",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/gandy-dancer-austin-hope-vineyards-wine-dinner-tickets-2004088401357",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-22-michigan-engineering-north-campus-tour-b4f31c61d23e8cd0",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-22",
+          "time": "10:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440265847",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-22-michigan-engineering-north-campus-tour-025af97a0d952ef1",
+          "title": "Michigan Engineering North Campus Tour",
+          "date": "2027-01-22",
+          "time": "14:00",
+          "url": "https://www.eventbrite.com/e/michigan-engineering-north-campus-tour-tickets-2006440231745",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-22-122-other-worlds-a-sci-fifantasy-book-club-at-booksweet-750ad66a042d5a46",
+          "title": "1/22: Other Worlds - A Sci-fi/Fantasy Book Club at Booksweet",
+          "date": "2027-01-22",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/122-other-worlds-a-sci-fifantasy-book-club-at-booksweet-tickets-2002490887149",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-22-literati-presents-george-saunders-23345e57361301dc",
+          "title": "Literati Presents: George Saunders",
+          "date": "2027-01-22",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/literati-presents-george-saunders-tickets-2005039588383",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-22-olga-rabetskaya-grad-concert-performance-cd8577394c453722",
+          "title": "Olga Rabetskaya Grad Concert Performance",
+          "date": "2027-01-22",
+          "time": "19:30",
+          "url": "https://www.eventbrite.com/e/olga-rabetskaya-grad-concert-performance-tickets-2002486735732",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-23-cappa-labor-doula-training-in-person-two-days-0a756f7ae4334e17",
+          "title": "CAPPA Labor Doula Training In Person Two Days",
+          "date": "2027-01-23",
+          "time": "08:30",
+          "url": "https://www.eventbrite.com/e/cappa-labor-doula-training-in-person-two-days-tickets-2005513378502",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-23-wang-tiande-artist-talk-614581c4630b4f88",
+          "title": "Wang Tiande Artist Talk",
+          "date": "2027-01-23",
+          "time": "16:00",
+          "url": "https://www.eventbrite.com/e/wang-tiande-artist-talk-tickets-2005301881910",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-23-foodies-new-friends-ann-arbor-dinner-benefits-for-the-water-project-7907489099307770",
+          "title": "Foodies + New Friends: Ann Arbor | Dinner Benefits for The Water Project",
+          "date": "2027-01-23",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/foodies-new-friends-ann-arbor-dinner-benefits-for-the-water-project-tickets-2005217225701",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-24-cameramall-introduction-to-photography-class-de87d75ebeff0f3e",
+          "title": "CameraMall | Introduction to Photography Class",
+          "date": "2027-01-24",
+          "time": "09:30",
+          "url": "https://www.eventbrite.com/e/cameramall-introduction-to-photography-class-tickets-2006092798563",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-24-124-weird-little-book-club-a-book-club-for-weird-novellas-at-booksweet-801297c580485461",
+          "title": "1/24: Weird Little Book Club - A Book Club for Weird Novellas at Booksweet",
+          "date": "2027-01-24",
+          "time": "12:00",
+          "url": "https://www.eventbrite.com/e/124-weird-little-book-club-a-book-club-for-weird-novellas-at-booksweet-tickets-2006516780705",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-24-exhibition-tour-black-wall-street-journey-1ebe11589a62c114",
+          "title": "Exhibition Tour: “Black Wall Street Journey”",
+          "date": "2027-01-24",
+          "time": "14:00",
+          "url": "https://www.eventbrite.com/e/exhibition-tour-black-wall-street-journey-tickets-2005977850751",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-25-125-romance-trope-bingo-with-zoe-blake-5cc1cfa906ca52f3",
+          "title": "1/25: Romance Trope Bingo with Zoe Blake!",
+          "date": "2027-01-25",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/125-romance-trope-bingo-with-zoe-blake-tickets-2006035356753",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-25-literati-book-club-332f81c3788872ae",
+          "title": "Literati Book Club",
+          "date": "2027-01-25",
+          "time": "18:30",
+          "url": "https://www.eventbrite.com/e/literati-book-club-tickets-2006900831411",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-27-founders-fireside-building-your-team-14d4503555bed850",
+          "title": "Founders Fireside: Building Your Team",
+          "date": "2027-01-27",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/founders-fireside-building-your-team-tickets-2008045882289",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-27-ann-arbor-sip-chat-510ef61ca2a49e15",
+          "title": "Ann Arbor Sip & Chat",
+          "date": "2027-01-27",
+          "time": "12:00",
+          "url": "https://www.eventbrite.com/e/ann-arbor-sip-chat-tickets-2004297722442",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-28-128-thursday-murder-mystery-book-club-at-booksweet-545fcc36a50579e4",
+          "title": "1/28: Thursday Murder Mystery Book Club at Booksweet",
+          "date": "2027-01-28",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/128-thursday-murder-mystery-book-club-at-booksweet-tickets-2005490160055",
           "source": "eventbrite",
           "also_listed_at": []
         }
@@ -2390,7 +3060,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 21,
       "events": [
         {
           "id": "blue_llama-2026-12-30-nye-eve-with-april-varner-nonet-0088c7383019f659",
@@ -2571,6 +3241,15 @@
           "url": "https://bluellamaclub.com/event/jacob-hart-piano-jan-2/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-28-keigo-hirakawa-ffeabc71a3af60c3",
+          "title": "Keigo Hirakawa",
+          "date": "2027-01-28",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/keigo-hirakawa/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -2580,17 +3259,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "eastern_michigan-2026-12-28-university-closed-seasonal-day-cafb7f5ec4a1e08c",
-          "title": "University Closed: Seasonal Day",
-          "date": "2026-12-28",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/17167",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2026-12-31-university-closed-new-years-eve-4527e9c4bbea1ccc",
           "title": "University Closed: New Year's Eve",
@@ -2638,31 +3308,12 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-28-morning-movement-aa7e020b019cf117",
+          "id": "sun_times_news-2027-01-01-morning-movement-f3b2b20c644e75eb",
           "title": "Morning Movement",
-          "date": "2026-12-28",
+          "date": "2027-01-01",
           "time": "07:00",
-          "url": "https://thesuntimesnews.com/event/morning-movement/2026-12-28/",
+          "url": "https://thesuntimesnews.com/event/morning-movement/2027-01-01/",
           "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Chelsea",
-      "address": "Chelsea",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-12-31-ann-arbor-new-years-eve-party-2027-nye-bar-crawl-the-countdown-crawl-bddd2c212a0a9731",
-          "title": "Ann Arbor New Year's Eve Party 2027 | NYE Bar Crawl | The Countdown Crawl",
-          "date": "2026-12-31",
-          "time": "19:00",
-          "url": "https://www.eventbrite.ca/e/ann-arbor-new-years-eve-party-2027-nye-bar-crawl-the-countdown-crawl-tickets-2004693092003",
-          "source": "eventbrite",
           "also_listed_at": []
         }
       ]
@@ -2673,7 +3324,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 26,
+      "count": 28,
       "events": [
         {
           "id": "detroit_street_filling-2027-01-02-pontiac-trail-blazers-new-grass-blue-years-party-wsg-jordan-hamilton-c23cd6ec50c7f0d6",
@@ -2906,6 +3557,24 @@
           "date": "2027-01-27",
           "time": "7:00 PM",
           "url": "https://www.nstarlounge.com/events/openmic1-27",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-28-happy-hour-ellis-me-1e86342f32f25033",
+          "title": "Happy Hour: Ellis & M.E.",
+          "date": "2027-01-28",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhellisandme",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-28-lgbtq-night-trivia-with-terry-mcclymonds-8918c010884af577",
+          "title": "LGBTQ Night: Trivia with Terry McClymonds",
+          "date": "2027-01-28",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/terrytrivia1-28",
           "source": "detroit_street_filling",
           "also_listed_at": []
         }
@@ -3181,44 +3850,6 @@
           "time": "11:00 am",
           "url": "https://today.emich.edu/calendar/18065",
           "source": "eastern_michigan",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Frog Island Park",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2026-12-28-recycling-and-christmas-tree-drop-off-c1065f2b949fba55",
-          "title": "Recycling and Christmas Tree Drop-off",
-          "date": "2026-12-28",
-          "time": "12:00 PM - 6:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=5009&month=12&year=2026&day=28&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Grass Lake",
-      "address": "Grass Lake",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2027-01-05-grass-lake-mi-roaming-rootz-game-night-win-houseplants-63289b01cd90b4c4",
-          "title": "Grass Lake, MI - Roaming Rootz Game Night -Win Houseplants",
-          "date": "2027-01-05",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/grass-lake-mi-roaming-rootz-game-night-win-houseplants-tickets-2006401068607",
-          "source": "eventbrite",
           "also_listed_at": []
         }
       ]
@@ -3630,7 +4261,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 51,
+      "count": 53,
       "events": [
         {
           "id": "michigan_theater-2026-12-29-elsinore-738b1403a512f632",
@@ -3687,20 +4318,20 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2027-01-01-you-can-see-everything-806329559cbec93d",
+          "title": "You Can See Everything",
+          "date": "2027-01-01",
+          "time": "2:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055798~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2027-01-01-minotaur-feca4084c01cd608",
           "title": "Minotaur",
           "date": "2027-01-01",
           "time": "3:15pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055624~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-nuisance-bear-b8622f0d73d6fcfc",
-          "title": "Nuisance Bear",
-          "date": "2027-01-01",
-          "time": "3:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055632~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -3732,11 +4363,20 @@
           "also_listed_at": []
         },
         {
-          "id": "michigan_theater-2027-01-01-nuisance-bear-0bc19267f142d691",
-          "title": "Nuisance Bear",
+          "id": "michigan_theater-2027-01-01-elsinore-92caa70711da0df5",
+          "title": "Elsinore",
           "date": "2027-01-01",
           "time": "9:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055634~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055801~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-you-can-see-everything-5d648d4954412fab",
+          "title": "You Can See Everything",
+          "date": "2027-01-02",
+          "time": "12:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055799~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -3746,15 +4386,6 @@
           "date": "2027-01-02",
           "time": "1:15pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055627~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-02-nuisance-bear-3adfd7b8c18db92c",
-          "title": "Nuisance Bear",
-          "date": "2027-01-02",
-          "time": "1:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055635~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -3786,11 +4417,11 @@
           "also_listed_at": []
         },
         {
-          "id": "michigan_theater-2027-01-02-nuisance-bear-0f65f5e1737022f1",
-          "title": "Nuisance Bear",
+          "id": "michigan_theater-2027-01-02-elsinore-f562a87d85f00875",
+          "title": "Elsinore",
           "date": "2027-01-02",
           "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055637~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055802~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -3831,20 +4462,20 @@
           "also_listed_at": []
         },
         {
-          "id": "michigan_theater-2027-01-03-minotaur-ad2ed17ee4d33b29",
-          "title": "Minotaur",
+          "id": "michigan_theater-2027-01-03-you-can-see-everything-41e5be3e3674483c",
+          "title": "You Can See Everything",
           "date": "2027-01-03",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055631~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055800~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
         {
-          "id": "michigan_theater-2027-01-03-nuisance-bear-0b07cf4994cedfa7",
-          "title": "Nuisance Bear",
+          "id": "michigan_theater-2027-01-03-elsinore-e385c084ddacaf1d",
+          "title": "Elsinore",
           "date": "2027-01-03",
           "time": "7:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055640~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055803~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -4074,6 +4705,15 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2027-01-24-ann-arbor-concert-band-symphonic-masterworks-16fab7c75aefe464",
+          "title": "Ann Arbor Concert Band: Symphonic Masterworks",
+          "date": "2027-01-24",
+          "time": "2:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055724~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2027-01-26-fargo-3d31254970a54784",
           "title": "Fargo",
           "date": "2027-01-26",
@@ -4088,6 +4728,15 @@
           "date": "2027-01-27",
           "time": "8:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051649~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-28-nirvanna-the-band-the-show-season-2-episode-5-8-fdc4ae9df9f85d77",
+          "title": "Nirvanna The Band The Show: Season 2 Episode 5 - 8",
+          "date": "2027-01-28",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046217~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         }
@@ -4174,7 +4823,7 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 13,
+      "count": 14,
       "events": [
         {
           "id": "riverside-2027-01-01-riverside-swings-0fee6657c038214b",
@@ -4292,6 +4941,15 @@
           "url": "https://www.riversidearts.org/event/shape-note-singing-ypsilanti/2027-01-26/",
           "source": "riverside",
           "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-28-rentalsriverside-violin-bootcamp-with-lea-detlefs-392d7d7cd176596a",
+          "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+          "date": "2027-01-28",
+          "time": "6:00 PM",
+          "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-28/",
+          "source": "riverside",
+          "also_listed_at": []
         }
       ]
     },
@@ -4362,12 +5020,76 @@
       ]
     },
     {
+      "venue": "Saline",
+      "address": "Saline",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 6,
+      "events": [
+        {
+          "id": "eventbrite-2027-01-02-pmp-certification-training-in-ann-arbor-mi-pmp-exam-prep-5e641b8897523a1f",
+          "title": "PMP Certification Training in Ann Arbor, MI | PMP Exam Prep",
+          "date": "2027-01-02",
+          "time": "09:00",
+          "url": "https://www.eventbrite.com/e/pmp-certification-training-in-ann-arbor-mi-pmp-exam-prep-tickets-2007766923917",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-09-coffee-conversation-cashflow-ann-arbor-38363474b29cf529",
+          "title": "Coffee, Conversation, & Cashflow (Ann Arbor)",
+          "date": "2027-01-09",
+          "time": "11:00",
+          "url": "https://www.eventbrite.com/e/coffee-conversation-cashflow-ann-arbor-registration-2008147384886",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-12-conservation-of-thought-circle-a-4-week-series-at-aspire-ann-arbor-1950ba5e16ff938c",
+          "title": "Conservation of Thought Circle: A 4-Week Series at Aspire Ann Arbor",
+          "date": "2027-01-12",
+          "time": "18:30",
+          "url": "https://www.eventbrite.com/e/conservation-of-thought-circle-a-4-week-series-at-aspire-ann-arbor-tickets-2004862877837",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-17-kinship-networks-mapping-connecting-black-ann-arbor-bus-tour-8501e69058ab2bf1",
+          "title": "Kinship Networks: Mapping & Connecting Black Ann Arbor Bus Tour",
+          "date": "2027-01-17",
+          "time": "13:00",
+          "url": "https://www.eventbrite.com/e/kinship-networks-mapping-connecting-black-ann-arbor-bus-tour-tickets-2005231374019",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-20-brightworks-bagels-95cf7f065e021e22",
+          "title": "BrightWorks & Bagels",
+          "date": "2027-01-20",
+          "time": "08:00",
+          "url": "https://www.eventbrite.com/e/brightworks-bagels-tickets-1994722176727",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-20-manifesting-magic-a-vision-board-experience-b73d6a6407937429",
+          "title": "Manifesting Magic, A Vision Board Experience",
+          "date": "2027-01-20",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/manifesting-magic-a-vision-board-experience-tickets-2004965392461",
+          "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "State Theatre",
       "address": "",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 19,
+      "count": 20,
       "events": [
         {
           "id": "michigan_theater-2026-12-29-dune-part-three-bd0f0fbeaa5d53f2",
@@ -4537,6 +5259,15 @@
           "date": "2027-01-23",
           "time": "1:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1054373~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-28-tokyo-drifter-eee30d1cc8f8facd",
+          "title": "Tokyo Drifter",
+          "date": "2027-01-28",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051871~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         }
@@ -4715,14 +5446,14 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 10,
       "events": [
         {
-          "id": "eventbrite-2026-12-31-kids-noon-years-eve-party-d99b1898d515905c",
-          "title": "Kids Noon Year’s Eve Party",
+          "id": "eventbrite-2026-12-31-paint-pour-parties-in-ypsilanti-for-adults-teens-and-kids-f94ecabfc8d18ad1",
+          "title": "Paint & Pour Parties in Ypsilanti for Adults, Teens and Kids",
           "date": "2026-12-31",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/kids-noon-years-eve-party-tickets-2006351126228",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/paint-pour-parties-in-ypsilanti-for-adults-teens-and-kids-tickets-1996973923763",
           "source": "eventbrite",
           "also_listed_at": []
         },
@@ -4754,11 +5485,58 @@
           "also_listed_at": []
         },
         {
+          "id": "eventbrite-2027-01-02-distillery-tour-at-water-tower-distilling-co-f6dfbb0cc8bd1677",
+          "title": "Distillery Tour at Water Tower Distilling Co.",
+          "date": "2027-01-02",
+          "time": "15:00",
+          "url": "https://www.eventbrite.com/e/distillery-tour-at-water-tower-distilling-co-tickets-1979886408545",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
           "id": "eventbrite-2027-01-06-ecstatic-dance-somatic-release-d434c5f3ad0a3e43",
           "title": "Ecstatic Dance ~ Somatic Release",
           "date": "2027-01-06",
           "time": "19:00",
           "url": "https://www.eventbrite.com/e/ecstatic-dance-somatic-release-tickets-1989334883187",
+          "source": "eventbrite",
+          "also_listed_at": [
+            "https://www.eventbrite.com/e/ecstatic-dance-somatic-release-tickets-1989334883187"
+          ]
+        },
+        {
+          "id": "eventbrite-2027-01-09-mlk-celebration-concert-61ed520d0fef149b",
+          "title": "MLK: Celebration Concert",
+          "date": "2027-01-09",
+          "time": "19:00",
+          "url": "https://www.eventbrite.com/e/mlk-celebration-concert-tickets-2007258591481",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-12-noelle-tiffany-prouty-trio-ziggys-ypsilanti-e0b89368cbb21754",
+          "title": "Noelle Tiffany Prouty Trio @ Ziggy's Ypsilanti",
+          "date": "2027-01-12",
+          "time": "20:00",
+          "url": "https://www.eventbrite.com/e/noelle-tiffany-prouty-trio-ziggys-ypsilanti-tickets-2005724436783",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-19-depolarizing-ourselves-02942e6a43af0d18",
+          "title": "Depolarizing Ourselves",
+          "date": "2027-01-19",
+          "time": "18:00",
+          "url": "https://www.eventbrite.com/e/depolarizing-ourselves-registration-2005203861729",
+          "source": "eventbrite",
+          "also_listed_at": []
+        },
+        {
+          "id": "eventbrite-2027-01-19-rickstar-financial-presents-planning-for-financial-independence-seminar-35d8273a2f6b1364",
+          "title": "RICKSTAR Financial Presents: Planning for Financial Independence Seminar",
+          "date": "2027-01-19",
+          "time": "18:30",
+          "url": "https://www.eventbrite.com/e/rickstar-financial-presents-planning-for-financial-independence-seminar-tickets-2006847676423",
           "source": "eventbrite",
           "also_listed_at": []
         }
@@ -4819,17 +5597,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 15,
+      "count": 14,
       "events": [
-        {
-          "id": "observer-2026-12-28-paul-keller-orchestra-e9c30ba2452cc594",
-          "title": "Paul Keller Orchestra.",
-          "date": "2026-12-28",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/paul-keller-orchestra/2026-12-28/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-29-easy-street-jazz-band-b49fb1bea6009f93",
           "title": "Easy Street Jazz Band.",
