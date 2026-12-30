@@ -1,196 +1,6 @@
 {
-  "count": 162,
+  "count": 151,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-investigate-labs-u-m-museum-of-natural-history-8cdbaa246f01ef98",
-          "title": "“Investigate Labs”: U-M Museum of Natural History",
-          "date": "2026-12-29",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/investigate-labs-u-m-museum-of-natural-history-30/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-come-as-you-are-memory-café-dementia-friendly-services-ae8ae7070f19df6e",
-          "title": "“Come As You Are” Memory Café: Dementia Friendly Services",
-          "date": "2026-12-29",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/come-as-you-are-memory-cafe-dementia-friendly-services-8/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-board-game-night-ann-arbor-district-library-26d9a13cafdad999",
-          "title": "Board Game Night: Ann Arbor District Library",
-          "date": "2026-12-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/board-game-night-ann-arbor-district-library/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-drop-in-knitting-spun-0f2c51282cf360ac",
-          "title": "Drop-in Knitting: Spun",
-          "date": "2026-12-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/drop-in-knitting-spun-25/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-live-trivia-sam-hill-4d91aaf07a0ca887",
-          "title": "Live Trivia: Sam Hill",
-          "date": "2026-12-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/live-trivia-sam-hill/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-tour-de-dirt-ann-arbor-bicycle-touring-society-1bbdb3873a4e9241",
-          "title": "“Tour de Dirt”: Ann Arbor Bicycle Touring Society",
-          "date": "2026-12-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/tour-de-dirt-ann-arbor-bicycle-touring-society-2/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-u-m-womens-basketball-e21d5ed746cc901f",
-          "title": "U-M Women’s Basketball",
-          "date": "2026-12-29",
-          "time": "6:00 PM",
-          "url": "https://annarborobserver.com/event/u-m-womens-basketball-2-2/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-emu-womens-basketball-vs-davenport-4b8b42ff072a778a",
-          "title": "EMU Women’s Basketball vs. Davenport",
-          "date": "2026-12-29",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/emu-womens-basketball-vs-davenport/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-a0c98c95ddd58589",
-          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
-          "date": "2026-12-29",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-the-ann-arbor-tuesday-night-gmrs-radio-net-021ad59d6e4a749a",
-          "title": "The Ann Arbor Tuesday Night GMRS Radio Net",
-          "date": "2026-12-29",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/the-ann-arbor-tuesday-night-gmrs-radio-net/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -2173,35 +1983,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 76,
+      "count": 73,
       "events": [
-        {
-          "id": "eventbrite-2026-12-29-tabe-at-mwse-washtenaw-beff431dbd1d9214",
-          "title": "TABE at MWSE-Washtenaw",
-          "date": "2026-12-29",
-          "time": "10:00",
-          "url": "https://www.eventbrite.com/e/tabe-at-mwse-washtenaw-registration-2007027274606",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-29-amazing-ann-arbor-scavenger-hunt-4d6f1e64897493ce",
-          "title": "Amazing Ann Arbor Scavenger Hunt",
-          "date": "2026-12-29",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/amazing-ann-arbor-scavenger-hunt-tickets-1994031900091",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-29-mindful-wellness-walk-in-ann-arbor-18d704b0618ab94a",
-          "title": "⁠Mindful Wellness Walk in Ann Arbor",
-          "date": "2026-12-29",
-          "time": "11:00",
-          "url": "https://www.eventbrite.com/e/mindful-wellness-walk-in-ann-arbor-tickets-1997001812178",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2026-12-30-yinrestorative-yoga-in-ann-arbor-deep-stretch-stress-relief-c2dc28fd753714c5",
           "title": "Yin/Restorative Yoga in Ann Arbor: Deep Stretch & Stress Relief",
@@ -3060,7 +2843,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 21,
+      "count": 22,
       "events": [
         {
           "id": "blue_llama-2026-12-30-nye-eve-with-april-varner-nonet-0088c7383019f659",
@@ -3250,6 +3033,15 @@
           "url": "https://bluellamaclub.com/event/keigo-hirakawa/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-29-dwight-adams-9503ee72757d152d",
+          "title": "Dwight Adams",
+          "date": "2027-01-29",
+          "time": "7:00 PM",
+          "url": "https://bluellamaclub.com/event/dwight-adams/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -3324,7 +3116,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 28,
+      "count": 30,
       "events": [
         {
           "id": "detroit_street_filling-2027-01-02-pontiac-trail-blazers-new-grass-blue-years-party-wsg-jordan-hamilton-c23cd6ec50c7f0d6",
@@ -3577,6 +3369,24 @@
           "url": "https://www.nstarlounge.com/events/terrytrivia1-28",
           "source": "detroit_street_filling",
           "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-29-happy-hour-randy-tessier-starfish-702fa3c1ba0246d2",
+          "title": "Happy Hour: Randy Tessier & Starfish",
+          "date": "2027-01-29",
+          "time": "5:30 PM",
+          "url": "https://www.nstarlounge.com/events/hhtessierstarfish",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
+        },
+        {
+          "id": "detroit_street_filling-2027-01-29-bluegrass-friday-pontiac-trail-blazers-ft-jordan-adema-1895ec05fc10deff",
+          "title": "BLUEGRASS FRIDAY: PONTIAC TRAIL BLAZERS ft. Jordan adema",
+          "date": "2027-01-29",
+          "time": "7:00 PM",
+          "url": "https://www.nstarlounge.com/events/bluegrass1-29",
+          "source": "detroit_street_filling",
+          "also_listed_at": []
         }
       ]
     },
@@ -3633,17 +3443,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 21,
       "events": [
-        {
-          "id": "observer-2026-12-29-jake-reichbart-0890003929e29cf8",
-          "title": "Jake Reichbart.",
-          "date": "2026-12-29",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-30-jake-reichbart-e6615b15381ee590",
           "title": "Jake Reichbart.",
@@ -3901,11 +3702,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2026-12-29-washtenaw-meats-monthly-community-dinner-7669050b1d38ce4c",
+          "id": "sun_times_news-2027-01-26-washtenaw-meats-monthly-community-dinner-26df977b5063e4f3",
           "title": "Washtenaw Meats monthly community dinner",
-          "date": "2026-12-29",
+          "date": "2027-01-26",
           "time": "18:00",
-          "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2026-12-29/",
+          "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2027-01-26/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -4261,26 +4062,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 53,
+      "count": 57,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-29-elsinore-738b1403a512f632",
-          "title": "Elsinore",
-          "date": "2026-12-29",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055239~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-29-the-grand-budapest-hotel-a0f86910559e6186",
-          "title": "The Grand Budapest Hotel",
-          "date": "2026-12-29",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1050019~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-30-you-can-see-everything-aec47d800aaab652",
           "title": "You Can See Everything",
@@ -4489,11 +4272,47 @@
           "also_listed_at": []
         },
         {
+          "id": "michigan_theater-2027-01-06-nuisance-bear-77d95cd5269a7005",
+          "title": "Nuisance Bear",
+          "date": "2027-01-06",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056277~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
           "id": "michigan_theater-2027-01-06-as-tears-go-by-3f7c5182c36319c6",
           "title": "As Tears Go By",
           "date": "2027-01-06",
           "time": "8:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1051562~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-minotaur-2ea328c6b1cd9dc5",
+          "title": "Minotaur",
+          "date": "2027-01-07",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056280~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-nuisance-bear-c99e6d52110da242",
+          "title": "Nuisance Bear",
+          "date": "2027-01-07",
+          "time": "5:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056278~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-minotaur-292f565781c709ba",
+          "title": "Minotaur",
+          "date": "2027-01-07",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056281~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -4739,6 +4558,24 @@
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1046217~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-29-dungeon-cocktail-experience-a5ee91130219ae85",
+          "title": "Dungeon Cocktail Experience",
+          "date": "2027-01-29",
+          "time": "7:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052861~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-29-dungeon-cocktail-experience-344793d415dde29c",
+          "title": "Dungeon Cocktail Experience",
+          "date": "2027-01-29",
+          "time": "9:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1052872~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
         }
       ]
     },
@@ -4823,7 +4660,7 @@
       "location_city": "Ypsilanti",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 14,
+      "count": 15,
       "events": [
         {
           "id": "riverside-2027-01-01-riverside-swings-0fee6657c038214b",
@@ -4948,6 +4785,15 @@
           "date": "2027-01-28",
           "time": "6:00 PM",
           "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-01-28/",
+          "source": "riverside",
+          "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-01-29-riverside-swings-ff0cf45087bd1ab1",
+          "title": "Riverside Swings",
+          "date": "2027-01-29",
+          "time": "8:00 PM",
+          "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-29/",
           "source": "riverside",
           "also_listed_at": []
         }
@@ -5089,44 +4935,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 72,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-29-dune-part-three-bd0f0fbeaa5d53f2",
-          "title": "Dune: Part Three",
-          "date": "2026-12-29",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055294~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-29-the-debut-881fda705906f655",
-          "title": "The Debut",
-          "date": "2026-12-29",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055276~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-29-avengers-doomsday-7e38a51bbe66e535",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-29",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055316~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-29-werwulf-91b1f4184cfd0922",
-          "title": "Werwulf",
-          "date": "2026-12-29",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055257~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2026-12-30-dune-part-three-b1347b8129f99907",
           "title": "Dune: Part Three",
@@ -5232,6 +5042,510 @@
           "date": "2026-12-31",
           "time": "7:00pm",
           "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055260~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-werwulf-e2c643c163c33b7f",
+          "title": "Werwulf",
+          "date": "2027-01-01",
+          "time": "10:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056298~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-avengers-doomsday-e1359178003d6258",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-01",
+          "time": "3:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056310~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-dune-part-three-7470716f7831ab4f",
+          "title": "Dune: Part Three",
+          "date": "2027-01-01",
+          "time": "3:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056324~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-the-debut-ca703e0291d91a2a",
+          "title": "The Debut",
+          "date": "2027-01-01",
+          "time": "4:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056282~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-werwulf-8e5fc43e7d0a4815",
+          "title": "Werwulf",
+          "date": "2027-01-01",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056296~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-avengers-doomsday-b852a5fd76624c38",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-01",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056311~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-dune-part-three-99d475c8c1c4767c",
+          "title": "Dune: Part Three",
+          "date": "2027-01-01",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056325~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-the-debut-db3ccd46d1e07aee",
+          "title": "The Debut",
+          "date": "2027-01-01",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056283~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-werwulf-a51e8aa7e32deb63",
+          "title": "Werwulf",
+          "date": "2027-01-01",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056297~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-the-debut-237942d248f39276",
+          "title": "The Debut",
+          "date": "2027-01-01",
+          "time": "9:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056284~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-avengers-doomsday-8ce2be1b69346027",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-01",
+          "time": "9:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056312~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-01-dune-part-three-bd6934bab30e613a",
+          "title": "Dune: Part Three",
+          "date": "2027-01-01",
+          "time": "9:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056326~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-werwulf-ac29a9d7d21b51a7",
+          "title": "Werwulf",
+          "date": "2027-01-02",
+          "time": "10:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056302~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-avengers-doomsday-2afbdc4cf04bee0e",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-02",
+          "time": "11:45am",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056313~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-dune-part-three-39c1201b82473607",
+          "title": "Dune: Part Three",
+          "date": "2027-01-02",
+          "time": "12:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056327~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-the-debut-e918e0f969746f25",
+          "title": "The Debut",
+          "date": "2027-01-02",
+          "time": "1:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056285~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-werwulf-0273648e24ad6424",
+          "title": "Werwulf",
+          "date": "2027-01-02",
+          "time": "1:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056299~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-avengers-doomsday-86f8163cb35ff8da",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-02",
+          "time": "3:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056314~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-dune-part-three-efdaa259420c3cb2",
+          "title": "Dune: Part Three",
+          "date": "2027-01-02",
+          "time": "3:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056328~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-the-debut-208a59888cbe3594",
+          "title": "The Debut",
+          "date": "2027-01-02",
+          "time": "4:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056286~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-werwulf-fbe78b8c41b4a0b0",
+          "title": "Werwulf",
+          "date": "2027-01-02",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056300~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-avengers-doomsday-2e93b61e3c7ea1a2",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-02",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056315~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-dune-part-three-61e529b7f54b169e",
+          "title": "Dune: Part Three",
+          "date": "2027-01-02",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056329~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-the-debut-d710e1b17919c484",
+          "title": "The Debut",
+          "date": "2027-01-02",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056287~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-werwulf-f6f0230e614f8e04",
+          "title": "Werwulf",
+          "date": "2027-01-02",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056301~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-the-debut-fc1eca73b7411705",
+          "title": "The Debut",
+          "date": "2027-01-02",
+          "time": "9:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056288~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-avengers-doomsday-aa703d0ba172d22d",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-02",
+          "time": "9:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056316~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-02-dune-part-three-c8750c3829b3f2e1",
+          "title": "Dune: Part Three",
+          "date": "2027-01-02",
+          "time": "9:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056330~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-avengers-doomsday-2d753b525300382a",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-03",
+          "time": "1:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056317~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-dune-part-three-0caeb377fb24cd88",
+          "title": "Dune: Part Three",
+          "date": "2027-01-03",
+          "time": "1:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056331~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-the-debut-d3d85059370d7e7e",
+          "title": "The Debut",
+          "date": "2027-01-03",
+          "time": "2:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056289~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-werwulf-376e5cc3b04db200",
+          "title": "Werwulf",
+          "date": "2027-01-03",
+          "time": "2:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056303~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-avengers-doomsday-478cdbeeff9f9af5",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-03",
+          "time": "4:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056318~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-dune-part-three-bbce15c9b5035bff",
+          "title": "Dune: Part Three",
+          "date": "2027-01-03",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056332~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-the-debut-5637b57dc66d5992",
+          "title": "The Debut",
+          "date": "2027-01-03",
+          "time": "4:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056290~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-werwulf-9cf2c7c327562345",
+          "title": "Werwulf",
+          "date": "2027-01-03",
+          "time": "5:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056304~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-the-debut-bb8985b3b5a982d0",
+          "title": "The Debut",
+          "date": "2027-01-03",
+          "time": "7:20pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056291~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-avengers-doomsday-a5217f601de8ad6e",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-03",
+          "time": "7:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056319~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-dune-part-three-f869106331e1328c",
+          "title": "Dune: Part Three",
+          "date": "2027-01-03",
+          "time": "7:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056333~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-03-werwulf-e303d7ef7df1d96a",
+          "title": "Werwulf",
+          "date": "2027-01-03",
+          "time": "8:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056305~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-05-avengers-doomsday-2643c1c06d6bc1b4",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-05",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056320~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-05-dune-part-three-5b05bf79a6b7c6a9",
+          "title": "Dune: Part Three",
+          "date": "2027-01-05",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056334~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-05-the-debut-6c6b1b511b369b1a",
+          "title": "The Debut",
+          "date": "2027-01-05",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056292~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-05-werwulf-3ef8afccf477abf9",
+          "title": "Werwulf",
+          "date": "2027-01-05",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056306~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-06-avengers-doomsday-8e6c925c923d75a3",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-06",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056321~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-06-dune-part-three-635b20f8c158704b",
+          "title": "Dune: Part Three",
+          "date": "2027-01-06",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056335~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-06-the-debut-a491c051b7646d40",
+          "title": "The Debut",
+          "date": "2027-01-06",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056293~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-06-werwulf-13302f318cf81db9",
+          "title": "Werwulf",
+          "date": "2027-01-06",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056307~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-avengers-doomsday-0ddcfb1ec1ba5d41",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-07",
+          "time": "3:00pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056322~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-dune-part-three-940b11a5f9cc9a58",
+          "title": "Dune: Part Three",
+          "date": "2027-01-07",
+          "time": "3:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056336~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-the-debut-53cc8b827146eb2d",
+          "title": "The Debut",
+          "date": "2027-01-07",
+          "time": "4:10pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056294~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-werwulf-d8cd7e59fb7982c2",
+          "title": "Werwulf",
+          "date": "2027-01-07",
+          "time": "4:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056308~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-avengers-doomsday-5ec3466155a70c86",
+          "title": "Avengers: Doomsday",
+          "date": "2027-01-07",
+          "time": "6:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056323~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-dune-part-three-40c6db915b902655",
+          "title": "Dune: Part Three",
+          "date": "2027-01-07",
+          "time": "6:30pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056337~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-the-debut-1884ae20ae0606a9",
+          "title": "The Debut",
+          "date": "2027-01-07",
+          "time": "6:45pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056295~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
+          "source": "michigan_theater",
+          "also_listed_at": []
+        },
+        {
+          "id": "michigan_theater-2027-01-07-werwulf-66783a2f4f4c0da5",
+          "title": "Werwulf",
+          "date": "2027-01-07",
+          "time": "7:15pm",
+          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056309~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
           "source": "michigan_theater",
           "also_listed_at": []
         },
@@ -5372,17 +5686,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "city_ann_arbor-2026-12-29-toddler-time-at-veterans-memorial-park-4d3d24d5884373c7",
-          "title": "Toddler Time at Veterans Memorial Park",
-          "date": "2026-12-29",
-          "time": "10:00 AM",
-          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763742",
-          "source": "city_ann_arbor",
-          "also_listed_at": []
-        },
         {
           "id": "city_ann_arbor-2027-01-05-toddler-time-at-veterans-memorial-park-91ab52e1b1ff7dcc",
           "title": "Toddler Time at Veterans Memorial Park",
@@ -5417,25 +5722,6 @@
           "time": "10:00 AM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D214763746",
           "source": "city_ann_arbor",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Ypsi Alehouse",
-      "address": "124 Pearl, #100, Ypsilanti, Ypsilanti",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-29-jordan-blanchard-39140512be7b2190",
-          "title": "Jordan Blanchard.",
-          "date": "2026-12-29",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jordan-blanchard-2/",
-          "source": "observer",
           "also_listed_at": []
         }
       ]
@@ -5551,10 +5837,10 @@
       "count": 1,
       "events": [
         {
-          "id": "eastern_michigan-2027-01-16-emu-womens-track-field-vs-bob-parks-memorial-e195c3a3b7588474",
+          "id": "eastern_michigan-2027-01-16-emu-womens-track-field-vs-bob-parks-memorial-36611f34c2295728",
           "title": "EMU Women's Track & Field vs Bob Parks Memorial",
           "date": "2027-01-16",
-          "time": "10:00 am",
+          "time": "9:30 am",
           "url": "https://today.emich.edu/calendar/17909",
           "source": "eastern_michigan",
           "also_listed_at": [
@@ -5597,17 +5883,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 14,
+      "count": 13,
       "events": [
-        {
-          "id": "observer-2026-12-29-easy-street-jazz-band-b49fb1bea6009f93",
-          "title": "Easy Street Jazz Band.",
-          "date": "2026-12-29",
-          "time": "5:00 PM",
-          "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2026-12-29/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2026-12-31-the-cellar-cats-ddda7e0808a523a6",
           "title": "The Cellar Cats.",
