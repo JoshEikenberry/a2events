@@ -1,196 +1,6 @@
 {
-  "count": 137,
+  "count": 131,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-mike-lebovitz-ann-arbor-comedy-showcase-2e7079e48f7471bf",
-          "title": "Mike Lebovitz Ann Arbor Comedy Showcase",
-          "date": "2026-12-31",
-          "time": "10:30 PM",
-          "url": "https://annarborobserver.com/event/mike-lebovitz-ann-arbor-comedy-showcase/2026-12-31/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2026-12-31-new-years-eve-party-827d023569f77bf5",
-          "title": "New Years Eve Party",
-          "date": "2026-12-31",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/new-years-eve-party-tickets-2007682475329",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-irving-berlins-holiday-inn-the-encore-musical-theatre-company-e7720cb775d9c051",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-12-31",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-31/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-39c06f93427c6482",
-          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
-          "date": "2026-12-31",
-          "time": "3:00 PM",
-          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-31/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-irving-berlins-holiday-inn-the-encore-musical-theatre-company-a00787f93bb0c754",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2026-12-31",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2026-12-31/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-jeff-daniels-onstage-unplugged-purple-rose-theatre-company-d3bf724e13576fcd",
-          "title": "“Jeff Daniels: Onstage & Unplugged”: Purple Rose Theatre Company",
-          "date": "2026-12-31",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/jeff-daniels-onstage-unplugged-purple-rose-theatre-company/2026-12-31/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-mike-lebovitz-ann-arbor-comedy-showcase-0b8def83d1f97d97",
-          "title": "Mike Lebovitz Ann Arbor Comedy Showcase",
-          "date": "2026-12-31",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/mike-lebovitz-ann-arbor-comedy-showcase/2026-12-31/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-new-years-eve-english-country-dance-party-ann-arbor-community-of-traditional-music-and-dance-5e5502cdcf694fef",
-          "title": "New Year’s Eve English Country Dance Party: Ann Arbor Community of Traditional Music and Dance",
-          "date": "2026-12-31",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/new-years-eve-english-country-dance-party-ann-arbor-community-of-traditional-music-and-dance/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-new-years-eve-with-pete-siers-kerrytown-concert-house-2a9400f559f755d9",
-          "title": "“New Year’s Eve with Pete Siers”: Kerrytown Concert House",
-          "date": "2026-12-31",
-          "time": "8:30 PM",
-          "url": "https://annarborobserver.com/event/new-years-eve-with-pete-siers-kerrytown-concert-house/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-new-years-eve-party-a9e28ab8c206c92c",
-          "title": "New Year’s Eve Party",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/new-years-eve-party-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -377,6 +187,25 @@
           "time": "7:30 PM",
           "url": "https://annarborobserver.com/event/grumpelstiltskin-theatre-nova/2027-01-01/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-01-new-years-day-administrative-offices-closes-76afb13761ef484d",
+          "title": "New Year's Day - Administrative Offices Closes",
+          "date": "2027-01-01",
+          "time": "8:00 AM - 5:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4892&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -580,6 +409,25 @@
       "count": 1,
       "events": [
         {
+          "id": "ypsilanti-2027-01-04-recycling-a-week-564eb6a5e0ecfbef",
+          "title": "Recycling \"A\" Week",
+          "date": "2027-01-04",
+          "time": "12:01 AM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4342&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-04-group-runs-ann-arbor-running-company-46e157f61507cb6f",
           "title": "Group Runs: Ann Arbor Running Company",
           "date": "2027-01-04",
@@ -719,6 +567,25 @@
           "time": "18:00",
           "url": "https://www.eventbrite.com/e/community-table-agrarian-poetry-tickets-2006091168688",
           "source": "eventbrite",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-08-christmas-tree-collection-dates-5f2a592ea81ce3ab",
+          "title": "CHRISTMAS TREE COLLECTION DATES",
+          "date": "2027-01-08",
+          "time": "1:00 AM - 11:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4967&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -890,6 +757,25 @@
           "time": "10:00",
           "url": "https://thesuntimesnews.com/event/mitten-week-at-salt-valley-arts-cut-chat-connect/2027-01-11/2/",
           "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-11-recycling-b-week-08e7d5ee6a5f29de",
+          "title": "Recycling \"B\" Week",
+          "date": "2027-01-11",
+          "time": "12:01 AM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4442&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -1093,6 +979,25 @@
       "count": 1,
       "events": [
         {
+          "id": "ypsilanti-2027-01-15-christmas-tree-collection-dates-9a264d02195add25",
+          "title": "CHRISTMAS TREE COLLECTION DATES",
+          "date": "2027-01-15",
+          "time": "1:00 AM - 11:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4968&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "eventbrite-2027-01-16-seeds-to-community-winter-sowing-workshop-january-16th-17th-2027-34143e9fbf79f34f",
           "title": "Seeds to Community - Winter Sowing Workshop - January 16th & 17th, 2027",
           "date": "2027-01-16",
@@ -1169,6 +1074,25 @@
       "count": 1,
       "events": [
         {
+          "id": "ypsilanti-2027-01-18-recycling-a-week-79f71339d93f172d",
+          "title": "Recycling \"A\" Week",
+          "date": "2027-01-18",
+          "time": "12:01 AM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4343&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-18-group-runs-ann-arbor-running-company-2a403a487ae0f1dd",
           "title": "Group Runs: Ann Arbor Running Company",
           "date": "2027-01-18",
@@ -1194,6 +1118,25 @@
           "time": "6:30 PM",
           "url": "https://annarborobserver.com/event/live-trivia-stubborn-brother-pizza-bar/2027-01-18/",
           "source": "observer",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-18-martin-luther-king-jr-day-administrative-offices-closed-ebf21ad211b5af80",
+          "title": "Martin Luther King, Jr. Day - Administrative Offices Closed",
+          "date": "2027-01-18",
+          "time": "8:00 AM - 5:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4893&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -1606,6 +1549,25 @@
       "count": 1,
       "events": [
         {
+          "id": "ypsilanti-2027-01-25-recycling-b-week-ac3cc1f6fb961fc5",
+          "title": "Recycling \"B\" Week",
+          "date": "2027-01-25",
+          "time": "12:01 AM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4443&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "missing_location",
+      "count": 1,
+      "events": [
+        {
           "id": "observer-2027-01-25-group-runs-ann-arbor-running-company-f4372f601fe22127",
           "title": "Group Runs: Ann Arbor Running Company",
           "date": "2027-01-25",
@@ -1717,91 +1679,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 72,
+      "count": 63,
       "events": [
-        {
-          "id": "eventbrite-2026-12-31-ann-arbor-professional-networking-5f1b85d09b60471a",
-          "title": "Ann Arbor Professional Networking",
-          "date": "2026-12-31",
-          "time": "07:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-professional-networking-tickets-2001881482403",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-new-years-eve-early-celebration-big-ypsi-292996ae0d7d02f0",
-          "title": "New Year's Eve EARLY Celebration | BIG Ypsi",
-          "date": "2026-12-31",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/new-years-eve-early-celebration-big-ypsi-tickets-2005295043456",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-noon-years-eve-7617af69b2f1ccd6",
-          "title": "Noon Year's Eve!",
-          "date": "2026-12-31",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/noon-years-eve-tickets-2004390381588",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymeal-3d8eada89e69349b",
-          "title": "The Benefits of Herbs and Spices - Cooking Class in Ann Arbor | Cozymeal™",
-          "date": "2026-12-31",
-          "time": "17:00",
-          "url": "https://www.eventbrite.com/e/the-benefits-of-herbs-and-spices-cooking-class-in-ann-arbor-cozymealtm-tickets-2002849776597",
-          "source": "eventbrite",
-          "also_listed_at": [
-            "https://www.eventbrite.com/e/authentic-and-flaky-parisian-pastries-cooking-class-in-ann-arbor-cozymealtm-tickets-2002849775594"
-          ]
-        },
-        {
-          "id": "eventbrite-2026-12-31-ann-arbor-new-years-eve-bar-crawl-2027-ef7e08f67e990362",
-          "title": "Ann Arbor New Years Eve Bar Crawl 2027",
-          "date": "2026-12-31",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/ann-arbor-new-years-eve-bar-crawl-2027-tickets-2004008479308",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-nightcap-new-years-eve-booth-and-table-reservations-51e9bc3dfa7da9ce",
-          "title": "Nightcap New Year's Eve Booth and Table Reservations",
-          "date": "2026-12-31",
-          "time": "18:00",
-          "url": "https://www.eventbrite.com/e/nightcap-new-years-eve-booth-and-table-reservations-tickets-2006344938721",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-babs-new-years-eve-booth-pool-table-reservations-fa79bd927a5d7cd8",
-          "title": "Babs New Year's Eve Booth & Pool Table Reservations",
-          "date": "2026-12-31",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/babs-new-years-eve-booth-pool-table-reservations-tickets-2006343562605",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-the-circ-bars-2027-nye-party-6659250d8e217252",
-          "title": "The Circ Bar's 2027 NYE Party",
-          "date": "2026-12-31",
-          "time": "20:00",
-          "url": "https://www.eventbrite.com/e/the-circ-bars-2027-nye-party-tickets-2005405409564",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-new-years-eve-party-big-ypsi-dc7e17c688b4d639",
-          "title": "New Year's Eve Party | BIG Ypsi",
-          "date": "2026-12-31",
-          "time": "21:00",
-          "url": "https://www.eventbrite.com/e/new-years-eve-party-big-ypsi-tickets-2005294535938",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2027-01-01-womens-sound-bowl-yoga-in-ann-arbor-yoga-sound-healing-18a4aaa5abe72d23",
           "title": "Women's Sound Bowl Yoga in Ann Arbor: Yoga & Sound Healing",
@@ -2434,17 +2313,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 5,
+      "count": 4,
       "events": [
-        {
-          "id": "observer-2026-12-31-new-years-eve-party-86c8b4b750498e2f",
-          "title": "“New Year’s Eve Party.”",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/new-years-eve-party/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-03-jazz-jam-session-b84d89ee3bc9a894",
           "title": "Jazz Jam Session.",
@@ -2516,78 +2386,13 @@
       ]
     },
     {
-      "venue": "Blind Pig",
-      "address": "208 S. First St., Ann Arbor",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-pajamas-7bd385705d26027d",
-          "title": "Pajamas.",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/pajamas-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Blue LLama",
-      "address": "314 S. Main, Ann Arbor",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 2,
-      "events": [
-        {
-          "id": "observer-2026-12-31-la-tanya-hall-f4aae1c6b957b843",
-          "title": "La Tanya Hall.",
-          "date": "2026-12-31",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/la-tanya-hall/",
-          "source": "observer",
-          "also_listed_at": []
-        },
-        {
-          "id": "observer-2026-12-31-demetrius-nabors-7606c036e00fefa9",
-          "title": "Demetrius Nabors.",
-          "date": "2026-12-31",
-          "time": "8:30 PM",
-          "url": "https://annarborobserver.com/event/demetrius-nabors-2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Blue Llama Jazz Club",
       "address": "",
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 22,
+      "count": 21,
       "events": [
-        {
-          "id": "blue_llama-2026-12-31-early-nye-with-la-tanya-hall-5256645fd20de629",
-          "title": "Early NYE with La Tanya Hall",
-          "date": "2026-12-31",
-          "time": "7:00 PM",
-          "url": "https://bluellamaclub.com/event/early-nye-la-tanya-hall/",
-          "source": "blue_llama",
-          "also_listed_at": []
-        },
-        {
-          "id": "blue_llama-2026-12-31-new-years-eve-with-demetrius-nabors-c320a940894f0eac",
-          "title": "New Year's Eve with Demetrius Nabors",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://bluellamaclub.com/event/new-years-eve-with-demetrius-nabors/",
-          "source": "blue_llama",
-          "also_listed_at": []
-        },
         {
           "id": "blue_llama-2027-01-06-piano-wednesdays-aris-chalin-piano-duo-16f07227cda22a8a",
           "title": "Piano Wednesdays: Aris Chalin Piano Duo",
@@ -2767,6 +2572,15 @@
           "url": "https://bluellamaclub.com/event/the-borderland-ensemble/",
           "source": "blue_llama",
           "also_listed_at": []
+        },
+        {
+          "id": "blue_llama-2027-01-31-pete-martin-trio-ft-rodney-whitaker-87e69eb7e5560012",
+          "title": "Pete Martin Trio ft. Rodney Whitaker",
+          "date": "2027-01-31",
+          "time": "6:00 PM",
+          "url": "https://bluellamaclub.com/event/pete-martin-trio/",
+          "source": "blue_llama",
+          "also_listed_at": []
         }
       ]
     },
@@ -2776,17 +2590,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "eastern_michigan-2026-12-31-university-closed-new-years-eve-4527e9c4bbea1ccc",
-          "title": "University Closed: New Year's Eve",
-          "date": "2026-12-31",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/17168",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2027-01-01-university-closed-new-years-day-a606ee1c11ca7c21",
           "title": "University Closed: New Year's Day",
@@ -2831,6 +2636,70 @@
           "time": "07:00",
           "url": "https://thesuntimesnews.com/event/morning-movement/2027-01-01/",
           "source": "sun_times_news",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
+      "venue": "City Hall",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 6,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-07-administrative-hearings-bureau-0a71c60e11592201",
+          "title": "Administrative Hearings Bureau",
+          "date": "2027-01-07",
+          "time": "9:00 AM - 12:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4910&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-11-sustainability-commission-meeting-ba39aaf4c06b4992",
+          "title": "Sustainability Commission Meeting",
+          "date": "2027-01-11",
+          "time": "7:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4973&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-14-administrative-hearings-bureau-c8cbe806c30fa262",
+          "title": "Administrative Hearings Bureau",
+          "date": "2027-01-14",
+          "time": "9:00 AM - 12:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4911&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-19-regular-city-council-meeting-7adc17aa21eb6b74",
+          "title": "Regular City Council Meeting",
+          "date": "2027-01-19",
+          "time": "6:00 PM - 10:30 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4985&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-21-administrative-hearings-bureau-a14543132ecee731",
+          "title": "Administrative Hearings Bureau",
+          "date": "2027-01-21",
+          "time": "9:00 AM - 12:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4912&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-28-administrative-hearings-bureau-0201e3de8e71b861",
+          "title": "Administrative Hearings Bureau",
+          "date": "2027-01-28",
+          "time": "9:00 AM - 12:00 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4913&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
           "also_listed_at": []
         }
       ]
@@ -3186,17 +3055,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 20,
+      "count": 19,
       "events": [
-        {
-          "id": "observer-2026-12-31-jake-reichbart-5683af2a6a598139",
-          "title": "Jake Reichbart.",
-          "date": "2026-12-31",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/jake-reichbart/2026-12-31/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-01-rick-burgess-trio-4eae462b4211f251",
           "title": "Rick Burgess Trio.",
@@ -3409,25 +3269,6 @@
       ]
     },
     {
-      "venue": "JD’s Stage",
-      "address": "117 ½ S. Main, Chelsea",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-new-years-eve-celebration-with-drew-kin-692f1ccb5ddd214b",
-          "title": "“New Year’s Eve Celebration with Drew & Kin.”",
-          "date": "2026-12-31",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/new-years-eve-celebration-with-drew-kin/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Jolly Pumpkin Artisan Ales & Kitchen",
       "address": "2319 Bishop Circle E, Dexter, M, United States",
       "location_city": "",
@@ -3441,25 +3282,6 @@
           "date": "2027-01-26",
           "time": "18:00",
           "url": "https://thesuntimesnews.com/event/washtenaw-meats-monthly-community-dinner/2027-01-26/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Kerrytown Concert House",
-      "address": "415 N Fourth Ave, Ann Arbor, M, United States",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "sun_times_news-2026-12-31-new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear-da9f0ab5b3f3d9b2",
-          "title": "New Year’s Eve with Pete Siers featuring Dave Bennett & Cliff Monear",
-          "date": "2026-12-31",
-          "time": "20:30",
-          "url": "https://thesuntimesnews.com/event/new-years-eve-with-pete-siers-featuring-dave-bennett-cliff-monear/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -3693,17 +3515,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-31-the-pherotones-3e53cfe7b31fbeb2",
-          "title": "The Pherotones.",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/the-pherotones-10/2026-12-31/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-07-the-pherotones-be33ddbd0723800d",
           "title": "The Pherotones.",
@@ -3796,26 +3609,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 61,
+      "count": 59,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-31-you-can-see-everything-063fad49ea603a0c",
-          "title": "You Can See Everything",
-          "date": "2026-12-31",
-          "time": "6:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055250~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-elsinore-064ff14a64a962eb",
-          "title": "Elsinore",
-          "date": "2026-12-31",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055241~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2027-01-01-you-can-see-everything-806329559cbec93d",
           "title": "You Can See Everything",
@@ -4350,6 +4145,34 @@
       ]
     },
     {
+      "venue": "Parkridge Community Center",
+      "address": "",
+      "location_city": "",
+      "status": "needs_review",
+      "reason": "incomplete_address",
+      "count": 2,
+      "events": [
+        {
+          "id": "ypsilanti-2027-01-04-beyond-the-bell-53663bbab8326f26",
+          "title": "Beyond the Bell",
+          "date": "2027-01-04",
+          "time": "4:30 PM - 6:30 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4884&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        },
+        {
+          "id": "ypsilanti-2027-01-18-beyond-the-bell-c4222fe3ce866757",
+          "title": "Beyond the Bell",
+          "date": "2027-01-18",
+          "time": "4:30 PM - 6:30 PM",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4885&month=1&year=2027&day=1&calType=0",
+          "source": "ypsilanti",
+          "also_listed_at": []
+        }
+      ]
+    },
+    {
       "venue": "Pension Office, 532 S. Maple",
       "address": "532 S. Maple",
       "location_city": "",
@@ -4617,25 +4440,6 @@
       ]
     },
     {
-      "venue": "Rumpus Room",
-      "address": "506 N. Main, Chelsea, Chelsea",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-new-years-party-27fa82ee3c935ebb",
-          "title": "“New Year’s Party.”",
-          "date": "2026-12-31",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/new-years-party/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
       "venue": "Saline",
       "address": "Saline",
       "location_city": "",
@@ -4705,80 +4509,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 68,
+      "count": 60,
       "events": [
-        {
-          "id": "michigan_theater-2026-12-31-dune-part-three-0400a68966c3254b",
-          "title": "Dune: Part Three",
-          "date": "2026-12-31",
-          "time": "3:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055299~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-avengers-doomsday-354e95655b3fcd62",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-31",
-          "time": "3:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055324~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-the-debut-08b0ec8f781b1cfb",
-          "title": "The Debut",
-          "date": "2026-12-31",
-          "time": "4:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055278~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-werwulf-42e502b366ca9981",
-          "title": "Werwulf",
-          "date": "2026-12-31",
-          "time": "4:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055259~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-dune-part-three-e9f0609068ea3da8",
-          "title": "Dune: Part Three",
-          "date": "2026-12-31",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055300~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-the-debut-892b002b51ee8b6c",
-          "title": "The Debut",
-          "date": "2026-12-31",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055279~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-avengers-doomsday-2a8d72ab86c2ebac",
-          "title": "Avengers: Doomsday",
-          "date": "2026-12-31",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055326~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2026-12-31-werwulf-3f6f5e9a75046275",
-          "title": "Werwulf",
-          "date": "2026-12-31",
-          "time": "7:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055260~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2027-01-01-werwulf-e2c643c163c33b7f",
           "title": "Werwulf",
@@ -5327,17 +5059,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 4,
+      "count": 3,
       "events": [
-        {
-          "id": "observer-2026-12-31-open-mic-052690a7191c50f7",
-          "title": "Open Mic.",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/open-mic-20/2026-12-31/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-07-open-mic-78e6c5c6d48e3914",
           "title": "Open Mic.",
@@ -5373,17 +5096,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 2,
+      "count": 1,
       "events": [
-        {
-          "id": "sun_times_news-2026-12-31-irving-berlins-holiday-inn-ea8de7a0c81b2771",
-          "title": "Irving Berlin’s HOLIDAY INN",
-          "date": "2026-12-31",
-          "time": "14:00",
-          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn/2026-12-31/",
-          "source": "sun_times_news",
-          "also_listed_at": []
-        },
         {
           "id": "sun_times_news-2027-01-01-irving-berlins-holiday-inn-1f1701a94068fba2",
           "title": "Irving Berlin’s HOLIDAY INN",
@@ -5466,26 +5180,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 10,
+      "count": 8,
       "events": [
-        {
-          "id": "eventbrite-2026-12-31-paint-pour-parties-in-ypsilanti-for-adults-teens-and-kids-f94ecabfc8d18ad1",
-          "title": "Paint & Pour Parties in Ypsilanti for Adults, Teens and Kids",
-          "date": "2026-12-31",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/paint-pour-parties-in-ypsilanti-for-adults-teens-and-kids-tickets-1996973923763",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2026-12-31-nye-variety-show-spectacular-for-jtcc-unveiled-80dd8d6a3df87dfd",
-          "title": "NYE Variety Show Spectacular for JTCC & Unveiled",
-          "date": "2026-12-31",
-          "time": "20:30",
-          "url": "https://www.eventbrite.com/e/nye-variety-show-spectacular-for-jtcc-unveiled-tickets-2004893359007",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2027-01-01-first-slay-drag-brunch-of-the-new-year-fundraiser-for-the-hrwc-8f114613e02ad6e1",
           "title": "First Slay Drag Brunch of the New Year fundraiser for the HRWC",
@@ -5617,17 +5313,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 13,
+      "count": 12,
       "events": [
-        {
-          "id": "observer-2026-12-31-the-cellar-cats-ddda7e0808a523a6",
-          "title": "The Cellar Cats.",
-          "date": "2026-12-31",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/the-cellar-cats-2/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-03-phil-ogilvies-rhythm-kings-378f503dda1c5bed",
           "title": "Phil Ogilvie’s Rhythm Kings.",
@@ -5733,25 +5420,6 @@
           "date": "2027-01-26",
           "time": "5:00 PM",
           "url": "https://annarborobserver.com/event/easy-street-jazz-band-8/2027-01-26/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "Ziggy’s",
-      "address": "206 W. Michigan Ave., Ypsilanti, Ypsilanti",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "incomplete_address",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2026-12-31-friends-with-benefits-nye-party-d7a1fdee51ce8a4e",
-          "title": "“Friends With Benefits NYE Party.”",
-          "date": "2026-12-31",
-          "time": "8:00 PM",
-          "url": "https://annarborobserver.com/event/friends-with-benefits-nye-party/",
           "source": "observer",
           "also_listed_at": []
         }

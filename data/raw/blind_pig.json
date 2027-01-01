@@ -1,8 +1,46 @@
 [
   {
-    "id": "blind_pig-2026-12-31-pajamas-03afd1ad1cc69430",
-    "title": "Pajamas",
-    "date": "2026-12-31",
+    "id": "blind_pig-2027-01-02-eden-fest-14ce33a65811b6f6",
+    "title": "Eden Fest",
+    "date": "2027-01-02",
+    "time": "5pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/eden-fest-wipeout-living-ai-soccor-sugar-sharp-mind-riot-sabyrteeth-dramamine-queens/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/14/39/44_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.719789+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-04-blind-pig-comedy-2bb2bea88b11158f",
+    "title": "Blind Pig Comedy",
+    "date": "2027-01-04",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/31/13_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.720347+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-06-wit-300d32ca00e2e025",
+    "title": "Wit",
+    "date": "2027-01-06",
     "time": "8pm",
     "venue": "The Blind Pig",
     "address": "208 S. 1st St, Ann Arbor, MI",
@@ -11,11 +49,372 @@
       "music"
     ],
     "description": "+$5 AT THE DOOR IF UNDER 21",
-    "url": "https://blindpigmusic.com/tm-event/pajamas-bleau-otis-band/",
+    "url": "https://blindpigmusic.com/tm-event/wit-delusional-zoo-out-of-focus-climax/",
     "source": "blind_pig",
     "also_listed_at": [],
-    "image_url": "https://i.ticketweb.com/i/00/13/14/53/04_Original.jpg?v=4",
+    "image_url": "https://i.ticketweb.com/i/00/13/67/97/83_Original.jpg?v=4",
     "possible_duplicate": false,
-    "scraped_at": "2026-12-31T13:47:12.050637+00:00"
+    "scraped_at": "2027-01-01T14:22:22.720911+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-07-bittersweet-646b08dc04a6775e",
+    "title": "bittersweet",
+    "date": "2027-01-07",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/bittersweet-love-circle-benefit-the-modern-velvet-stripe/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/13/79/24_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.721448+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-08-fuzz-for-food-a-benefit-for-local-food-gatherers-ea4ba20966c9fa03",
+    "title": "FUZZ FOR FOOD: A benefit for local Food Gatherers",
+    "date": "2027-01-08",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/fuzz-for-food-a-benefit-for-local-food-gatherers-dr-peter-larson-hex-club-modern-lady-fitness-weedbong/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/69/44/03_Original.jpg?v=4",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.722005+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-09-fuzz-for-food-a-benefit-for-local-food-gatherers-787c071bcede58b7",
+    "title": "FUZZ FOR FOOD: A benefit for local Food Gatherers",
+    "date": "2027-01-09",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/fuzz-for-food-a-benefit-for-local-food-gatherers-ladyship-warship-kat-steih-and-the-ferals-everthorne-spa-day/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/69/44/53_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.722548+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-11-blind-pig-comedy-4cca47c3d202c6ea",
+    "title": "Blind Pig Comedy",
+    "date": "2027-01-11",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-2/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/31/23_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.723073+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-13-middle-age-science-fair-404d423827c83b0a",
+    "title": "Middle Age Science Fair",
+    "date": "2027-01-13",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/middle-age-science-fair-lamestain-plan-iii-team-cabin/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/66/67/93_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.723608+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-14-video-game-music-night-036ea437e1603060",
+    "title": "VIDEO GAME MUSIC NIGHT",
+    "date": "2027-01-14",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/video-game-music-night-eric-bates-save-state-trio-tikimen-of-berlin/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/67/86/53_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.724147+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-15-house-of-heavy-755a73259a883de8",
+    "title": "House of Heavy",
+    "date": "2027-01-15",
+    "time": "9pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/house-of-heavy/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/16/14/84_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.724646+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-16-avalanche-the-band-a0c0cccaf2a222c7",
+    "title": "Avalanche the Band",
+    "date": "2027-01-16",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/avalanche-the-band-vase/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/01/94/14_Original.jpg?v=4",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.725174+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-18-blind-pig-comedy-f6af6ef1bc481f20",
+    "title": "Blind Pig Comedy",
+    "date": "2027-01-18",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-3/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/31/33_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.725669+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-19-the-moth-storyslam-1538d8ff1b71d229",
+    "title": "The Moth StorySLAM",
+    "date": "2027-01-19",
+    "time": "6pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "SIGNS: Prepare a five-minute story about hindsight. Looking back, was it in the tea leaves, destiny, or serendipity? Or should you have yielded to oncoming traffic? Think of the times you were confronted by omens, four-leaf clovers, or Geminis. We want to hear your tales of foresight and foreshadow. Whether you ignored the red flags \u2026",
+    "url": "https://blindpigmusic.com/tm-event/the-moth-storyslam-2/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/69/45/53_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.726201+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-20-building-a-death-ray-2bcd300d21ccd3de",
+    "title": "building a death ray",
+    "date": "2027-01-20",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/building-a-death-ray-thumb-j-h-patton-the-good-companions/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/67/47/33_Original.jpg?v=4",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.726750+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-21-amped-up-party-b59578324c4d234e",
+    "title": "AMPED UP PARTY",
+    "date": "2027-01-21",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/amped-up-party/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/14/38/94_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.727251+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-22-camino-kid-7d055352b52a5c45",
+    "title": "Camino Kid",
+    "date": "2027-01-22",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/camino-kid-hemmingway-lane-clipboards-trading-vices/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/73/83_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.727785+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-23-set-to-spiral-03d02648f71ce9f5",
+    "title": "Set to Spiral",
+    "date": "2027-01-23",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/set-to-spiral-colossus-the-bear-people-dont-forget/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/71/84/33_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.728299+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-25-blind-pig-comedy-302be7871b11f9d6",
+    "title": "Blind Pig Comedy",
+    "date": "2027-01-25",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "",
+    "url": "https://blindpigmusic.com/tm-event/blind-pig-comedy-4/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/31/53_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.728811+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-27-slow-joy-042469c9d7dc170e",
+    "title": "Slow Joy",
+    "date": "2027-01-27",
+    "time": "6pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/slow-joy/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/68/02/33_Original.jpg?v=5",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.729325+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-28-the-back-alley-25b66bc038e8a785",
+    "title": "The Back Alley",
+    "date": "2027-01-28",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/the-back-alley-six-foot-blonde/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/10/85/54_Original.jpg?v=4",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.729860+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-29-hot-freaks-f58c5511623711df",
+    "title": "Hot Freaks",
+    "date": "2027-01-29",
+    "time": "7pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/hot-freaks/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/05/89/04_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.730355+00:00"
+  },
+  {
+    "id": "blind_pig-2027-01-30-raising-the-dead-6a78461047295ba6",
+    "title": "Raising The Dead",
+    "date": "2027-01-30",
+    "time": "8pm",
+    "venue": "The Blind Pig",
+    "address": "208 S. 1st St, Ann Arbor, MI",
+    "category": "arts_culture",
+    "tags": [
+      "music"
+    ],
+    "description": "+$5 AT THE DOOR IF UNDER 21",
+    "url": "https://blindpigmusic.com/tm-event/raising-the-dead/",
+    "source": "blind_pig",
+    "also_listed_at": [],
+    "image_url": "https://i.ticketweb.com/i/00/13/70/83/13_Original.jpg?v=3",
+    "possible_duplicate": false,
+    "scraped_at": "2027-01-01T14:22:22.730873+00:00"
   }
 ]
