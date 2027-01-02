@@ -1,253 +1,6 @@
 {
-  "count": 131,
+  "count": 118,
   "locations": [
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-new-years-bird-walk-at-gallup-park-washtenaw-bird-nature-alliance-df88a251af57749b",
-          "title": "New Year’s Bird Walk at Gallup Park: Washtenaw Bird & Nature Alliance",
-          "date": "2027-01-01",
-          "time": "10:00 AM",
-          "url": "https://annarborobserver.com/event/new-years-bird-walk-at-gallup-park-washtenaw-bird-nature-alliance/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-new-years-day-auction-schmidts-antiques-222486130a6fc0a0",
-          "title": "New Year’s Day Auction: Schmidt’s Antiques",
-          "date": "2027-01-01",
-          "time": "11:00 AM",
-          "url": "https://annarborobserver.com/event/new-years-day-auction-schmidts-antiques/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-new-years-day-event-zen-buddhist-temple-004516ee2a8a7460",
-          "title": "New Year’s Day Event: Zen Buddhist Temple",
-          "date": "2027-01-01",
-          "time": "11:30 AM",
-          "url": "https://annarborobserver.com/event/new-years-day-event-zen-buddhist-temple/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-sold-out-day-one-elemental-ecstatic-dance-9b7324d76e802473",
-          "title": "SOLD OUT: “Day One”: Elemental Ecstatic Dance",
-          "date": "2027-01-01",
-          "time": "11:30 AM",
-          "url": "https://annarborobserver.com/event/day-one-elemental-ecstatic-dance/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-new-years-day-english-country-dance-party-ann-arbor-community-of-traditional-music-and-dance-0d3d7635a1e93815",
-          "title": "New Year’s Day English Country Dance Party: Ann Arbor Community of Traditional Music and Dance",
-          "date": "2027-01-01",
-          "time": "12:30 PM",
-          "url": "https://annarborobserver.com/event/new-years-day-english-country-dance-party-ann-arbor-community-of-traditional-music-and-dance/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "eventbrite-2027-01-01-argentine-tango-practica-first-fridays-of-the-month-3337-ann-arbor-saline-f11a4f32ea1cb4cb",
-          "title": "Argentine Tango practica: First Fridays of the month @3337 Ann Arbor-Saline",
-          "date": "2027-01-01",
-          "time": "19:00",
-          "url": "https://www.eventbrite.com/e/argentine-tango-practica-first-fridays-of-the-month-3337-ann-arbor-saline-tickets-1980196792913",
-          "source": "eventbrite",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-irving-berlins-holiday-inn-the-encore-musical-theatre-company-4d77906d66d48d41",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2027-01-01",
-          "time": "2:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2027-01-01/1/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-first-friday-shabbat-jewish-cultural-society-30dbd0383a833e68",
-          "title": "First Friday Shabbat: Jewish Cultural Society",
-          "date": "2027-01-01",
-          "time": "6:30 PM",
-          "url": "https://annarborobserver.com/event/first-friday-shabbat-jewish-cultural-society-6/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-irving-berlins-holiday-inn-the-encore-musical-theatre-company-c476c37dc2f14d7e",
-          "title": "“Irving Berlin’s Holiday Inn”: The Encore Musical Theatre Company",
-          "date": "2027-01-01",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/irving-berlins-holiday-inn-the-encore-musical-theatre-company/2027-01-01/2/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-grumpelstiltskin-theatre-nova-3f828c04810daf62",
-          "title": "“Grumpelstiltskin”: Theatre Nova",
-          "date": "2027-01-01",
-          "time": "7:30 PM",
-          "url": "https://annarborobserver.com/event/grumpelstiltskin-theatre-nova/2027-01-01/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "ypsilanti-2027-01-01-new-years-day-administrative-offices-closes-76afb13761ef484d",
-          "title": "New Year's Day - Administrative Offices Closes",
-          "date": "2027-01-01",
-          "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4892&month=1&year=2027&day=1&calType=0",
-          "source": "ypsilanti",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-new-years-day-parkrun-usa-49d93a1a5921e682",
-          "title": "New Year’s Day parkrun USA",
-          "date": "2027-01-01",
-          "time": "9:00 AM",
-          "url": "https://annarborobserver.com/event/new-years-day-parkrun-usa/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
-    {
-      "venue": "",
-      "address": "",
-      "location_city": "",
-      "status": "needs_review",
-      "reason": "missing_location",
-      "count": 1,
-      "events": [
-        {
-          "id": "observer-2027-01-01-riverside-swings-riverside-arts-center-3a35b36e2a0544ee",
-          "title": "Riverside Swings: Riverside Arts Center",
-          "date": "2027-01-01",
-          "time": "9:00 PM",
-          "url": "https://annarborobserver.com/event/riverside-swings-riverside-arts-center-9/",
-          "source": "observer",
-          "also_listed_at": []
-        }
-      ]
-    },
     {
       "venue": "",
       "address": "",
@@ -409,11 +162,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-04-recycling-a-week-564eb6a5e0ecfbef",
+          "id": "ypsilanti-2027-01-04-recycling-a-week-219ff8773c8af34d",
           "title": "Recycling \"A\" Week",
           "date": "2027-01-04",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4342&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4342&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -580,11 +333,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-08-christmas-tree-collection-dates-5f2a592ea81ce3ab",
+          "id": "ypsilanti-2027-01-08-christmas-tree-collection-dates-369f6aaf9f077365",
           "title": "CHRISTMAS TREE COLLECTION DATES",
           "date": "2027-01-08",
           "time": "1:00 AM - 11:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4967&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4967&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -770,11 +523,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-11-recycling-b-week-08e7d5ee6a5f29de",
+          "id": "ypsilanti-2027-01-11-recycling-b-week-083235497d87fb2a",
           "title": "Recycling \"B\" Week",
           "date": "2027-01-11",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4442&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4442&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -979,11 +732,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-15-christmas-tree-collection-dates-9a264d02195add25",
+          "id": "ypsilanti-2027-01-15-christmas-tree-collection-dates-c86923224372dfc0",
           "title": "CHRISTMAS TREE COLLECTION DATES",
           "date": "2027-01-15",
           "time": "1:00 AM - 11:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4968&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4968&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -1074,11 +827,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-18-recycling-a-week-79f71339d93f172d",
+          "id": "ypsilanti-2027-01-18-recycling-a-week-ba3d1630b2048fa9",
           "title": "Recycling \"A\" Week",
           "date": "2027-01-18",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4343&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4343&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -1131,11 +884,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-18-martin-luther-king-jr-day-administrative-offices-closed-ebf21ad211b5af80",
+          "id": "ypsilanti-2027-01-18-martin-luther-king-jr-day-administrative-offices-closed-2999e2985d78f6fc",
           "title": "Martin Luther King, Jr. Day - Administrative Offices Closed",
           "date": "2027-01-18",
           "time": "8:00 AM - 5:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4893&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4893&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -1549,11 +1302,11 @@
       "count": 1,
       "events": [
         {
-          "id": "ypsilanti-2027-01-25-recycling-b-week-ac3cc1f6fb961fc5",
+          "id": "ypsilanti-2027-01-25-recycling-b-week-0526836d6b21266a",
           "title": "Recycling \"B\" Week",
           "date": "2027-01-25",
           "time": "12:01 AM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4443&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4443&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -1679,35 +1432,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 63,
+      "count": 60,
       "events": [
-        {
-          "id": "eventbrite-2027-01-01-womens-sound-bowl-yoga-in-ann-arbor-yoga-sound-healing-18a4aaa5abe72d23",
-          "title": "Women's Sound Bowl Yoga in Ann Arbor: Yoga & Sound Healing",
-          "date": "2027-01-01",
-          "time": "17:45",
-          "url": "https://www.eventbrite.com/e/womens-sound-bowl-yoga-in-ann-arbor-yoga-sound-healing-tickets-2005598794985",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2027-01-01-live-jazz-at-webers-the-ultimate-date-night-96f275b4b4fb1db5",
-          "title": "Live Jazz at Weber’s: The Ultimate Date Night",
-          "date": "2027-01-01",
-          "time": "21:00",
-          "url": "https://www.eventbrite.com/e/live-jazz-at-webers-the-ultimate-date-night-tickets-1131305297599",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2027-01-01-ann-arbor-latin-fridays-74b248281e5dc351",
-          "title": "Ann Arbor, Latin Fridays",
-          "date": "2027-01-01",
-          "time": "21:30",
-          "url": "https://www.eventbrite.com/e/ann-arbor-latin-fridays-tickets-2004873247854",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2027-01-02-donation-morning-yoga-in-ann-arbor-all-levels-weekend-yoga-dab3a293adc454e1",
           "title": "Donation Morning Yoga in Ann Arbor: All-Levels Weekend Yoga",
@@ -2590,17 +2316,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 3,
+      "count": 2,
       "events": [
-        {
-          "id": "eastern_michigan-2027-01-01-university-closed-new-years-day-a606ee1c11ca7c21",
-          "title": "University Closed: New Year's Day",
-          "date": "2027-01-01",
-          "time": "12:00 am",
-          "url": "https://today.emich.edu/calendar/17169",
-          "source": "eastern_michigan",
-          "also_listed_at": []
-        },
         {
           "id": "eastern_michigan-2027-01-11-winter-classes-begin-9c98b4bf25a1af21",
           "title": "Winter Classes Begin",
@@ -2630,11 +2347,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2027-01-01-morning-movement-f3b2b20c644e75eb",
+          "id": "sun_times_news-2027-01-04-morning-movement-98437be92e476aa0",
           "title": "Morning Movement",
-          "date": "2027-01-01",
+          "date": "2027-01-04",
           "time": "07:00",
-          "url": "https://thesuntimesnews.com/event/morning-movement/2027-01-01/",
+          "url": "https://thesuntimesnews.com/event/morning-movement/2027-01-04/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -2649,56 +2366,56 @@
       "count": 6,
       "events": [
         {
-          "id": "ypsilanti-2027-01-07-administrative-hearings-bureau-0a71c60e11592201",
+          "id": "ypsilanti-2027-01-07-administrative-hearings-bureau-83854382bd2e1f36",
           "title": "Administrative Hearings Bureau",
           "date": "2027-01-07",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4910&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4910&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-11-sustainability-commission-meeting-ba39aaf4c06b4992",
+          "id": "ypsilanti-2027-01-11-sustainability-commission-meeting-a318511a0c8b0f3d",
           "title": "Sustainability Commission Meeting",
           "date": "2027-01-11",
           "time": "7:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4973&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4973&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-14-administrative-hearings-bureau-c8cbe806c30fa262",
+          "id": "ypsilanti-2027-01-14-administrative-hearings-bureau-349bae41295e2b5e",
           "title": "Administrative Hearings Bureau",
           "date": "2027-01-14",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4911&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4911&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-19-regular-city-council-meeting-7adc17aa21eb6b74",
+          "id": "ypsilanti-2027-01-19-regular-city-council-meeting-c61e6bb655fcf41e",
           "title": "Regular City Council Meeting",
           "date": "2027-01-19",
           "time": "6:00 PM - 10:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4985&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4985&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-21-administrative-hearings-bureau-a14543132ecee731",
+          "id": "ypsilanti-2027-01-21-administrative-hearings-bureau-d9a0b7bae0b41bb3",
           "title": "Administrative Hearings Bureau",
           "date": "2027-01-21",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4912&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4912&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-28-administrative-hearings-bureau-0201e3de8e71b861",
+          "id": "ypsilanti-2027-01-28-administrative-hearings-bureau-89a438e93989f7ea",
           "title": "Administrative Hearings Bureau",
           "date": "2027-01-28",
           "time": "9:00 AM - 12:00 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4913&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4913&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -3011,11 +2728,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2027-01-01-opening-of-the-dexter-area-museum-6a4efbd1dbf692ea",
+          "id": "sun_times_news-2027-01-02-opening-of-the-dexter-area-museum-a1c7963d6ad5e632",
           "title": "Opening Of The Dexter Area Museum",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "time": "13:00",
-          "url": "https://thesuntimesnews.com/event/opening-of-the-dexter-area-museum/2027-01-01/",
+          "url": "https://thesuntimesnews.com/event/opening-of-the-dexter-area-museum/2027-01-02/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -3055,17 +2772,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 19,
+      "count": 18,
       "events": [
-        {
-          "id": "observer-2027-01-01-rick-burgess-trio-4eae462b4211f251",
-          "title": "Rick Burgess Trio.",
-          "date": "2027-01-01",
-          "time": "7:00 PM",
-          "url": "https://annarborobserver.com/event/rick-burgess-trio/2027-01-01/",
-          "source": "observer",
-          "also_listed_at": []
-        },
         {
           "id": "observer-2027-01-02-rick-burgess-trio-b15ec565340fcdb7",
           "title": "Rick Burgess Trio.",
@@ -3359,7 +3067,7 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 9,
+      "count": 10,
       "events": [
         {
           "id": "city_ann_arbor-2027-01-04-city-council-5e8802b90f622dbe",
@@ -3439,6 +3147,15 @@
           "date": "2027-01-27",
           "time": "6:00 PM",
           "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632134",
+          "source": "city_ann_arbor",
+          "also_listed_at": []
+        },
+        {
+          "id": "city_ann_arbor-2027-02-01-city-council-5d06ee282cb53608",
+          "title": "City Council",
+          "date": "2027-02-01",
+          "time": "7:00 PM",
+          "url": "https://www.a2gov.org/pages/calendar.aspx?trumbaEmbed=view%3Devent%26eventid%3D216632158",
           "source": "city_ann_arbor",
           "also_listed_at": []
         }
@@ -3609,62 +3326,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 59,
+      "count": 53,
       "events": [
-        {
-          "id": "michigan_theater-2027-01-01-you-can-see-everything-806329559cbec93d",
-          "title": "You Can See Everything",
-          "date": "2027-01-01",
-          "time": "2:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055798~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-minotaur-feca4084c01cd608",
-          "title": "Minotaur",
-          "date": "2027-01-01",
-          "time": "3:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055624~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-minotaur-c9a582943a215ed3",
-          "title": "Minotaur",
-          "date": "2027-01-01",
-          "time": "6:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055625~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-nuisance-bear-dc16ff8388371acb",
-          "title": "Nuisance Bear",
-          "date": "2027-01-01",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055633~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-minotaur-c430f22ea4e46fb5",
-          "title": "Minotaur",
-          "date": "2027-01-01",
-          "time": "8:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055626~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-elsinore-92caa70711da0df5",
-          "title": "Elsinore",
-          "date": "2027-01-01",
-          "time": "9:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1055801~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2027-01-02-you-can-see-everything-5d648d4954412fab",
           "title": "You Can See Everything",
@@ -4153,20 +3816,20 @@
       "count": 2,
       "events": [
         {
-          "id": "ypsilanti-2027-01-04-beyond-the-bell-53663bbab8326f26",
+          "id": "ypsilanti-2027-01-04-beyond-the-bell-755ddc0c9e08c16e",
           "title": "Beyond the Bell",
           "date": "2027-01-04",
           "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4884&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4884&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         },
         {
-          "id": "ypsilanti-2027-01-18-beyond-the-bell-c4222fe3ce866757",
+          "id": "ypsilanti-2027-01-18-beyond-the-bell-dd1d788c8a4d04af",
           "title": "Beyond the Bell",
           "date": "2027-01-18",
           "time": "4:30 PM - 6:30 PM",
-          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4885&month=1&year=2027&day=1&calType=0",
+          "url": "https://www.cityofypsilanti.com/Calendar.aspx?EID=4885&month=1&year=2027&day=2&calType=0",
           "source": "ypsilanti",
           "also_listed_at": []
         }
@@ -4255,15 +3918,6 @@
       "reason": "incomplete_address",
       "count": 15,
       "events": [
-        {
-          "id": "riverside-2027-01-01-riverside-swings-0fee6657c038214b",
-          "title": "Riverside Swings",
-          "date": "2027-01-01",
-          "time": "8:00 PM",
-          "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-01/",
-          "source": "riverside",
-          "also_listed_at": []
-        },
         {
           "id": "riverside-2027-01-04-rentalsriverside-violin-bootcamp-with-lea-detlefs-77daa6eeab0c5c06",
           "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
@@ -4389,6 +4043,15 @@
           "url": "https://www.riversidearts.org/event/riverside-swings-2-2023-07-28-2/2027-01-29/",
           "source": "riverside",
           "also_listed_at": []
+        },
+        {
+          "id": "riverside-2027-02-01-rentalsriverside-violin-bootcamp-with-lea-detlefs-a5e64d01e62629e7",
+          "title": "Rentals@Riverside | Violin Bootcamp with Lea Detlefs",
+          "date": "2027-02-01",
+          "time": "6:00 PM",
+          "url": "https://www.riversidearts.org/event/rentalsriverside-violin-bootcamp-with-lea-detlefs/2027-02-01/",
+          "source": "riverside",
+          "also_listed_at": []
         }
       ]
     },
@@ -4429,11 +4092,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2027-01-01-qigong-and-tai-chi-fridays-f80b6e3e7f1b6ce3",
+          "id": "sun_times_news-2027-01-08-qigong-and-tai-chi-fridays-4dbb8d15758b6b1d",
           "title": "Qigong and Tai Chi Fridays",
-          "date": "2027-01-01",
+          "date": "2027-01-08",
           "time": "16:30",
-          "url": "https://thesuntimesnews.com/event/qigong-and-tai-chi-fridays/2027-01-01/",
+          "url": "https://thesuntimesnews.com/event/qigong-and-tai-chi-fridays/2027-01-08/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -4509,116 +4172,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 60,
+      "count": 48,
       "events": [
-        {
-          "id": "michigan_theater-2027-01-01-werwulf-e2c643c163c33b7f",
-          "title": "Werwulf",
-          "date": "2027-01-01",
-          "time": "10:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056298~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-avengers-doomsday-e1359178003d6258",
-          "title": "Avengers: Doomsday",
-          "date": "2027-01-01",
-          "time": "3:00pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056310~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-dune-part-three-7470716f7831ab4f",
-          "title": "Dune: Part Three",
-          "date": "2027-01-01",
-          "time": "3:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056324~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-the-debut-ca703e0291d91a2a",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "4:10pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056282~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-werwulf-8e5fc43e7d0a4815",
-          "title": "Werwulf",
-          "date": "2027-01-01",
-          "time": "4:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056296~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-avengers-doomsday-b852a5fd76624c38",
-          "title": "Avengers: Doomsday",
-          "date": "2027-01-01",
-          "time": "6:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056311~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-dune-part-three-99d475c8c1c4767c",
-          "title": "Dune: Part Three",
-          "date": "2027-01-01",
-          "time": "6:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056325~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-the-debut-db3ccd46d1e07aee",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "6:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056283~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-werwulf-a51e8aa7e32deb63",
-          "title": "Werwulf",
-          "date": "2027-01-01",
-          "time": "7:15pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056297~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-the-debut-237942d248f39276",
-          "title": "The Debut",
-          "date": "2027-01-01",
-          "time": "9:20pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056284~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-avengers-doomsday-8ce2be1b69346027",
-          "title": "Avengers: Doomsday",
-          "date": "2027-01-01",
-          "time": "9:30pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056312~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
-        {
-          "id": "michigan_theater-2027-01-01-dune-part-three-bd6934bab30e613a",
-          "title": "Dune: Part Three",
-          "date": "2027-01-01",
-          "time": "9:45pm",
-          "url": "https://tix.marquee-arts.org/websales/pages/ticketsearchcriteria.aspx?evtinfo=1056326~c76be4f4-22b5-4bed-a89c-7def863b8c53&",
-          "source": "michigan_theater",
-          "also_listed_at": []
-        },
         {
           "id": "michigan_theater-2027-01-02-werwulf-ac29a9d7d21b51a7",
           "title": "Werwulf",
@@ -5099,11 +4654,11 @@
       "count": 1,
       "events": [
         {
-          "id": "sun_times_news-2027-01-01-irving-berlins-holiday-inn-1f1701a94068fba2",
+          "id": "sun_times_news-2027-01-02-irving-berlins-holiday-inn-926e93203b3711f0",
           "title": "Irving Berlin’s HOLIDAY INN",
-          "date": "2027-01-01",
+          "date": "2027-01-02",
           "time": "19:00",
-          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2027-01-01/",
+          "url": "https://thesuntimesnews.com/event/irving-berlins-holiday-inn-2/2027-01-02/",
           "source": "sun_times_news",
           "also_listed_at": []
         }
@@ -5180,26 +4735,8 @@
       "location_city": "",
       "status": "needs_review",
       "reason": "incomplete_address",
-      "count": 8,
+      "count": 6,
       "events": [
-        {
-          "id": "eventbrite-2027-01-01-first-slay-drag-brunch-of-the-new-year-fundraiser-for-the-hrwc-8f114613e02ad6e1",
-          "title": "First Slay Drag Brunch of the New Year fundraiser for the HRWC",
-          "date": "2027-01-01",
-          "time": "12:00",
-          "url": "https://www.eventbrite.com/e/first-slay-drag-brunch-of-the-new-year-fundraiser-for-the-hrwc-tickets-2005405671347",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
-        {
-          "id": "eventbrite-2027-01-01-speakeasy-open-mic-night-performance-first-friday-9e6866469be67ea1",
-          "title": "SpeakEasy Open Mic Night Performance (First Friday)",
-          "date": "2027-01-01",
-          "time": "20:30",
-          "url": "https://www.eventbrite.com/e/speakeasy-open-mic-night-performance-first-friday-tickets-1989278498539",
-          "source": "eventbrite",
-          "also_listed_at": []
-        },
         {
           "id": "eventbrite-2027-01-02-distillery-tour-at-water-tower-distilling-co-f6dfbb0cc8bd1677",
           "title": "Distillery Tour at Water Tower Distilling Co.",
